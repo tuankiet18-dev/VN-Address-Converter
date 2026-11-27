@@ -1,0 +1,2101 @@
+id,variant,address,old_ward_code,expected_new_ward_code
+1,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Hồng Phong, Huyện Cao Lộc, Tỉnh Lạng Sơn",6205,6184
+2,no_accent,"kiet 12/4 ly thuong kiet, xa hong phong, huyen cao loc, tinh lang son",6205,6184
+3,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Hồng Phong, H.Cao Lộc, Lạng Sơn",6205,6184
+4,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Hồng Phong Huyện Cao Lộc Tỉnh Lạng Sơn,6205,6184
+5,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Hồng Phong, Tỉnh Lạng Sơn",6205,6184
+6,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Hnồg Phong, Huyện Cao Lộc, Tỉnh Lạng Sơn",6205,6184
+7,worst,kiet 12/4 ly thuong kiet xhong phong hcao loc lang son,6205,6184
+8,clean,"45 Trần Hưng Đạo, Xã Triệu Nguyên, Huyện Nguyên Bình, Tỉnh Cao Bằng",1735,1729
+9,no_accent,"45 tran hung dao, xa trieu nguyen, huyen nguyen binh, tinh cao bang",1735,1729
+10,abbrev,"45 Trần Hưng Đạo, X.Triệu Nguyên, H.Nguyên Bình, Cao Bằng",1735,1729
+11,no_comma,45 Trần Hưng Đạo Xã Triệu Nguyên Huyện Nguyên Bình Tỉnh Cao Bằng,1735,1729
+12,no_district,"45 Trần Hưng Đạo, Xã Triệu Nguyên, Tỉnh Cao Bằng",1735,1729
+13,typo,"45 Trần Hưng Đạo, Xã Triệu Nguêyn, Huyện Nguyên Bình, Tỉnh Cao Bằng",1735,1729
+14,worst,45 tran hung dao xtrieu nguyen hnguyen binh cao bang,1735,1729
+15,clean,"88 Quang Trung, Xã Tượng Sơn, Huyện Nông Cống, Tỉnh Thanh Hóa",16366,16363
+16,no_accent,"88 quang trung, xa tuong son, huyen nong cong, tinh thanh hoa",16366,16363
+17,abbrev,"88 Quang Trung, X.Tượng Sơn, H.Nông Cống, Thanh Hóa",16366,16363
+18,no_comma,88 Quang Trung Xã Tượng Sơn Huyện Nông Cống Tỉnh Thanh Hóa,16366,16363
+19,no_district,"88 Quang Trung, Xã Tượng Sơn, Tỉnh Thanh Hóa",16366,16363
+20,typo,"88 Quang Trung, Xã Tượng Sơn, Huyện Nông Cống, Tỉnh Thanh Hóa",16366,16363
+21,worst,88 quang trung xtuong son hnong cong thanh hoa,16366,16363
+22,clean,"3 Hai Bà Trưng, Xã Khánh Hội, Huyện Yên Khánh, Tỉnh Ninh Bình",14599,14614
+23,no_accent,"3 hai ba trung, xa khanh hoi, huyen yen khanh, tinh ninh binh",14599,14614
+24,abbrev,"3 Hai Bà Trưng, X.Khánh Hội, H.Yên Khánh, Ninh Bình",14599,14614
+25,no_comma,3 Hai Bà Trưng Xã Khánh Hội Huyện Yên Khánh Tỉnh Ninh Bình,14599,14614
+26,no_district,"3 Hai Bà Trưng, Xã Khánh Hội, Tỉnh Ninh Bình",14599,14614
+27,typo,"3 Hai Bà Trưng, Xã Káhnh Hội, Huyện Yên Khánh, Tỉnh Ninh Bình",14599,14614
+28,worst,3 hai ba trung xkhanh hoi hyen khanh ninh binh,14599,14614
+29,clean,"Tổ 5, Xã Vũ Vinh, Huyện Vũ Thư, Tỉnh Thái Bình",13267,13264
+30,no_accent,"to 5, xa vu vinh, huyen vu thu, tinh thai binh",13267,13264
+31,abbrev,"Tổ 5, X.Vũ Vinh, H.Vũ Thư, Thái Bình",13267,13264
+32,no_comma,Tổ 5 Xã Vũ Vinh Huyện Vũ Thư Tỉnh Thái Bình,13267,13264
+33,no_district,"Tổ 5, Xã Vũ Vinh, Tỉnh Thái Bình",13267,13264
+34,typo,"Tổ 5, Xã ũV Vinh, Huyện Vũ Thư, Tỉnh Thái Bình",13267,13264
+35,worst,to 5 xvu vinh hvu thu thai binh,13267,13264
+36,clean,"88 Quang Trung, Xã Hợp Thịnh, Huyện Hiệp Hòa, Tỉnh Bắc Giang",7858,7864
+37,no_accent,"88 quang trung, xa hop thinh, huyen hiep hoa, tinh bac giang",7858,7864
+38,abbrev,"88 Quang Trung, X.Hợp Thịnh, H.Hiệp Hòa, Bắc Giang",7858,7864
+39,no_comma,88 Quang Trung Xã Hợp Thịnh Huyện Hiệp Hòa Tỉnh Bắc Giang,7858,7864
+40,no_district,"88 Quang Trung, Xã Hợp Thịnh, Tỉnh Bắc Giang",7858,7864
+41,typo,"88 Quang Trung, Xã Hợp Thịnh, Huyện Hiệp Hòa, Tỉnh Bắc Giang",7858,7864
+42,worst,88 quang trung xhop thinh hhiep hoa bac giang,7858,7864
+43,clean,"3 Hai Bà Trưng, Xã Thượng Nung, Huyện Võ Nhai, Tỉnh Thái Nguyên",5731,5725
+44,no_accent,"3 hai ba trung, xa thuong nung, huyen vo nhai, tinh thai nguyen",5731,5725
+45,abbrev,"3 Hai Bà Trưng, X.Thượng Nung, H.Võ Nhai, Thái Nguyên",5731,5725
+46,no_comma,3 Hai Bà Trưng Xã Thượng Nung Huyện Võ Nhai Tỉnh Thái Nguyên,5731,5725
+47,no_district,"3 Hai Bà Trưng, Xã Thượng Nung, Tỉnh Thái Nguyên",5731,5725
+48,typo,"3 Hai Bà Trưng, Xã Thợưng Nung, Huyện Võ Nhai, Tỉnh Thái Nguyên",5731,5725
+49,worst,3 hai ba trung xthuong nung hvo nhai thai nguyen,5731,5725
+50,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Hiệp Xương, Huyện Phú Tân, Tỉnh An Giang",30442,30445
+51,no_accent,"kiet 12/4 ly thuong kiet, xa hiep xuong, huyen phu tan, tinh an giang",30442,30445
+52,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Hiệp Xương, H.Phú Tân, An Giang",30442,30445
+53,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Hiệp Xương Huyện Phú Tân Tỉnh An Giang,30442,30445
+54,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Hiệp Xương, Tỉnh An Giang",30442,30445
+55,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Hiệp ưXơng, Huyện Phú Tân, Tỉnh An Giang",30442,30445
+56,worst,kiet 12/4 ly thuong kiet xhiep xuong hphu tan an giang,30442,30445
+57,clean,"102/7 Phan Đình Phùng, Xã Tân Hương, Huyện Yên Bình, Tỉnh Yên Bái",4756,4714
+58,no_accent,"102/7 phan dinh phung, xa tan huong, huyen yen binh, tinh yen bai",4756,4714
+59,abbrev,"102/7 Phan Đình Phùng, X.Tân Hương, H.Yên Bình, Yên Bái",4756,4714
+60,no_comma,102/7 Phan Đình Phùng Xã Tân Hương Huyện Yên Bình Tỉnh Yên Bái,4756,4714
+61,no_district,"102/7 Phan Đình Phùng, Xã Tân Hương, Tỉnh Yên Bái",4756,4714
+62,typo,"102/7 Phan Đình Phùng, Xã Tân Hươgn, Huyện Yên Bình, Tỉnh Yên Bái",4756,4714
+63,worst,102/7 phan dinh phung xtan huong hyen binh yen bai,4756,4714
+64,clean,"Ấp 3, Xã Ia Hiao, Huyện Phú Thiện, Tỉnh Gia Lai",24061,24061
+65,no_accent,"ap 3, xa ia hiao, huyen phu thien, tinh gia lai",24061,24061
+66,abbrev,"Ấp 3, X.Ia Hiao, H.Phú Thiện, Gia Lai",24061,24061
+67,no_comma,Ấp 3 Xã Ia Hiao Huyện Phú Thiện Tỉnh Gia Lai,24061,24061
+68,no_district,"Ấp 3, Xã Ia Hiao, Tỉnh Gia Lai",24061,24061
+69,typo,"Ấp 3, Xã aI Hiao, Huyện Phú Thiện, Tỉnh Gia Lai",24061,24061
+70,worst,ap 3 xia hiao hphu thien gia lai,24061,24061
+71,clean,"Ấp 3, Xã Cao Kỳ, Huyện Chợ Mới, Tỉnh Bắc Kạn",2104,2104
+72,no_accent,"ap 3, xa cao ky, huyen cho moi, tinh bac kan",2104,2104
+73,abbrev,"Ấp 3, X.Cao Kỳ, H.Chợ Mới, Bắc Kạn",2104,2104
+74,no_comma,Ấp 3 Xã Cao Kỳ Huyện Chợ Mới Tỉnh Bắc Kạn,2104,2104
+75,no_district,"Ấp 3, Xã Cao Kỳ, Tỉnh Bắc Kạn",2104,2104
+76,typo,"Ấp 3, Xã Cao Kỳ, Huyện Chợ Mới, Tỉnh Bắc Kạn",2104,2104
+77,worst,ap 3 xcao ky hcho moi bac kan,2104,2104
+78,clean,"45 Trần Hưng Đạo, Xã Cao Sơn, Huyện Bạch Thông, Tỉnh Bắc Kạn",2002,1981
+79,no_accent,"45 tran hung dao, xa cao son, huyen bach thong, tinh bac kan",2002,1981
+80,abbrev,"45 Trần Hưng Đạo, X.Cao Sơn, H.Bạch Thông, Bắc Kạn",2002,1981
+81,no_comma,45 Trần Hưng Đạo Xã Cao Sơn Huyện Bạch Thông Tỉnh Bắc Kạn,2002,1981
+82,no_district,"45 Trần Hưng Đạo, Xã Cao Sơn, Tỉnh Bắc Kạn",2002,1981
+83,typo,"45 Trần Hưng Đạo, Xã Coa Sơn, Huyện Bạch Thông, Tỉnh Bắc Kạn",2002,1981
+84,worst,45 tran hung dao xcao son hbach thong bac kan,2002,1981
+85,clean,"3 Hai Bà Trưng, Xã Xăm Khòe, Huyện Mai Châu, Tỉnh Hòa Bình",5245,5245
+86,no_accent,"3 hai ba trung, xa xam khoe, huyen mai chau, tinh hoa binh",5245,5245
+87,abbrev,"3 Hai Bà Trưng, X.Xăm Khòe, H.Mai Châu, Hòa Bình",5245,5245
+88,no_comma,3 Hai Bà Trưng Xã Xăm Khòe Huyện Mai Châu Tỉnh Hòa Bình,5245,5245
+89,no_district,"3 Hai Bà Trưng, Xã Xăm Khòe, Tỉnh Hòa Bình",5245,5245
+90,typo,"3 Hai Bà Trưng, Xã ăXm Khòe, Huyện Mai Châu, Tỉnh Hòa Bình",5245,5245
+91,worst,3 hai ba trung xxam khoe hmai chau hoa binh,5245,5245
+92,clean,"45 Trần Hưng Đạo, Xã Đông Minh, Huyện Tiền Hải, Tỉnh Thái Bình",13003,13003
+93,no_accent,"45 tran hung dao, xa dong minh, huyen tien hai, tinh thai binh",13003,13003
+94,abbrev,"45 Trần Hưng Đạo, X.Đông Minh, H.Tiền Hải, Thái Bình",13003,13003
+95,no_comma,45 Trần Hưng Đạo Xã Đông Minh Huyện Tiền Hải Tỉnh Thái Bình,13003,13003
+96,no_district,"45 Trần Hưng Đạo, Xã Đông Minh, Tỉnh Thái Bình",13003,13003
+97,typo,"45 Trần Hưng Đạo, Xã Đông Mnih, Huyện Tiền Hải, Tỉnh Thái Bình",13003,13003
+98,worst,45 tran hung dao xdong minh htien hai thai binh,13003,13003
+99,clean,"Ấp 3, Xã Yên Khang, Huyện Ý Yên, Tỉnh Nam Định",13882,13879
+100,no_accent,"ap 3, xa yen khang, huyen y yen, tinh nam dinh",13882,13879
+101,abbrev,"Ấp 3, X.Yên Khang, H.Ý Yên, Nam Định",13882,13879
+102,no_comma,Ấp 3 Xã Yên Khang Huyện Ý Yên Tỉnh Nam Định,13882,13879
+103,no_district,"Ấp 3, Xã Yên Khang, Tỉnh Nam Định",13882,13879
+104,typo,"Ấp 3, Xã Ynê Khang, Huyện Ý Yên, Tỉnh Nam Định",13882,13879
+105,worst,ap 3 xyen khang hy yen nam dinh,13882,13879
+106,clean,"3 Hai Bà Trưng, Xã Mỹ Lợi A, Huyện Cái Bè, Tỉnh Tiền Giang",28396,28414
+107,no_accent,"3 hai ba trung, xa my loi a, huyen cai be, tinh tien giang",28396,28414
+108,abbrev,"3 Hai Bà Trưng, X.Mỹ Lợi A, H.Cái Bè, Tiền Giang",28396,28414
+109,no_comma,3 Hai Bà Trưng Xã Mỹ Lợi A Huyện Cái Bè Tỉnh Tiền Giang,28396,28414
+110,no_district,"3 Hai Bà Trưng, Xã Mỹ Lợi A, Tỉnh Tiền Giang",28396,28414
+111,typo,"3 Hai Bà Trưng, Xã Mỹ ợLi A, Huyện Cái Bè, Tỉnh Tiền Giang",28396,28414
+112,worst,3 hai ba trung xmy loi a hcai be tien giang,28396,28414
+113,clean,"102/7 Phan Đình Phùng, Xã Đức Long, Huyện Thạch An, Tỉnh Cao Bằng",1822,1822
+114,no_accent,"102/7 phan dinh phung, xa duc long, huyen thach an, tinh cao bang",1822,1822
+115,abbrev,"102/7 Phan Đình Phùng, X.Đức Long, H.Thạch An, Cao Bằng",1822,1822
+116,no_comma,102/7 Phan Đình Phùng Xã Đức Long Huyện Thạch An Tỉnh Cao Bằng,1822,1822
+117,no_district,"102/7 Phan Đình Phùng, Xã Đức Long, Tỉnh Cao Bằng",1822,1822
+118,typo,"102/7 Phan Đình Phùng, Xã Đcứ Long, Huyện Thạch An, Tỉnh Cao Bằng",1822,1822
+119,worst,102/7 phan dinh phung xduc long hthach an cao bang,1822,1822
+120,clean,"Tổ 5, Phường Long Hòa, Quận Bình Thủy, Thành phố Cần Thơ",31180,31183
+121,no_accent,"to 5, phuong long hoa, quan binh thuy, thanh pho can tho",31180,31183
+122,abbrev,"Tổ 5, P.Long Hòa, Q.Bình Thủy, Cần Thơ",31180,31183
+123,no_comma,Tổ 5 Phường Long Hòa Quận Bình Thủy Thành phố Cần Thơ,31180,31183
+124,no_district,"Tổ 5, Phường Long Hòa, Thành phố Cần Thơ",31180,31183
+125,typo,"Tổ 5, Phường Lnog Hòa, Quận Bình Thủy, Thành phố Cần Thơ",31180,31183
+126,worst,to 5 plong hoa qbinh thuy can tho,31180,31183
+127,clean,"3 Hai Bà Trưng, Xã Thắng Thủy, Huyện Vĩnh Bảo, Thành phố Hải Phòng",11833,11836
+128,no_accent,"3 hai ba trung, xa thang thuy, huyen vinh bao, thanh pho hai phong",11833,11836
+129,abbrev,"3 Hai Bà Trưng, X.Thắng Thủy, H.Vĩnh Bảo, Hải Phòng",11833,11836
+130,no_comma,3 Hai Bà Trưng Xã Thắng Thủy Huyện Vĩnh Bảo Thành phố Hải Phòng,11833,11836
+131,no_district,"3 Hai Bà Trưng, Xã Thắng Thủy, Thành phố Hải Phòng",11833,11836
+132,typo,"3 Hai Bà Trưng, Xã Thắng Thyủ, Huyện Vĩnh Bảo, Thành phố Hải Phòng",11833,11836
+133,worst,3 hai ba trung xthang thuy hvinh bao hai phong,11833,11836
+134,clean,"3 Hai Bà Trưng, Xã Phú Lâm, Huyện Phú Tân, Tỉnh An Giang",30421,30421
+135,no_accent,"3 hai ba trung, xa phu lam, huyen phu tan, tinh an giang",30421,30421
+136,abbrev,"3 Hai Bà Trưng, X.Phú Lâm, H.Phú Tân, An Giang",30421,30421
+137,no_comma,3 Hai Bà Trưng Xã Phú Lâm Huyện Phú Tân Tỉnh An Giang,30421,30421
+138,no_district,"3 Hai Bà Trưng, Xã Phú Lâm, Tỉnh An Giang",30421,30421
+139,typo,"3 Hai Bà Trưng, Xã hPú Lâm, Huyện Phú Tân, Tỉnh An Giang",30421,30421
+140,worst,3 hai ba trung xphu lam hphu tan an giang,30421,30421
+141,clean,"45 Trần Hưng Đạo, Xã HBông, Huyện Chư Sê, Tỉnh Gia Lai",23968,23971
+142,no_accent,"45 tran hung dao, xa hbong, huyen chu se, tinh gia lai",23968,23971
+143,abbrev,"45 Trần Hưng Đạo, X.HBông, H.Chư Sê, Gia Lai",23968,23971
+144,no_comma,45 Trần Hưng Đạo Xã HBông Huyện Chư Sê Tỉnh Gia Lai,23968,23971
+145,no_district,"45 Trần Hưng Đạo, Xã HBông, Tỉnh Gia Lai",23968,23971
+146,typo,"45 Trần Hưng Đạo, Xã HBôgn, Huyện Chư Sê, Tỉnh Gia Lai",23968,23971
+147,worst,45 tran hung dao xhbong hchu se gia lai,23968,23971
+148,clean,"3 Hai Bà Trưng, Xã Vũ Lễ, Huyện Kiến Xương, Tỉnh Thái Bình",13111,13132
+149,no_accent,"3 hai ba trung, xa vu le, huyen kien xuong, tinh thai binh",13111,13132
+150,abbrev,"3 Hai Bà Trưng, X.Vũ Lễ, H.Kiến Xương, Thái Bình",13111,13132
+151,no_comma,3 Hai Bà Trưng Xã Vũ Lễ Huyện Kiến Xương Tỉnh Thái Bình,13111,13132
+152,no_district,"3 Hai Bà Trưng, Xã Vũ Lễ, Tỉnh Thái Bình",13111,13132
+153,typo,"3 Hai Bà Trưng, Xã ũV Lễ, Huyện Kiến Xương, Tỉnh Thái Bình",13111,13132
+154,worst,3 hai ba trung xvu le hkien xuong thai binh,13111,13132
+155,clean,"12 Lê Lợi, Xã Lộc Thuận, Huyện Lộc Ninh, Tỉnh Bình Phước",25288,25270
+156,no_accent,"12 le loi, xa loc thuan, huyen loc ninh, tinh binh phuoc",25288,25270
+157,abbrev,"12 Lê Lợi, X.Lộc Thuận, H.Lộc Ninh, Bình Phước",25288,25270
+158,no_comma,12 Lê Lợi Xã Lộc Thuận Huyện Lộc Ninh Tỉnh Bình Phước,25288,25270
+159,no_district,"12 Lê Lợi, Xã Lộc Thuận, Tỉnh Bình Phước",25288,25270
+160,typo,"12 Lê Lợi, Xã Lộc Thuận, Huyện Lộc Ninh, Tỉnh Bình Phước",25288,25270
+161,worst,12 le loi xloc thuan hloc ninh binh phuoc,25288,25270
+162,clean,"Số 7 Nguyễn Huệ, Xã Quảng Lộc, Huyện Quảng Xương, Tỉnh Thanh Hóa",16546,16543
+163,no_accent,"so 7 nguyen hue, xa quang loc, huyen quang xuong, tinh thanh hoa",16546,16543
+164,abbrev,"Số 7 Nguyễn Huệ, X.Quảng Lộc, H.Quảng Xương, Thanh Hóa",16546,16543
+165,no_comma,Số 7 Nguyễn Huệ Xã Quảng Lộc Huyện Quảng Xương Tỉnh Thanh Hóa,16546,16543
+166,no_district,"Số 7 Nguyễn Huệ, Xã Quảng Lộc, Tỉnh Thanh Hóa",16546,16543
+167,typo,"Số 7 Nguyễn Huệ, Xã Quảng ộLc, Huyện Quảng Xương, Tỉnh Thanh Hóa",16546,16543
+168,worst,so 7 nguyen hue xquang loc hquang xuong thanh hoa,16546,16543
+169,clean,"3 Hai Bà Trưng, Xã Sính Lủng, Huyện Đồng Văn, Tỉnh Hà Giang",748,733
+170,no_accent,"3 hai ba trung, xa sinh lung, huyen dong van, tinh ha giang",748,733
+171,abbrev,"3 Hai Bà Trưng, X.Sính Lủng, H.Đồng Văn, Hà Giang",748,733
+172,no_comma,3 Hai Bà Trưng Xã Sính Lủng Huyện Đồng Văn Tỉnh Hà Giang,748,733
+173,no_district,"3 Hai Bà Trưng, Xã Sính Lủng, Tỉnh Hà Giang",748,733
+174,typo,"3 Hai Bà Trưng, Xã Sníh Lủng, Huyện Đồng Văn, Tỉnh Hà Giang",748,733
+175,worst,3 hai ba trung xsinh lung hdong van ha giang,748,733
+176,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Yên Bình, Huyện Vĩnh Tường, Tỉnh Vĩnh Phúc",9082,9079
+177,no_accent,"kiet 12/4 ly thuong kiet, xa yen binh, huyen vinh tuong, tinh vinh phuc",9082,9079
+178,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Yên Bình, H.Vĩnh Tường, Vĩnh Phúc",9082,9079
+179,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Yên Bình Huyện Vĩnh Tường Tỉnh Vĩnh Phúc,9082,9079
+180,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Yên Bình, Tỉnh Vĩnh Phúc",9082,9079
+181,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Yên Bnìh, Huyện Vĩnh Tường, Tỉnh Vĩnh Phúc",9082,9079
+182,worst,kiet 12/4 ly thuong kiet xyen binh hvinh tuong vinh phuc,9082,9079
+183,clean,"Thôn Đông, Xã Chư Drăng, Huyện Krông Pa, Tỉnh Gia Lai",24094,24109
+184,no_accent,"thon dong, xa chu drang, huyen krong pa, tinh gia lai",24094,24109
+185,abbrev,"Thôn Đông, X.Chư Drăng, H.Krông Pa, Gia Lai",24094,24109
+186,no_comma,Thôn Đông Xã Chư Drăng Huyện Krông Pa Tỉnh Gia Lai,24094,24109
+187,no_district,"Thôn Đông, Xã Chư Drăng, Tỉnh Gia Lai",24094,24109
+188,typo,"Thôn Đông, Xã Chư Dărng, Huyện Krông Pa, Tỉnh Gia Lai",24094,24109
+189,worst,thon dong xchu drang hkrong pa gia lai,24094,24109
+190,clean,"12 Lê Lợi, Xã Quảng Nhâm, Huyện A Lưới, Thành phố Huế",20083,20044
+191,no_accent,"12 le loi, xa quang nham, huyen a luoi, thanh pho hue",20083,20044
+192,abbrev,"12 Lê Lợi, X.Quảng Nhâm, H.A Lưới, Huế",20083,20044
+193,no_comma,12 Lê Lợi Xã Quảng Nhâm Huyện A Lưới Thành phố Huế,20083,20044
+194,no_district,"12 Lê Lợi, Xã Quảng Nhâm, Thành phố Huế",20083,20044
+195,typo,"12 Lê Lợi, Xã Qảung Nhâm, Huyện A Lưới, Thành phố Huế",20083,20044
+196,worst,12 le loi xquang nham ha luoi hue,20083,20044
+197,clean,"45 Trần Hưng Đạo, Phường Quảng Thọ, Thành phố Sầm Sơn, Tỉnh Thanh Hóa",16528,16531
+198,no_accent,"45 tran hung dao, phuong quang tho, thanh pho sam son, tinh thanh hoa",16528,16531
+199,abbrev,"45 Trần Hưng Đạo, P.Quảng Thọ, TP.Sầm Sơn, Thanh Hóa",16528,16531
+200,no_comma,45 Trần Hưng Đạo Phường Quảng Thọ Thành phố Sầm Sơn Tỉnh Thanh Hóa,16528,16531
+201,no_district,"45 Trần Hưng Đạo, Phường Quảng Thọ, Tỉnh Thanh Hóa",16528,16531
+202,typo,"45 Trần Hưng Đạo, Phường Quảng hTọ, Thành phố Sầm Sơn, Tỉnh Thanh Hóa",16528,16531
+203,worst,45 tran hung dao pquang tho tpsam son thanh hoa,16528,16531
+204,clean,"Số 7 Nguyễn Huệ, Xã Văn Quán, Huyện Lập Thạch, Tỉnh Vĩnh Phúc",8845,8842
+205,no_accent,"so 7 nguyen hue, xa van quan, huyen lap thach, tinh vinh phuc",8845,8842
+206,abbrev,"Số 7 Nguyễn Huệ, X.Văn Quán, H.Lập Thạch, Vĩnh Phúc",8845,8842
+207,no_comma,Số 7 Nguyễn Huệ Xã Văn Quán Huyện Lập Thạch Tỉnh Vĩnh Phúc,8845,8842
+208,no_district,"Số 7 Nguyễn Huệ, Xã Văn Quán, Tỉnh Vĩnh Phúc",8845,8842
+209,typo,"Số 7 Nguyễn Huệ, Xã Văn Qáun, Huyện Lập Thạch, Tỉnh Vĩnh Phúc",8845,8842
+210,worst,so 7 nguyen hue xvan quan hlap thach vinh phuc,8845,8842
+211,clean,"12 Lê Lợi, Xã Hồng Bạch, Huyện Đông Hưng, Tỉnh Thái Bình",12778,12754
+212,no_accent,"12 le loi, xa hong bach, huyen dong hung, tinh thai binh",12778,12754
+213,abbrev,"12 Lê Lợi, X.Hồng Bạch, H.Đông Hưng, Thái Bình",12778,12754
+214,no_comma,12 Lê Lợi Xã Hồng Bạch Huyện Đông Hưng Tỉnh Thái Bình,12778,12754
+215,no_district,"12 Lê Lợi, Xã Hồng Bạch, Tỉnh Thái Bình",12778,12754
+216,typo,"12 Lê Lợi, Xã Hồng Bạhc, Huyện Đông Hưng, Tỉnh Thái Bình",12778,12754
+217,worst,12 le loi xhong bach hdong hung thai binh,12778,12754
+218,clean,"Tổ 5, Xã Quảng Công, Huyện Quảng Điền, Thành phố Huế",19879,19873
+219,no_accent,"to 5, xa quang cong, huyen quang dien, thanh pho hue",19879,19873
+220,abbrev,"Tổ 5, X.Quảng Công, H.Quảng Điền, Huế",19879,19873
+221,no_comma,Tổ 5 Xã Quảng Công Huyện Quảng Điền Thành phố Huế,19879,19873
+222,no_district,"Tổ 5, Xã Quảng Công, Thành phố Huế",19879,19873
+223,typo,"Tổ 5, Xã Qunảg Công, Huyện Quảng Điền, Thành phố Huế",19879,19873
+224,worst,to 5 xquang cong hquang dien hue,19879,19873
+225,clean,"Thôn Đông, Thị trấn Đình Cả, Huyện Võ Nhai, Tỉnh Thái Nguyên",5716,5716
+226,no_accent,"thon dong, thi tran dinh ca, huyen vo nhai, tinh thai nguyen",5716,5716
+227,abbrev,"Thôn Đông, TT.Đình Cả, H.Võ Nhai, Thái Nguyên",5716,5716
+228,no_comma,Thôn Đông Thị trấn Đình Cả Huyện Võ Nhai Tỉnh Thái Nguyên,5716,5716
+229,no_district,"Thôn Đông, Thị trấn Đình Cả, Tỉnh Thái Nguyên",5716,5716
+230,typo,"Thôn Đông, Thị trnấ Đình Cả, Huyện Võ Nhai, Tỉnh Thái Nguyên",5716,5716
+231,worst,thon dong ttdinh ca hvo nhai thai nguyen,5716,5716
+232,clean,"12 Lê Lợi, Xã Thanh Hối, Huyện Tân Lạc, Tỉnh Hòa Bình",5167,5128
+233,no_accent,"12 le loi, xa thanh hoi, huyen tan lac, tinh hoa binh",5167,5128
+234,abbrev,"12 Lê Lợi, X.Thanh Hối, H.Tân Lạc, Hòa Bình",5167,5128
+235,no_comma,12 Lê Lợi Xã Thanh Hối Huyện Tân Lạc Tỉnh Hòa Bình,5167,5128
+236,no_district,"12 Lê Lợi, Xã Thanh Hối, Tỉnh Hòa Bình",5167,5128
+237,typo,"12 Lê Lợi, Xã Thnah Hối, Huyện Tân Lạc, Tỉnh Hòa Bình",5167,5128
+238,worst,12 le loi xthanh hoi htan lac hoa binh,5167,5128
+239,clean,"Tổ 5, Xã Xuân Thịnh, Thị xã Sông Cầu, Tỉnh Phú Yên",22069,22051
+240,no_accent,"to 5, xa xuan thinh, thi xa song cau, tinh phu yen",22069,22051
+241,abbrev,"Tổ 5, X.Xuân Thịnh, TX.Sông Cầu, Phú Yên",22069,22051
+242,no_comma,Tổ 5 Xã Xuân Thịnh Thị xã Sông Cầu Tỉnh Phú Yên,22069,22051
+243,no_district,"Tổ 5, Xã Xuân Thịnh, Tỉnh Phú Yên",22069,22051
+244,typo,"Tổ 5, Xã uXân Thịnh, Thị xã Sông Cầu, Tỉnh Phú Yên",22069,22051
+245,worst,to 5 xxuan thinh txsong cau phu yen,22069,22051
+246,clean,"Tổ 5, Xã An Bình, Huyện Lạc Thủy, Tỉnh Hòa Bình",5428,5425
+247,no_accent,"to 5, xa an binh, huyen lac thuy, tinh hoa binh",5428,5425
+248,abbrev,"Tổ 5, X.An Bình, H.Lạc Thủy, Hòa Bình",5428,5425
+249,no_comma,Tổ 5 Xã An Bình Huyện Lạc Thủy Tỉnh Hòa Bình,5428,5425
+250,no_district,"Tổ 5, Xã An Bình, Tỉnh Hòa Bình",5428,5425
+251,typo,"Tổ 5, Xã An Bình, Huyện Lạc Thủy, Tỉnh Hòa Bình",5428,5425
+252,worst,to 5 xan binh hlac thuy hoa binh,5428,5425
+253,clean,"88 Quang Trung, Xã Tam Giang, Huyện Núi Thành, Tỉnh Quảng Nam",20995,20965
+254,no_accent,"88 quang trung, xa tam giang, huyen nui thanh, tinh quang nam",20995,20965
+255,abbrev,"88 Quang Trung, X.Tam Giang, H.Núi Thành, Quảng Nam",20995,20965
+256,no_comma,88 Quang Trung Xã Tam Giang Huyện Núi Thành Tỉnh Quảng Nam,20995,20965
+257,no_district,"88 Quang Trung, Xã Tam Giang, Tỉnh Quảng Nam",20995,20965
+258,typo,"88 Quang Trung, Xã Tam Ginag, Huyện Núi Thành, Tỉnh Quảng Nam",20995,20965
+259,worst,88 quang trung xtam giang hnui thanh quang nam,20995,20965
+260,clean,"45 Trần Hưng Đạo, Phường Mỹ An, Quận Ngũ Hành Sơn, Thành phố Đà Nẵng",20284,20285
+261,no_accent,"45 tran hung dao, phuong my an, quan ngu hanh son, thanh pho da nang",20284,20285
+262,abbrev,"45 Trần Hưng Đạo, P.Mỹ An, Q.Ngũ Hành Sơn, Đà Nẵng",20284,20285
+263,no_comma,45 Trần Hưng Đạo Phường Mỹ An Quận Ngũ Hành Sơn Thành phố Đà Nẵng,20284,20285
+264,no_district,"45 Trần Hưng Đạo, Phường Mỹ An, Thành phố Đà Nẵng",20284,20285
+265,typo,"45 Trần Hưng Đạo, Phường Mỹ An, Quận Ngũ Hành Sơn, Thành phố Đà Nẵng",20284,20285
+266,worst,45 tran hung dao pmy an qngu hanh son da nang,20284,20285
+267,clean,"Ấp 3, Xã Thọ Dân, Huyện Triệu Sơn, Tỉnh Thanh Hóa",15742,15763
+268,no_accent,"ap 3, xa tho dan, huyen trieu son, tinh thanh hoa",15742,15763
+269,abbrev,"Ấp 3, X.Thọ Dân, H.Triệu Sơn, Thanh Hóa",15742,15763
+270,no_comma,Ấp 3 Xã Thọ Dân Huyện Triệu Sơn Tỉnh Thanh Hóa,15742,15763
+271,no_district,"Ấp 3, Xã Thọ Dân, Tỉnh Thanh Hóa",15742,15763
+272,typo,"Ấp 3, Xã Thọ âDn, Huyện Triệu Sơn, Tỉnh Thanh Hóa",15742,15763
+273,worst,ap 3 xtho dan htrieu son thanh hoa,15742,15763
+274,clean,"102/7 Phan Đình Phùng, Xã Trung Lèng Hồ, Huyện Bát Xát, Tỉnh Lào Cai",2731,2728
+275,no_accent,"102/7 phan dinh phung, xa trung leng ho, huyen bat xat, tinh lao cai",2731,2728
+276,abbrev,"102/7 Phan Đình Phùng, X.Trung Lèng Hồ, H.Bát Xát, Lào Cai",2731,2728
+277,no_comma,102/7 Phan Đình Phùng Xã Trung Lèng Hồ Huyện Bát Xát Tỉnh Lào Cai,2731,2728
+278,no_district,"102/7 Phan Đình Phùng, Xã Trung Lèng Hồ, Tỉnh Lào Cai",2731,2728
+279,typo,"102/7 Phan Đình Phùng, Xã Trnug Lèng Hồ, Huyện Bát Xát, Tỉnh Lào Cai",2731,2728
+280,worst,102/7 phan dinh phung xtrung leng ho hbat xat lao cai,2731,2728
+281,clean,"88 Quang Trung, Xã Long Hòa, Huyện Dầu Tiếng, Tỉnh Bình Dương",25792,25792
+282,no_accent,"88 quang trung, xa long hoa, huyen dau tieng, tinh binh duong",25792,25792
+283,abbrev,"88 Quang Trung, X.Long Hòa, H.Dầu Tiếng, Bình Dương",25792,25792
+284,no_comma,88 Quang Trung Xã Long Hòa Huyện Dầu Tiếng Tỉnh Bình Dương,25792,25792
+285,no_district,"88 Quang Trung, Xã Long Hòa, Tỉnh Bình Dương",25792,25792
+286,typo,"88 Quang Trung, Xã Lnog Hòa, Huyện Dầu Tiếng, Tỉnh Bình Dương",25792,25792
+287,worst,88 quang trung xlong hoa hdau tieng binh duong,25792,25792
+288,clean,"Số 7 Nguyễn Huệ, Phường An Bình B, Thành phố Hồng Ngự, Tỉnh Đồng Tháp",29986,29954
+289,no_accent,"so 7 nguyen hue, phuong an binh b, thanh pho hong ngu, tinh dong thap",29986,29954
+290,abbrev,"Số 7 Nguyễn Huệ, P.An Bình B, TP.Hồng Ngự, Đồng Tháp",29986,29954
+291,no_comma,Số 7 Nguyễn Huệ Phường An Bình B Thành phố Hồng Ngự Tỉnh Đồng Tháp,29986,29954
+292,no_district,"Số 7 Nguyễn Huệ, Phường An Bình B, Tỉnh Đồng Tháp",29986,29954
+293,typo,"Số 7 Nguyễn Huệ, Phường An Bnìh B, Thành phố Hồng Ngự, Tỉnh Đồng Tháp",29986,29954
+294,worst,so 7 nguyen hue pan binh b tphong ngu dong thap,29986,29954
+295,clean,"12 Lê Lợi, Xã Minh Châu, Huyện Vân Đồn, Tỉnh Quảng Ninh",7006,6994
+296,no_accent,"12 le loi, xa minh chau, huyen van don, tinh quang ninh",7006,6994
+297,abbrev,"12 Lê Lợi, X.Minh Châu, H.Vân Đồn, Quảng Ninh",7006,6994
+298,no_comma,12 Lê Lợi Xã Minh Châu Huyện Vân Đồn Tỉnh Quảng Ninh,7006,6994
+299,no_district,"12 Lê Lợi, Xã Minh Châu, Tỉnh Quảng Ninh",7006,6994
+300,typo,"12 Lê Lợi, Xã Mnih Châu, Huyện Vân Đồn, Tỉnh Quảng Ninh",7006,6994
+301,worst,12 le loi xminh chau hvan don quang ninh,7006,6994
+302,clean,"Tổ 5, Xã Phước Thành, Huyện Tuy Phước, Tỉnh Bình Định",21988,21985
+303,no_accent,"to 5, xa phuoc thanh, huyen tuy phuoc, tinh binh dinh",21988,21985
+304,abbrev,"Tổ 5, X.Phước Thành, H.Tuy Phước, Bình Định",21988,21985
+305,no_comma,Tổ 5 Xã Phước Thành Huyện Tuy Phước Tỉnh Bình Định,21988,21985
+306,no_district,"Tổ 5, Xã Phước Thành, Tỉnh Bình Định",21988,21985
+307,typo,"Tổ 5, Xã Phước Tàhnh, Huyện Tuy Phước, Tỉnh Bình Định",21988,21985
+308,worst,to 5 xphuoc thanh htuy phuoc binh dinh,21988,21985
+309,clean,"88 Quang Trung, Xã An Lạc, Huyện Lục Yên, Tỉnh Yên Bái",4327,4342
+310,no_accent,"88 quang trung, xa an lac, huyen luc yen, tinh yen bai",4327,4342
+311,abbrev,"88 Quang Trung, X.An Lạc, H.Lục Yên, Yên Bái",4327,4342
+312,no_comma,88 Quang Trung Xã An Lạc Huyện Lục Yên Tỉnh Yên Bái,4327,4342
+313,no_district,"88 Quang Trung, Xã An Lạc, Tỉnh Yên Bái",4327,4342
+314,typo,"88 Quang Trung, Xã An ạLc, Huyện Lục Yên, Tỉnh Yên Bái",4327,4342
+315,worst,88 quang trung xan lac hluc yen yen bai,4327,4342
+316,clean,"Số 7 Nguyễn Huệ, Phường Đông Hồ, Thành phố Hà Tiên, Tỉnh Kiên Giang",30769,30769
+317,no_accent,"so 7 nguyen hue, phuong dong ho, thanh pho ha tien, tinh kien giang",30769,30769
+318,abbrev,"Số 7 Nguyễn Huệ, P.Đông Hồ, TP.Hà Tiên, Kiên Giang",30769,30769
+319,no_comma,Số 7 Nguyễn Huệ Phường Đông Hồ Thành phố Hà Tiên Tỉnh Kiên Giang,30769,30769
+320,no_district,"Số 7 Nguyễn Huệ, Phường Đông Hồ, Tỉnh Kiên Giang",30769,30769
+321,typo,"Số 7 Nguyễn Huệ, Phường ôĐng Hồ, Thành phố Hà Tiên, Tỉnh Kiên Giang",30769,30769
+322,worst,so 7 nguyen hue pdong ho tpha tien kien giang,30769,30769
+323,clean,"Thôn Đông, Xã Đức Sơn, Huyện Anh Sơn, Tỉnh Nghệ An",17353,17329
+324,no_accent,"thon dong, xa duc son, huyen anh son, tinh nghe an",17353,17329
+325,abbrev,"Thôn Đông, X.Đức Sơn, H.Anh Sơn, Nghệ An",17353,17329
+326,no_comma,Thôn Đông Xã Đức Sơn Huyện Anh Sơn Tỉnh Nghệ An,17353,17329
+327,no_district,"Thôn Đông, Xã Đức Sơn, Tỉnh Nghệ An",17353,17329
+328,typo,"Thôn Đông, Xã ứĐc Sơn, Huyện Anh Sơn, Tỉnh Nghệ An",17353,17329
+329,worst,thon dong xduc son hanh son nghe an,17353,17329
+330,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Trà Lâm, Huyện Trà Bồng, Tỉnh Quảng Ngãi",21133,21124
+331,no_accent,"kiet 12/4 ly thuong kiet, xa tra lam, huyen tra bong, tinh quang ngai",21133,21124
+332,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Trà Lâm, H.Trà Bồng, Quảng Ngãi",21133,21124
+333,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Trà Lâm Huyện Trà Bồng Tỉnh Quảng Ngãi,21133,21124
+334,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Trà Lâm, Tỉnh Quảng Ngãi",21133,21124
+335,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Tàr Lâm, Huyện Trà Bồng, Tỉnh Quảng Ngãi",21133,21124
+336,worst,kiet 12/4 ly thuong kiet xtra lam htra bong quang ngai,21133,21124
+337,clean,"88 Quang Trung, Xã Vĩnh Hậu A, Huyện Hòa Bình, Tỉnh Bạc Liêu",31930,31927
+338,no_accent,"88 quang trung, xa vinh hau a, huyen hoa binh, tinh bac lieu",31930,31927
+339,abbrev,"88 Quang Trung, X.Vĩnh Hậu A, H.Hòa Bình, Bạc Liêu",31930,31927
+340,no_comma,88 Quang Trung Xã Vĩnh Hậu A Huyện Hòa Bình Tỉnh Bạc Liêu,31930,31927
+341,no_district,"88 Quang Trung, Xã Vĩnh Hậu A, Tỉnh Bạc Liêu",31930,31927
+342,typo,"88 Quang Trung, Xã Vĩnh Hậu A, Huyện Hòa Bình, Tỉnh Bạc Liêu",31930,31927
+343,worst,88 quang trung xvinh hau a hhoa binh bac lieu,31930,31927
+344,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Ngũ Hùng, Huyện Thanh Miện, Tỉnh Hải Dương",11275,11239
+345,no_accent,"kiet 12/4 ly thuong kiet, xa ngu hung, huyen thanh mien, tinh hai duong",11275,11239
+346,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Ngũ Hùng, H.Thanh Miện, Hải Dương",11275,11239
+347,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Ngũ Hùng Huyện Thanh Miện Tỉnh Hải Dương,11275,11239
+348,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Ngũ Hùng, Tỉnh Hải Dương",11275,11239
+349,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Ngũ Hùng, Huyện Thanh Miện, Tỉnh Hải Dương",11275,11239
+350,worst,kiet 12/4 ly thuong kiet xngu hung hthanh mien hai duong,11275,11239
+351,clean,"3 Hai Bà Trưng, Xã Pắc Ngà, Huyện Bắc Yên, Tỉnh Sơn La",3871,3871
+352,no_accent,"3 hai ba trung, xa pac nga, huyen bac yen, tinh son la",3871,3871
+353,abbrev,"3 Hai Bà Trưng, X.Pắc Ngà, H.Bắc Yên, Sơn La",3871,3871
+354,no_comma,3 Hai Bà Trưng Xã Pắc Ngà Huyện Bắc Yên Tỉnh Sơn La,3871,3871
+355,no_district,"3 Hai Bà Trưng, Xã Pắc Ngà, Tỉnh Sơn La",3871,3871
+356,typo,"3 Hai Bà Trưng, Xã Pcắ Ngà, Huyện Bắc Yên, Tỉnh Sơn La",3871,3871
+357,worst,3 hai ba trung xpac nga hbac yen son la,3871,3871
+358,clean,"88 Quang Trung, Xã Hoàng Thu Phố, Huyện Bắc Hà, Tỉnh Lào Cai",2863,2839
+359,no_accent,"88 quang trung, xa hoang thu pho, huyen bac ha, tinh lao cai",2863,2839
+360,abbrev,"88 Quang Trung, X.Hoàng Thu Phố, H.Bắc Hà, Lào Cai",2863,2839
+361,no_comma,88 Quang Trung Xã Hoàng Thu Phố Huyện Bắc Hà Tỉnh Lào Cai,2863,2839
+362,no_district,"88 Quang Trung, Xã Hoàng Thu Phố, Tỉnh Lào Cai",2863,2839
+363,typo,"88 Quang Trung, Xã oHàng Thu Phố, Huyện Bắc Hà, Tỉnh Lào Cai",2863,2839
+364,worst,88 quang trung xhoang thu pho hbac ha lao cai,2863,2839
+365,clean,"88 Quang Trung, Xã Tiêu Động, Huyện Bình Lục, Tỉnh Hà Nam",13558,13558
+366,no_accent,"88 quang trung, xa tieu dong, huyen binh luc, tinh ha nam",13558,13558
+367,abbrev,"88 Quang Trung, X.Tiêu Động, H.Bình Lục, Hà Nam",13558,13558
+368,no_comma,88 Quang Trung Xã Tiêu Động Huyện Bình Lục Tỉnh Hà Nam,13558,13558
+369,no_district,"88 Quang Trung, Xã Tiêu Động, Tỉnh Hà Nam",13558,13558
+370,typo,"88 Quang Trung, Xã Tiêu Động, Huyện Bình Lục, Tỉnh Hà Nam",13558,13558
+371,worst,88 quang trung xtieu dong hbinh luc ha nam,13558,13558
+372,clean,"Tổ 5, Xã Quỳnh Liên, Thị xã Hoàng Mai, Tỉnh Nghệ An",17137,17125
+373,no_accent,"to 5, xa quynh lien, thi xa hoang mai, tinh nghe an",17137,17125
+374,abbrev,"Tổ 5, X.Quỳnh Liên, TX.Hoàng Mai, Nghệ An",17137,17125
+375,no_comma,Tổ 5 Xã Quỳnh Liên Thị xã Hoàng Mai Tỉnh Nghệ An,17137,17125
+376,no_district,"Tổ 5, Xã Quỳnh Liên, Tỉnh Nghệ An",17137,17125
+377,typo,"Tổ 5, Xã Quỳnh Liên, Thị xã Hoàng Mai, Tỉnh Nghệ An",17137,17125
+378,worst,to 5 xquynh lien txhoang mai nghe an,17137,17125
+379,clean,"45 Trần Hưng Đạo, Thị trấn Mậu A, Huyện Văn Yên, Tỉnh Yên Bái",4375,4375
+380,no_accent,"45 tran hung dao, thi tran mau a, huyen van yen, tinh yen bai",4375,4375
+381,abbrev,"45 Trần Hưng Đạo, TT.Mậu A, H.Văn Yên, Yên Bái",4375,4375
+382,no_comma,45 Trần Hưng Đạo Thị trấn Mậu A Huyện Văn Yên Tỉnh Yên Bái,4375,4375
+383,no_district,"45 Trần Hưng Đạo, Thị trấn Mậu A, Tỉnh Yên Bái",4375,4375
+384,typo,"45 Trần Hưng Đạo, Thị trấn Mậu A, Huyện Văn Yên, Tỉnh Yên Bái",4375,4375
+385,worst,45 tran hung dao ttmau a hvan yen yen bai,4375,4375
+386,clean,"3 Hai Bà Trưng, Thị trấn Liễu Đề, Huyện Nghĩa Hưng, Tỉnh Nam Định",13891,13891
+387,no_accent,"3 hai ba trung, thi tran lieu de, huyen nghia hung, tinh nam dinh",13891,13891
+388,abbrev,"3 Hai Bà Trưng, TT.Liễu Đề, H.Nghĩa Hưng, Nam Định",13891,13891
+389,no_comma,3 Hai Bà Trưng Thị trấn Liễu Đề Huyện Nghĩa Hưng Tỉnh Nam Định,13891,13891
+390,no_district,"3 Hai Bà Trưng, Thị trấn Liễu Đề, Tỉnh Nam Định",13891,13891
+391,typo,"3 Hai Bà Trưng, Thị trấn Lễiu Đề, Huyện Nghĩa Hưng, Tỉnh Nam Định",13891,13891
+392,worst,3 hai ba trung ttlieu de hnghia hung nam dinh,13891,13891
+393,clean,"Ấp 3, Xã Sơn Cẩm, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",5653,5482
+394,no_accent,"ap 3, xa son cam, thanh pho thai nguyen, tinh thai nguyen",5653,5482
+395,abbrev,"Ấp 3, X.Sơn Cẩm, TP.Thái Nguyên, Thái Nguyên",5653,5482
+396,no_comma,Ấp 3 Xã Sơn Cẩm Thành phố Thái Nguyên Tỉnh Thái Nguyên,5653,5482
+397,no_district,"Ấp 3, Xã Sơn Cẩm, Tỉnh Thái Nguyên",5653,5482
+398,typo,"Ấp 3, Xã Sơn ẩCm, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",5653,5482
+399,worst,ap 3 xson cam tpthai nguyen thai nguyen,5653,5482
+400,clean,"Ấp 3, Xã Xuân Thọ 1, Thị xã Sông Cầu, Tỉnh Phú Yên",22075,22075
+401,no_accent,"ap 3, xa xuan tho 1, thi xa song cau, tinh phu yen",22075,22075
+402,abbrev,"Ấp 3, X.Xuân Thọ 1, TX.Sông Cầu, Phú Yên",22075,22075
+403,no_comma,Ấp 3 Xã Xuân Thọ 1 Thị xã Sông Cầu Tỉnh Phú Yên,22075,22075
+404,no_district,"Ấp 3, Xã Xuân Thọ 1, Tỉnh Phú Yên",22075,22075
+405,typo,"Ấp 3, Xã Xunâ Thọ 1, Thị xã Sông Cầu, Tỉnh Phú Yên",22075,22075
+406,worst,ap 3 xxuan tho 1 txsong cau phu yen,22075,22075
+407,clean,"12 Lê Lợi, Phường Quảng Vinh, Thành phố Sầm Sơn, Tỉnh Thanh Hóa",16534,16516
+408,no_accent,"12 le loi, phuong quang vinh, thanh pho sam son, tinh thanh hoa",16534,16516
+409,abbrev,"12 Lê Lợi, P.Quảng Vinh, TP.Sầm Sơn, Thanh Hóa",16534,16516
+410,no_comma,12 Lê Lợi Phường Quảng Vinh Thành phố Sầm Sơn Tỉnh Thanh Hóa,16534,16516
+411,no_district,"12 Lê Lợi, Phường Quảng Vinh, Tỉnh Thanh Hóa",16534,16516
+412,typo,"12 Lê Lợi, Phường Qảung Vinh, Thành phố Sầm Sơn, Tỉnh Thanh Hóa",16534,16516
+413,worst,12 le loi pquang vinh tpsam son thanh hoa,16534,16516
+414,clean,"3 Hai Bà Trưng, Xã Nha Bích, Thị xã Chơn Thành, Tỉnh Bình Phước",25450,25450
+415,no_accent,"3 hai ba trung, xa nha bich, thi xa chon thanh, tinh binh phuoc",25450,25450
+416,abbrev,"3 Hai Bà Trưng, X.Nha Bích, TX.Chơn Thành, Bình Phước",25450,25450
+417,no_comma,3 Hai Bà Trưng Xã Nha Bích Thị xã Chơn Thành Tỉnh Bình Phước,25450,25450
+418,no_district,"3 Hai Bà Trưng, Xã Nha Bích, Tỉnh Bình Phước",25450,25450
+419,typo,"3 Hai Bà Trưng, Xã Nah Bích, Thị xã Chơn Thành, Tỉnh Bình Phước",25450,25450
+420,worst,3 hai ba trung xnha bich txchon thanh binh phuoc,25450,25450
+421,clean,"102/7 Phan Đình Phùng, Xã Sơn Trung, Huyện Sơn Hà, Tỉnh Quảng Ngãi",21310,21319
+422,no_accent,"102/7 phan dinh phung, xa son trung, huyen son ha, tinh quang ngai",21310,21319
+423,abbrev,"102/7 Phan Đình Phùng, X.Sơn Trung, H.Sơn Hà, Quảng Ngãi",21310,21319
+424,no_comma,102/7 Phan Đình Phùng Xã Sơn Trung Huyện Sơn Hà Tỉnh Quảng Ngãi,21310,21319
+425,no_district,"102/7 Phan Đình Phùng, Xã Sơn Trung, Tỉnh Quảng Ngãi",21310,21319
+426,typo,"102/7 Phan Đình Phùng, Xã Sơn Trung, Huyện Sơn Hà, Tỉnh Quảng Ngãi",21310,21319
+427,worst,102/7 phan dinh phung xson trung hson ha quang ngai,21310,21319
+428,clean,"12 Lê Lợi, Phường Bằng An, Thị xã Quế Võ, Tỉnh Bắc Ninh",9262,9247
+429,no_accent,"12 le loi, phuong bang an, thi xa que vo, tinh bac ninh",9262,9247
+430,abbrev,"12 Lê Lợi, P.Bằng An, TX.Quế Võ, Bắc Ninh",9262,9247
+431,no_comma,12 Lê Lợi Phường Bằng An Thị xã Quế Võ Tỉnh Bắc Ninh,9262,9247
+432,no_district,"12 Lê Lợi, Phường Bằng An, Tỉnh Bắc Ninh",9262,9247
+433,typo,"12 Lê Lợi, Phường ằBng An, Thị xã Quế Võ, Tỉnh Bắc Ninh",9262,9247
+434,worst,12 le loi pbang an txque vo bac ninh,9262,9247
+435,clean,"102/7 Phan Đình Phùng, Phường Bùi Thị Xuân, Thành phố Quy Nhơn, Tỉnh Bình Định",21589,21589
+436,no_accent,"102/7 phan dinh phung, phuong bui thi xuan, thanh pho quy nhon, tinh binh dinh",21589,21589
+437,abbrev,"102/7 Phan Đình Phùng, P.Bùi Thị Xuân, TP.Quy Nhơn, Bình Định",21589,21589
+438,no_comma,102/7 Phan Đình Phùng Phường Bùi Thị Xuân Thành phố Quy Nhơn Tỉnh Bình Định,21589,21589
+439,no_district,"102/7 Phan Đình Phùng, Phường Bùi Thị Xuân, Tỉnh Bình Định",21589,21589
+440,typo,"102/7 Phan Đình Phùng, Phường Bùi Thị uXân, Thành phố Quy Nhơn, Tỉnh Bình Định",21589,21589
+441,worst,102/7 phan dinh phung pbui thi xuan tpquy nhon binh dinh,21589,21589
+442,clean,"Tổ 5, Xã Bình Minh, Huyện Thăng Bình, Tỉnh Quảng Nam",20812,20794
+443,no_accent,"to 5, xa binh minh, huyen thang binh, tinh quang nam",20812,20794
+444,abbrev,"Tổ 5, X.Bình Minh, H.Thăng Bình, Quảng Nam",20812,20794
+445,no_comma,Tổ 5 Xã Bình Minh Huyện Thăng Bình Tỉnh Quảng Nam,20812,20794
+446,no_district,"Tổ 5, Xã Bình Minh, Tỉnh Quảng Nam",20812,20794
+447,typo,"Tổ 5, Xã Bình Mnih, Huyện Thăng Bình, Tỉnh Quảng Nam",20812,20794
+448,worst,to 5 xbinh minh hthang binh quang nam,20812,20794
+449,clean,"Tổ 5, Xã Phú Xuân, Thành phố Thái Bình, Tỉnh Thái Bình",12463,12452
+450,no_accent,"to 5, xa phu xuan, thanh pho thai binh, tinh thai binh",12463,12452
+451,abbrev,"Tổ 5, X.Phú Xuân, TP.Thái Bình, Thái Bình",12463,12452
+452,no_comma,Tổ 5 Xã Phú Xuân Thành phố Thái Bình Tỉnh Thái Bình,12463,12452
+453,no_district,"Tổ 5, Xã Phú Xuân, Tỉnh Thái Bình",12463,12452
+454,typo,"Tổ 5, Xã Phú uXân, Thành phố Thái Bình, Tỉnh Thái Bình",12463,12452
+455,worst,to 5 xphu xuan tpthai binh thai binh,12463,12452
+456,clean,"102/7 Phan Đình Phùng, Xã Hoằng Trinh, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",15895,15910
+457,no_accent,"102/7 phan dinh phung, xa hoang trinh, huyen hoang hoa, tinh thanh hoa",15895,15910
+458,abbrev,"102/7 Phan Đình Phùng, X.Hoằng Trinh, H.Hoằng Hóa, Thanh Hóa",15895,15910
+459,no_comma,102/7 Phan Đình Phùng Xã Hoằng Trinh Huyện Hoằng Hóa Tỉnh Thanh Hóa,15895,15910
+460,no_district,"102/7 Phan Đình Phùng, Xã Hoằng Trinh, Tỉnh Thanh Hóa",15895,15910
+461,typo,"102/7 Phan Đình Phùng, Xã Hoằng Trihn, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",15895,15910
+462,worst,102/7 phan dinh phung xhoang trinh hhoang hoa thanh hoa,15895,15910
+463,clean,"45 Trần Hưng Đạo, Xã Mường Bang, Huyện Phù Yên, Tỉnh Sơn La",3964,3943
+464,no_accent,"45 tran hung dao, xa muong bang, huyen phu yen, tinh son la",3964,3943
+465,abbrev,"45 Trần Hưng Đạo, X.Mường Bang, H.Phù Yên, Sơn La",3964,3943
+466,no_comma,45 Trần Hưng Đạo Xã Mường Bang Huyện Phù Yên Tỉnh Sơn La,3964,3943
+467,no_district,"45 Trần Hưng Đạo, Xã Mường Bang, Tỉnh Sơn La",3964,3943
+468,typo,"45 Trần Hưng Đạo, Xã Mường Bnag, Huyện Phù Yên, Tỉnh Sơn La",3964,3943
+469,worst,45 tran hung dao xmuong bang hphu yen son la,3964,3943
+470,clean,"102/7 Phan Đình Phùng, Xã Phụng Thượng, Huyện Phúc Thọ, Thành phố Hà Nội",9769,9715
+471,no_accent,"102/7 phan dinh phung, xa phung thuong, huyen phuc tho, thanh pho ha noi",9769,9715
+472,abbrev,"102/7 Phan Đình Phùng, X.Phụng Thượng, H.Phúc Thọ, HN",9769,9715
+473,no_comma,102/7 Phan Đình Phùng Xã Phụng Thượng Huyện Phúc Thọ Thành phố Hà Nội,9769,9715
+474,no_district,"102/7 Phan Đình Phùng, Xã Phụng Thượng, Thành phố Hà Nội",9769,9715
+475,typo,"102/7 Phan Đình Phùng, Xã Phụgn Thượng, Huyện Phúc Thọ, Thành phố Hà Nội",9769,9715
+476,worst,102/7 phan dinh phung xphung thuong hphuc tho hn,9769,9715
+477,clean,"3 Hai Bà Trưng, Phường Mỹ Phú, Thành phố Cao Lãnh, Tỉnh Đồng Tháp",29888,29888
+478,no_accent,"3 hai ba trung, phuong my phu, thanh pho cao lanh, tinh dong thap",29888,29888
+479,abbrev,"3 Hai Bà Trưng, P.Mỹ Phú, TP.Cao Lãnh, Đồng Tháp",29888,29888
+480,no_comma,3 Hai Bà Trưng Phường Mỹ Phú Thành phố Cao Lãnh Tỉnh Đồng Tháp,29888,29888
+481,no_district,"3 Hai Bà Trưng, Phường Mỹ Phú, Tỉnh Đồng Tháp",29888,29888
+482,typo,"3 Hai Bà Trưng, Phường ỹM Phú, Thành phố Cao Lãnh, Tỉnh Đồng Tháp",29888,29888
+483,worst,3 hai ba trung pmy phu tpcao lanh dong thap,29888,29888
+484,clean,"Thôn Đông, Xã Khánh Mậu, Huyện Yên Khánh, Tỉnh Ninh Bình",14593,14614
+485,no_accent,"thon dong, xa khanh mau, huyen yen khanh, tinh ninh binh",14593,14614
+486,abbrev,"Thôn Đông, X.Khánh Mậu, H.Yên Khánh, Ninh Bình",14593,14614
+487,no_comma,Thôn Đông Xã Khánh Mậu Huyện Yên Khánh Tỉnh Ninh Bình,14593,14614
+488,no_district,"Thôn Đông, Xã Khánh Mậu, Tỉnh Ninh Bình",14593,14614
+489,typo,"Thôn Đông, Xã hKánh Mậu, Huyện Yên Khánh, Tỉnh Ninh Bình",14593,14614
+490,worst,thon dong xkhanh mau hyen khanh ninh binh,14593,14614
+491,clean,"Ấp 3, Xã Đào Viên, Thị xã Quế Võ, Tỉnh Bắc Ninh",9301,9301
+492,no_accent,"ap 3, xa dao vien, thi xa que vo, tinh bac ninh",9301,9301
+493,abbrev,"Ấp 3, X.Đào Viên, TX.Quế Võ, Bắc Ninh",9301,9301
+494,no_comma,Ấp 3 Xã Đào Viên Thị xã Quế Võ Tỉnh Bắc Ninh,9301,9301
+495,no_district,"Ấp 3, Xã Đào Viên, Tỉnh Bắc Ninh",9301,9301
+496,typo,"Ấp 3, Xã Đào Vêin, Thị xã Quế Võ, Tỉnh Bắc Ninh",9301,9301
+497,worst,ap 3 xdao vien txque vo bac ninh,9301,9301
+498,clean,"88 Quang Trung, Xã Thạnh Hội, Thành phố Tân Uyên, Tỉnh Bình Dương",25937,25891
+499,no_accent,"88 quang trung, xa thanh hoi, thanh pho tan uyen, tinh binh duong",25937,25891
+500,abbrev,"88 Quang Trung, X.Thạnh Hội, TP.Tân Uyên, Bình Dương",25937,25891
+501,no_comma,88 Quang Trung Xã Thạnh Hội Thành phố Tân Uyên Tỉnh Bình Dương,25937,25891
+502,no_district,"88 Quang Trung, Xã Thạnh Hội, Tỉnh Bình Dương",25937,25891
+503,typo,"88 Quang Trung, Xã Thnạh Hội, Thành phố Tân Uyên, Tỉnh Bình Dương",25937,25891
+504,worst,88 quang trung xthanh hoi tptan uyen binh duong,25937,25891
+505,clean,"Thôn Đông, Xã Bình Kiến, Thành phố Tuy Hòa, Tỉnh Phú Yên",22045,22045
+506,no_accent,"thon dong, xa binh kien, thanh pho tuy hoa, tinh phu yen",22045,22045
+507,abbrev,"Thôn Đông, X.Bình Kiến, TP.Tuy Hòa, Phú Yên",22045,22045
+508,no_comma,Thôn Đông Xã Bình Kiến Thành phố Tuy Hòa Tỉnh Phú Yên,22045,22045
+509,no_district,"Thôn Đông, Xã Bình Kiến, Tỉnh Phú Yên",22045,22045
+510,typo,"Thôn Đông, Xã ìBnh Kiến, Thành phố Tuy Hòa, Tỉnh Phú Yên",22045,22045
+511,worst,thon dong xbinh kien tptuy hoa phu yen,22045,22045
+512,clean,"Tổ 5, Xã Phú Lộc, Huyện Hậu Lộc, Tỉnh Thanh Hóa",16072,16072
+513,no_accent,"to 5, xa phu loc, huyen hau loc, tinh thanh hoa",16072,16072
+514,abbrev,"Tổ 5, X.Phú Lộc, H.Hậu Lộc, Thanh Hóa",16072,16072
+515,no_comma,Tổ 5 Xã Phú Lộc Huyện Hậu Lộc Tỉnh Thanh Hóa,16072,16072
+516,no_district,"Tổ 5, Xã Phú Lộc, Tỉnh Thanh Hóa",16072,16072
+517,typo,"Tổ 5, Xã Phú Lcộ, Huyện Hậu Lộc, Tỉnh Thanh Hóa",16072,16072
+518,worst,to 5 xphu loc hhau loc thanh hoa,16072,16072
+519,clean,"Tổ 5, Xã Vĩnh Phước B, Huyện Gò Quao, Tỉnh Kiên Giang",30976,30952
+520,no_accent,"to 5, xa vinh phuoc b, huyen go quao, tinh kien giang",30976,30952
+521,abbrev,"Tổ 5, X.Vĩnh Phước B, H.Gò Quao, Kiên Giang",30976,30952
+522,no_comma,Tổ 5 Xã Vĩnh Phước B Huyện Gò Quao Tỉnh Kiên Giang,30976,30952
+523,no_district,"Tổ 5, Xã Vĩnh Phước B, Tỉnh Kiên Giang",30976,30952
+524,typo,"Tổ 5, Xã Vnĩh Phước B, Huyện Gò Quao, Tỉnh Kiên Giang",30976,30952
+525,worst,to 5 xvinh phuoc b hgo quao kien giang,30976,30952
+526,clean,"3 Hai Bà Trưng, Xã Nam Hưng, Huyện Tiền Hải, Tỉnh Thái Bình",13066,13066
+527,no_accent,"3 hai ba trung, xa nam hung, huyen tien hai, tinh thai binh",13066,13066
+528,abbrev,"3 Hai Bà Trưng, X.Nam Hưng, H.Tiền Hải, Thái Bình",13066,13066
+529,no_comma,3 Hai Bà Trưng Xã Nam Hưng Huyện Tiền Hải Tỉnh Thái Bình,13066,13066
+530,no_district,"3 Hai Bà Trưng, Xã Nam Hưng, Tỉnh Thái Bình",13066,13066
+531,typo,"3 Hai Bà Trưng, Xã Nam Hnưg, Huyện Tiền Hải, Tỉnh Thái Bình",13066,13066
+532,worst,3 hai ba trung xnam hung htien hai thai binh,13066,13066
+533,clean,"3 Hai Bà Trưng, Xã Nhân Trạch, Huyện Bố Trạch, Tỉnh Quảng Bình",19189,19198
+534,no_accent,"3 hai ba trung, xa nhan trach, huyen bo trach, tinh quang binh",19189,19198
+535,abbrev,"3 Hai Bà Trưng, X.Nhân Trạch, H.Bố Trạch, Quảng Bình",19189,19198
+536,no_comma,3 Hai Bà Trưng Xã Nhân Trạch Huyện Bố Trạch Tỉnh Quảng Bình,19189,19198
+537,no_district,"3 Hai Bà Trưng, Xã Nhân Trạch, Tỉnh Quảng Bình",19189,19198
+538,typo,"3 Hai Bà Trưng, Xã Nhân Trcạh, Huyện Bố Trạch, Tỉnh Quảng Bình",19189,19198
+539,worst,3 hai ba trung xnhan trach hbo trach quang binh,19189,19198
+540,clean,"Tổ 5, Xã Quài Tở, Huyện Tuần Giáo, Tỉnh Điện Biên",3295,3295
+541,no_accent,"to 5, xa quai to, huyen tuan giao, tinh dien bien",3295,3295
+542,abbrev,"Tổ 5, X.Quài Tở, H.Tuần Giáo, Điện Biên",3295,3295
+543,no_comma,Tổ 5 Xã Quài Tở Huyện Tuần Giáo Tỉnh Điện Biên,3295,3295
+544,no_district,"Tổ 5, Xã Quài Tở, Tỉnh Điện Biên",3295,3295
+545,typo,"Tổ 5, Xã Quài Tở, Huyện Tuần Giáo, Tỉnh Điện Biên",3295,3295
+546,worst,to 5 xquai to htuan giao dien bien,3295,3295
+547,clean,"3 Hai Bà Trưng, Xã Phú Phúc, Huyện Lý Nhân, Tỉnh Hà Nam",13621,13627
+548,no_accent,"3 hai ba trung, xa phu phuc, huyen ly nhan, tinh ha nam",13621,13627
+549,abbrev,"3 Hai Bà Trưng, X.Phú Phúc, H.Lý Nhân, Hà Nam",13621,13627
+550,no_comma,3 Hai Bà Trưng Xã Phú Phúc Huyện Lý Nhân Tỉnh Hà Nam,13621,13627
+551,no_district,"3 Hai Bà Trưng, Xã Phú Phúc, Tỉnh Hà Nam",13621,13627
+552,typo,"3 Hai Bà Trưng, Xã Phú Púhc, Huyện Lý Nhân, Tỉnh Hà Nam",13621,13627
+553,worst,3 hai ba trung xphu phuc hly nhan ha nam,13621,13627
+554,clean,"Số 7 Nguyễn Huệ, Xã Như Cố, Huyện Chợ Mới, Tỉnh Bắc Kạn",2122,2086
+555,no_accent,"so 7 nguyen hue, xa nhu co, huyen cho moi, tinh bac kan",2122,2086
+556,abbrev,"Số 7 Nguyễn Huệ, X.Như Cố, H.Chợ Mới, Bắc Kạn",2122,2086
+557,no_comma,Số 7 Nguyễn Huệ Xã Như Cố Huyện Chợ Mới Tỉnh Bắc Kạn,2122,2086
+558,no_district,"Số 7 Nguyễn Huệ, Xã Như Cố, Tỉnh Bắc Kạn",2122,2086
+559,typo,"Số 7 Nguyễn Huệ, Xã Nưh Cố, Huyện Chợ Mới, Tỉnh Bắc Kạn",2122,2086
+560,worst,so 7 nguyen hue xnhu co hcho moi bac kan,2122,2086
+561,clean,"Thôn Đông, Xã Nam Phúc Thăng, Huyện Cẩm Xuyên, Tỉnh Hà Tĩnh",18712,18676
+562,no_accent,"thon dong, xa nam phuc thang, huyen cam xuyen, tinh ha tinh",18712,18676
+563,abbrev,"Thôn Đông, X.Nam Phúc Thăng, H.Cẩm Xuyên, Hà Tĩnh",18712,18676
+564,no_comma,Thôn Đông Xã Nam Phúc Thăng Huyện Cẩm Xuyên Tỉnh Hà Tĩnh,18712,18676
+565,no_district,"Thôn Đông, Xã Nam Phúc Thăng, Tỉnh Hà Tĩnh",18712,18676
+566,typo,"Thôn Đông, Xã Nam Phúc Thăgn, Huyện Cẩm Xuyên, Tỉnh Hà Tĩnh",18712,18676
+567,worst,thon dong xnam phuc thang hcam xuyen ha tinh,18712,18676
+568,clean,"Thôn Đông, Xã Đồng Kho, Huyện Tánh Linh, Tỉnh Bình Thuận",23173,23173
+569,no_accent,"thon dong, xa dong kho, huyen tanh linh, tinh binh thuan",23173,23173
+570,abbrev,"Thôn Đông, X.Đồng Kho, H.Tánh Linh, Bình Thuận",23173,23173
+571,no_comma,Thôn Đông Xã Đồng Kho Huyện Tánh Linh Tỉnh Bình Thuận,23173,23173
+572,no_district,"Thôn Đông, Xã Đồng Kho, Tỉnh Bình Thuận",23173,23173
+573,typo,"Thôn Đông, Xã Đồng Koh, Huyện Tánh Linh, Tỉnh Bình Thuận",23173,23173
+574,worst,thon dong xdong kho htanh linh binh thuan,23173,23173
+575,clean,"Số 7 Nguyễn Huệ, Xã Hoằng Đạo, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",15946,15865
+576,no_accent,"so 7 nguyen hue, xa hoang dao, huyen hoang hoa, tinh thanh hoa",15946,15865
+577,abbrev,"Số 7 Nguyễn Huệ, X.Hoằng Đạo, H.Hoằng Hóa, Thanh Hóa",15946,15865
+578,no_comma,Số 7 Nguyễn Huệ Xã Hoằng Đạo Huyện Hoằng Hóa Tỉnh Thanh Hóa,15946,15865
+579,no_district,"Số 7 Nguyễn Huệ, Xã Hoằng Đạo, Tỉnh Thanh Hóa",15946,15865
+580,typo,"Số 7 Nguyễn Huệ, Xã Hoằng Đạo, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",15946,15865
+581,worst,so 7 nguyen hue xhoang dao hhoang hoa thanh hoa,15946,15865
+582,clean,"102/7 Phan Đình Phùng, Thị trấn Mường Giàng, Huyện Quỳnh Nhai, Tỉnh Sơn La",3703,3703
+583,no_accent,"102/7 phan dinh phung, thi tran muong giang, huyen quynh nhai, tinh son la",3703,3703
+584,abbrev,"102/7 Phan Đình Phùng, TT.Mường Giàng, H.Quỳnh Nhai, Sơn La",3703,3703
+585,no_comma,102/7 Phan Đình Phùng Thị trấn Mường Giàng Huyện Quỳnh Nhai Tỉnh Sơn La,3703,3703
+586,no_district,"102/7 Phan Đình Phùng, Thị trấn Mường Giàng, Tỉnh Sơn La",3703,3703
+587,typo,"102/7 Phan Đình Phùng, Thị trấn ưMờng Giàng, Huyện Quỳnh Nhai, Tỉnh Sơn La",3703,3703
+588,worst,102/7 phan dinh phung ttmuong giang hquynh nhai son la,3703,3703
+589,clean,"Thôn Đông, Xã Quỳnh Mỹ, Huyện Quỳnh Phụ, Tỉnh Thái Bình",12535,12472
+590,no_accent,"thon dong, xa quynh my, huyen quynh phu, tinh thai binh",12535,12472
+591,abbrev,"Thôn Đông, X.Quỳnh Mỹ, H.Quỳnh Phụ, Thái Bình",12535,12472
+592,no_comma,Thôn Đông Xã Quỳnh Mỹ Huyện Quỳnh Phụ Tỉnh Thái Bình,12535,12472
+593,no_district,"Thôn Đông, Xã Quỳnh Mỹ, Tỉnh Thái Bình",12535,12472
+594,typo,"Thôn Đông, Xã Quỳnh Mỹ, Huyện Quỳnh Phụ, Tỉnh Thái Bình",12535,12472
+595,worst,thon dong xquynh my hquynh phu thai binh,12535,12472
+596,clean,"12 Lê Lợi, Xã Tân Phước Hưng, Huyện Phụng Hiệp, Tỉnh Hậu Giang",31432,31432
+597,no_accent,"12 le loi, xa tan phuoc hung, huyen phung hiep, tinh hau giang",31432,31432
+598,abbrev,"12 Lê Lợi, X.Tân Phước Hưng, H.Phụng Hiệp, Hậu Giang",31432,31432
+599,no_comma,12 Lê Lợi Xã Tân Phước Hưng Huyện Phụng Hiệp Tỉnh Hậu Giang,31432,31432
+600,no_district,"12 Lê Lợi, Xã Tân Phước Hưng, Tỉnh Hậu Giang",31432,31432
+601,typo,"12 Lê Lợi, Xã Tân Pưhớc Hưng, Huyện Phụng Hiệp, Tỉnh Hậu Giang",31432,31432
+602,worst,12 le loi xtan phuoc hung hphung hiep hau giang,31432,31432
+603,clean,"3 Hai Bà Trưng, Xã Thạch Xuân, Huyện Thạch Hà, Tỉnh Hà Tĩnh",18658,18667
+604,no_accent,"3 hai ba trung, xa thach xuan, huyen thach ha, tinh ha tinh",18658,18667
+605,abbrev,"3 Hai Bà Trưng, X.Thạch Xuân, H.Thạch Hà, Hà Tĩnh",18658,18667
+606,no_comma,3 Hai Bà Trưng Xã Thạch Xuân Huyện Thạch Hà Tỉnh Hà Tĩnh,18658,18667
+607,no_district,"3 Hai Bà Trưng, Xã Thạch Xuân, Tỉnh Hà Tĩnh",18658,18667
+608,typo,"3 Hai Bà Trưng, Xã Thạhc Xuân, Huyện Thạch Hà, Tỉnh Hà Tĩnh",18658,18667
+609,worst,3 hai ba trung xthach xuan hthach ha ha tinh,18658,18667
+610,clean,"Thôn Đông, Xã Đông Đô, Huyện Hưng Hà, Tỉnh Thái Bình",12631,12631
+611,no_accent,"thon dong, xa dong do, huyen hung ha, tinh thai binh",12631,12631
+612,abbrev,"Thôn Đông, X.Đông Đô, H.Hưng Hà, Thái Bình",12631,12631
+613,no_comma,Thôn Đông Xã Đông Đô Huyện Hưng Hà Tỉnh Thái Bình,12631,12631
+614,no_district,"Thôn Đông, Xã Đông Đô, Tỉnh Thái Bình",12631,12631
+615,typo,"Thôn Đông, Xã Đông ôĐ, Huyện Hưng Hà, Tỉnh Thái Bình",12631,12631
+616,worst,thon dong xdong do hhung ha thai binh,12631,12631
+617,clean,"102/7 Phan Đình Phùng, Xã Bình An, Huyện Thủ Thừa, Tỉnh Long An",28054,28051
+618,no_accent,"102/7 phan dinh phung, xa binh an, huyen thu thua, tinh long an",28054,28051
+619,abbrev,"102/7 Phan Đình Phùng, X.Bình An, H.Thủ Thừa, Long An",28054,28051
+620,no_comma,102/7 Phan Đình Phùng Xã Bình An Huyện Thủ Thừa Tỉnh Long An,28054,28051
+621,no_district,"102/7 Phan Đình Phùng, Xã Bình An, Tỉnh Long An",28054,28051
+622,typo,"102/7 Phan Đình Phùng, Xã Bìhn An, Huyện Thủ Thừa, Tỉnh Long An",28054,28051
+623,worst,102/7 phan dinh phung xbinh an hthu thua long an,28054,28051
+624,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã An Hải, Huyện Ninh Phước, Tỉnh Ninh Thuận",22888,22888
+625,no_accent,"kiet 12/4 ly thuong kiet, xa an hai, huyen ninh phuoc, tinh ninh thuan",22888,22888
+626,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.An Hải, H.Ninh Phước, Ninh Thuận",22888,22888
+627,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã An Hải Huyện Ninh Phước Tỉnh Ninh Thuận,22888,22888
+628,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã An Hải, Tỉnh Ninh Thuận",22888,22888
+629,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã An Hiả, Huyện Ninh Phước, Tỉnh Ninh Thuận",22888,22888
+630,worst,kiet 12/4 ly thuong kiet xan hai hninh phuoc ninh thuan,22888,22888
+631,clean,"Kiệt 12/4 Lý Thường Kiệt, Phường Chánh Nghĩa, Thành phố Thủ Dầu Một, Tỉnh Bình Dương",25756,25747
+632,no_accent,"kiet 12/4 ly thuong kiet, phuong chanh nghia, thanh pho thu dau mot, tinh binh duong",25756,25747
+633,abbrev,"Kiệt 12/4 Lý Thường Kiệt, P.Chánh Nghĩa, TP.Thủ Dầu Một, Bình Dương",25756,25747
+634,no_comma,Kiệt 12/4 Lý Thường Kiệt Phường Chánh Nghĩa Thành phố Thủ Dầu Một Tỉnh Bình Dương,25756,25747
+635,no_district,"Kiệt 12/4 Lý Thường Kiệt, Phường Chánh Nghĩa, Tỉnh Bình Dương",25756,25747
+636,typo,"Kiệt 12/4 Lý Thường Kiệt, Phường Cháhn Nghĩa, Thành phố Thủ Dầu Một, Tỉnh Bình Dương",25756,25747
+637,worst,kiet 12/4 ly thuong kiet pchanh nghia tpthu dau mot binh duong,25756,25747
+638,clean,"Ấp 3, Xã Phương Viên, Huyện Hạ Hòa, Tỉnh Phú Thọ",8089,8113
+639,no_accent,"ap 3, xa phuong vien, huyen ha hoa, tinh phu tho",8089,8113
+640,abbrev,"Ấp 3, X.Phương Viên, H.Hạ Hòa, Phú Thọ",8089,8113
+641,no_comma,Ấp 3 Xã Phương Viên Huyện Hạ Hòa Tỉnh Phú Thọ,8089,8113
+642,no_district,"Ấp 3, Xã Phương Viên, Tỉnh Phú Thọ",8089,8113
+643,typo,"Ấp 3, Xã Phương Vêin, Huyện Hạ Hòa, Tỉnh Phú Thọ",8089,8113
+644,worst,ap 3 xphuong vien hha hoa phu tho,8089,8113
+645,clean,"Số 7 Nguyễn Huệ, Xã Thọ Thế, Huyện Triệu Sơn, Tỉnh Thanh Hóa",15763,15763
+646,no_accent,"so 7 nguyen hue, xa tho the, huyen trieu son, tinh thanh hoa",15763,15763
+647,abbrev,"Số 7 Nguyễn Huệ, X.Thọ Thế, H.Triệu Sơn, Thanh Hóa",15763,15763
+648,no_comma,Số 7 Nguyễn Huệ Xã Thọ Thế Huyện Triệu Sơn Tỉnh Thanh Hóa,15763,15763
+649,no_district,"Số 7 Nguyễn Huệ, Xã Thọ Thế, Tỉnh Thanh Hóa",15763,15763
+650,typo,"Số 7 Nguyễn Huệ, Xã hTọ Thế, Huyện Triệu Sơn, Tỉnh Thanh Hóa",15763,15763
+651,worst,so 7 nguyen hue xtho the htrieu son thanh hoa,15763,15763
+652,clean,"3 Hai Bà Trưng, Xã Danh Thắng, Huyện Hiệp Hòa, Tỉnh Bắc Giang",7861,7840
+653,no_accent,"3 hai ba trung, xa danh thang, huyen hiep hoa, tinh bac giang",7861,7840
+654,abbrev,"3 Hai Bà Trưng, X.Danh Thắng, H.Hiệp Hòa, Bắc Giang",7861,7840
+655,no_comma,3 Hai Bà Trưng Xã Danh Thắng Huyện Hiệp Hòa Tỉnh Bắc Giang,7861,7840
+656,no_district,"3 Hai Bà Trưng, Xã Danh Thắng, Tỉnh Bắc Giang",7861,7840
+657,typo,"3 Hai Bà Trưng, Xã Danh Tắhng, Huyện Hiệp Hòa, Tỉnh Bắc Giang",7861,7840
+658,worst,3 hai ba trung xdanh thang hhiep hoa bac giang,7861,7840
+659,clean,"45 Trần Hưng Đạo, Xã Kim Đông, Huyện Kim Sơn, Tỉnh Ninh Bình",14698,14698
+660,no_accent,"45 tran hung dao, xa kim dong, huyen kim son, tinh ninh binh",14698,14698
+661,abbrev,"45 Trần Hưng Đạo, X.Kim Đông, H.Kim Sơn, Ninh Bình",14698,14698
+662,no_comma,45 Trần Hưng Đạo Xã Kim Đông Huyện Kim Sơn Tỉnh Ninh Bình,14698,14698
+663,no_district,"45 Trần Hưng Đạo, Xã Kim Đông, Tỉnh Ninh Bình",14698,14698
+664,typo,"45 Trần Hưng Đạo, Xã Kmi Đông, Huyện Kim Sơn, Tỉnh Ninh Bình",14698,14698
+665,worst,45 tran hung dao xkim dong hkim son ninh binh,14698,14698
+666,clean,"3 Hai Bà Trưng, Phường Hưng Phú, Quận Cái Răng, Thành phố Cần Thơ",31189,31201
+667,no_accent,"3 hai ba trung, phuong hung phu, quan cai rang, thanh pho can tho",31189,31201
+668,abbrev,"3 Hai Bà Trưng, P.Hưng Phú, Q.Cái Răng, Cần Thơ",31189,31201
+669,no_comma,3 Hai Bà Trưng Phường Hưng Phú Quận Cái Răng Thành phố Cần Thơ,31189,31201
+670,no_district,"3 Hai Bà Trưng, Phường Hưng Phú, Thành phố Cần Thơ",31189,31201
+671,typo,"3 Hai Bà Trưng, Phường Hnưg Phú, Quận Cái Răng, Thành phố Cần Thơ",31189,31201
+672,worst,3 hai ba trung phung phu qcai rang can tho,31189,31201
+673,clean,"88 Quang Trung, Xã Bình Thạnh, Huyện Cao Lãnh, Tỉnh Đồng Tháp",30127,30112
+674,no_accent,"88 quang trung, xa binh thanh, huyen cao lanh, tinh dong thap",30127,30112
+675,abbrev,"88 Quang Trung, X.Bình Thạnh, H.Cao Lãnh, Đồng Tháp",30127,30112
+676,no_comma,88 Quang Trung Xã Bình Thạnh Huyện Cao Lãnh Tỉnh Đồng Tháp,30127,30112
+677,no_district,"88 Quang Trung, Xã Bình Thạnh, Tỉnh Đồng Tháp",30127,30112
+678,typo,"88 Quang Trung, Xã Bìhn Thạnh, Huyện Cao Lãnh, Tỉnh Đồng Tháp",30127,30112
+679,worst,88 quang trung xbinh thanh hcao lanh dong thap,30127,30112
+680,clean,"12 Lê Lợi, Thị trấn Thường Xuân, Huyện Thường Xuân, Tỉnh Thanh Hóa",15646,15646
+681,no_accent,"12 le loi, thi tran thuong xuan, huyen thuong xuan, tinh thanh hoa",15646,15646
+682,abbrev,"12 Lê Lợi, TT.Thường Xuân, H.Thường Xuân, Thanh Hóa",15646,15646
+683,no_comma,12 Lê Lợi Thị trấn Thường Xuân Huyện Thường Xuân Tỉnh Thanh Hóa,15646,15646
+684,no_district,"12 Lê Lợi, Thị trấn Thường Xuân, Tỉnh Thanh Hóa",15646,15646
+685,typo,"12 Lê Lợi, Thị rtấn Thường Xuân, Huyện Thường Xuân, Tỉnh Thanh Hóa",15646,15646
+686,worst,12 le loi ttthuong xuan hthuong xuan thanh hoa,15646,15646
+687,clean,"88 Quang Trung, Xã Phú Lộc, Huyện Krông Năng, Tỉnh Đắk Lắk",24355,24343
+688,no_accent,"88 quang trung, xa phu loc, huyen krong nang, tinh dak lak",24355,24343
+689,abbrev,"88 Quang Trung, X.Phú Lộc, H.Krông Năng, Đắk Lắk",24355,24343
+690,no_comma,88 Quang Trung Xã Phú Lộc Huyện Krông Năng Tỉnh Đắk Lắk,24355,24343
+691,no_district,"88 Quang Trung, Xã Phú Lộc, Tỉnh Đắk Lắk",24355,24343
+692,typo,"88 Quang Trung, Xã Phú ộLc, Huyện Krông Năng, Tỉnh Đắk Lắk",24355,24343
+693,worst,88 quang trung xphu loc hkrong nang dak lak,24355,24343
+694,clean,"102/7 Phan Đình Phùng, Xã Tân Ân Tây, Huyện Ngọc Hiển, Tỉnh Cà Mau",32236,32236
+695,no_accent,"102/7 phan dinh phung, xa tan an tay, huyen ngoc hien, tinh ca mau",32236,32236
+696,abbrev,"102/7 Phan Đình Phùng, X.Tân Ân Tây, H.Ngọc Hiển, Cà Mau",32236,32236
+697,no_comma,102/7 Phan Đình Phùng Xã Tân Ân Tây Huyện Ngọc Hiển Tỉnh Cà Mau,32236,32236
+698,no_district,"102/7 Phan Đình Phùng, Xã Tân Ân Tây, Tỉnh Cà Mau",32236,32236
+699,typo,"102/7 Phan Đình Phùng, Xã Tân Ân Tyâ, Huyện Ngọc Hiển, Tỉnh Cà Mau",32236,32236
+700,worst,102/7 phan dinh phung xtan an tay hngoc hien ca mau,32236,32236
+701,clean,"45 Trần Hưng Đạo, Xã Thuận Minh, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",23083,23059
+702,no_accent,"45 tran hung dao, xa thuan minh, huyen ham thuan bac, tinh binh thuan",23083,23059
+703,abbrev,"45 Trần Hưng Đạo, X.Thuận Minh, H.Hàm Thuận Bắc, Bình Thuận",23083,23059
+704,no_comma,45 Trần Hưng Đạo Xã Thuận Minh Huyện Hàm Thuận Bắc Tỉnh Bình Thuận,23083,23059
+705,no_district,"45 Trần Hưng Đạo, Xã Thuận Minh, Tỉnh Bình Thuận",23083,23059
+706,typo,"45 Trần Hưng Đạo, Xã Thuận Mihn, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",23083,23059
+707,worst,45 tran hung dao xthuan minh hham thuan bac binh thuan,23083,23059
+708,clean,"Thôn Đông, Xã Trà Phong, Huyện Trà Bồng, Tỉnh Quảng Ngãi",21154,21154
+709,no_accent,"thon dong, xa tra phong, huyen tra bong, tinh quang ngai",21154,21154
+710,abbrev,"Thôn Đông, X.Trà Phong, H.Trà Bồng, Quảng Ngãi",21154,21154
+711,no_comma,Thôn Đông Xã Trà Phong Huyện Trà Bồng Tỉnh Quảng Ngãi,21154,21154
+712,no_district,"Thôn Đông, Xã Trà Phong, Tỉnh Quảng Ngãi",21154,21154
+713,typo,"Thôn Đông, Xã Trà Phnog, Huyện Trà Bồng, Tỉnh Quảng Ngãi",21154,21154
+714,worst,thon dong xtra phong htra bong quang ngai,21154,21154
+715,clean,"102/7 Phan Đình Phùng, Xã Nam Thịnh, Huyện Tiền Hải, Tỉnh Thái Bình",13051,13057
+716,no_accent,"102/7 phan dinh phung, xa nam thinh, huyen tien hai, tinh thai binh",13051,13057
+717,abbrev,"102/7 Phan Đình Phùng, X.Nam Thịnh, H.Tiền Hải, Thái Bình",13051,13057
+718,no_comma,102/7 Phan Đình Phùng Xã Nam Thịnh Huyện Tiền Hải Tỉnh Thái Bình,13051,13057
+719,no_district,"102/7 Phan Đình Phùng, Xã Nam Thịnh, Tỉnh Thái Bình",13051,13057
+720,typo,"102/7 Phan Đình Phùng, Xã Nma Thịnh, Huyện Tiền Hải, Tỉnh Thái Bình",13051,13057
+721,worst,102/7 phan dinh phung xnam thinh htien hai thai binh,13051,13057
+722,clean,"Thôn Đông, Phường Bích Động, Thị Xã Việt Yên, Tỉnh Bắc Giang",7777,7777
+723,no_accent,"thon dong, phuong bich dong, thi xa viet yen, tinh bac giang",7777,7777
+724,abbrev,"Thôn Đông, P.Bích Động, TX.Thị Xã Việt Yên, Bắc Giang",7777,7777
+725,no_comma,Thôn Đông Phường Bích Động Thị Xã Việt Yên Tỉnh Bắc Giang,7777,7777
+726,no_district,"Thôn Đông, Phường Bích Động, Tỉnh Bắc Giang",7777,7777
+727,typo,"Thôn Đông, Phường Bích Động, Thị Xã Việt Yên, Tỉnh Bắc Giang",7777,7777
+728,worst,thon dong pbich dong txthi xa viet yen bac giang,7777,7777
+729,clean,"Thôn Đông, Xã Tân Bình Thạnh, Huyện Chợ Gạo, Tỉnh Tiền Giang",28606,28603
+730,no_accent,"thon dong, xa tan binh thanh, huyen cho gao, tinh tien giang",28606,28603
+731,abbrev,"Thôn Đông, X.Tân Bình Thạnh, H.Chợ Gạo, Tiền Giang",28606,28603
+732,no_comma,Thôn Đông Xã Tân Bình Thạnh Huyện Chợ Gạo Tỉnh Tiền Giang,28606,28603
+733,no_district,"Thôn Đông, Xã Tân Bình Thạnh, Tỉnh Tiền Giang",28606,28603
+734,typo,"Thôn Đông, Xã Tân ìBnh Thạnh, Huyện Chợ Gạo, Tỉnh Tiền Giang",28606,28603
+735,worst,thon dong xtan binh thanh hcho gao tien giang,28606,28603
+736,clean,"Số 7 Nguyễn Huệ, Xã Vĩnh Lợi, Huyện Tân Hưng, Tỉnh Long An",27745,27721
+737,no_accent,"so 7 nguyen hue, xa vinh loi, huyen tan hung, tinh long an",27745,27721
+738,abbrev,"Số 7 Nguyễn Huệ, X.Vĩnh Lợi, H.Tân Hưng, Long An",27745,27721
+739,no_comma,Số 7 Nguyễn Huệ Xã Vĩnh Lợi Huyện Tân Hưng Tỉnh Long An,27745,27721
+740,no_district,"Số 7 Nguyễn Huệ, Xã Vĩnh Lợi, Tỉnh Long An",27745,27721
+741,typo,"Số 7 Nguyễn Huệ, Xã Vĩnh Liợ, Huyện Tân Hưng, Tỉnh Long An",27745,27721
+742,worst,so 7 nguyen hue xvinh loi htan hung long an,27745,27721
+743,clean,"12 Lê Lợi, Xã Xuân Thủy, Huyện Kim Bôi, Tỉnh Hòa Bình",5017,4990
+744,no_accent,"12 le loi, xa xuan thuy, huyen kim boi, tinh hoa binh",5017,4990
+745,abbrev,"12 Lê Lợi, X.Xuân Thủy, H.Kim Bôi, Hòa Bình",5017,4990
+746,no_comma,12 Lê Lợi Xã Xuân Thủy Huyện Kim Bôi Tỉnh Hòa Bình,5017,4990
+747,no_district,"12 Lê Lợi, Xã Xuân Thủy, Tỉnh Hòa Bình",5017,4990
+748,typo,"12 Lê Lợi, Xã Xuân Thyủ, Huyện Kim Bôi, Tỉnh Hòa Bình",5017,4990
+749,worst,12 le loi xxuan thuy hkim boi hoa binh,5017,4990
+750,clean,"45 Trần Hưng Đạo, Xã Sơn Hải, Huyện Bảo Thắng, Tỉnh Lào Cai",2929,2905
+751,no_accent,"45 tran hung dao, xa son hai, huyen bao thang, tinh lao cai",2929,2905
+752,abbrev,"45 Trần Hưng Đạo, X.Sơn Hải, H.Bảo Thắng, Lào Cai",2929,2905
+753,no_comma,45 Trần Hưng Đạo Xã Sơn Hải Huyện Bảo Thắng Tỉnh Lào Cai,2929,2905
+754,no_district,"45 Trần Hưng Đạo, Xã Sơn Hải, Tỉnh Lào Cai",2929,2905
+755,typo,"45 Trần Hưng Đạo, Xã Sơn ảHi, Huyện Bảo Thắng, Tỉnh Lào Cai",2929,2905
+756,worst,45 tran hung dao xson hai hbao thang lao cai,2929,2905
+757,clean,"88 Quang Trung, Thị trấn Bình Gia, Huyện Bình Gia, Tỉnh Lạng Sơn",6112,6112
+758,no_accent,"88 quang trung, thi tran binh gia, huyen binh gia, tinh lang son",6112,6112
+759,abbrev,"88 Quang Trung, TT.Bình Gia, H.Bình Gia, Lạng Sơn",6112,6112
+760,no_comma,88 Quang Trung Thị trấn Bình Gia Huyện Bình Gia Tỉnh Lạng Sơn,6112,6112
+761,no_district,"88 Quang Trung, Thị trấn Bình Gia, Tỉnh Lạng Sơn",6112,6112
+762,typo,"88 Quang Trung, Thị trnấ Bình Gia, Huyện Bình Gia, Tỉnh Lạng Sơn",6112,6112
+763,worst,88 quang trung ttbinh gia hbinh gia lang son,6112,6112
+764,clean,"Ấp 3, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",8710,8716
+765,no_accent,"ap 3, phuong lien bao, thanh pho vinh yen, tinh vinh phuc",8710,8716
+766,abbrev,"Ấp 3, P.Liên Bảo, TP.Vĩnh Yên, Vĩnh Phúc",8710,8716
+767,no_comma,Ấp 3 Phường Liên Bảo Thành phố Vĩnh Yên Tỉnh Vĩnh Phúc,8710,8716
+768,no_district,"Ấp 3, Phường Liên Bảo, Tỉnh Vĩnh Phúc",8710,8716
+769,typo,"Ấp 3, Phường Liên Bảo, Thành phố Vĩnh Yên, Tỉnh Vĩnh Phúc",8710,8716
+770,worst,ap 3 plien bao tpvinh yen vinh phuc,8710,8716
+771,clean,"12 Lê Lợi, Xã Lũng Hòa, Huyện Vĩnh Tường, Tỉnh Vĩnh Phúc",9106,9106
+772,no_accent,"12 le loi, xa lung hoa, huyen vinh tuong, tinh vinh phuc",9106,9106
+773,abbrev,"12 Lê Lợi, X.Lũng Hòa, H.Vĩnh Tường, Vĩnh Phúc",9106,9106
+774,no_comma,12 Lê Lợi Xã Lũng Hòa Huyện Vĩnh Tường Tỉnh Vĩnh Phúc,9106,9106
+775,no_district,"12 Lê Lợi, Xã Lũng Hòa, Tỉnh Vĩnh Phúc",9106,9106
+776,typo,"12 Lê Lợi, Xã Lũng òHa, Huyện Vĩnh Tường, Tỉnh Vĩnh Phúc",9106,9106
+777,worst,12 le loi xlung hoa hvinh tuong vinh phuc,9106,9106
+778,clean,"88 Quang Trung, Xã Ia RTô, Thị xã Ayun Pa, Tỉnh Gia Lai",24070,24073
+779,no_accent,"88 quang trung, xa ia rto, thi xa ayun pa, tinh gia lai",24070,24073
+780,abbrev,"88 Quang Trung, X.Ia RTô, TX.Ayun Pa, Gia Lai",24070,24073
+781,no_comma,88 Quang Trung Xã Ia RTô Thị xã Ayun Pa Tỉnh Gia Lai,24070,24073
+782,no_district,"88 Quang Trung, Xã Ia RTô, Tỉnh Gia Lai",24070,24073
+783,typo,"88 Quang Trung, Xã aI RTô, Thị xã Ayun Pa, Tỉnh Gia Lai",24070,24073
+784,worst,88 quang trung xia rto txayun pa gia lai,24070,24073
+785,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Khổng Lào, Huyện Phong Thổ, Tỉnh Lai Châu",3583,3583
+786,no_accent,"kiet 12/4 ly thuong kiet, xa khong lao, huyen phong tho, tinh lai chau",3583,3583
+787,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Khổng Lào, H.Phong Thổ, Lai Châu",3583,3583
+788,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Khổng Lào Huyện Phong Thổ Tỉnh Lai Châu,3583,3583
+789,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Khổng Lào, Tỉnh Lai Châu",3583,3583
+790,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Kổhng Lào, Huyện Phong Thổ, Tỉnh Lai Châu",3583,3583
+791,worst,kiet 12/4 ly thuong kiet xkhong lao hphong tho lai chau,3583,3583
+792,clean,"Kiệt 12/4 Lý Thường Kiệt, Thị Trấn Phú Hòa, Huyện Phú Hòa, Tỉnh Phú Yên",22319,22319
+793,no_accent,"kiet 12/4 ly thuong kiet, thi tran phu hoa, huyen phu hoa, tinh phu yen",22319,22319
+794,abbrev,"Kiệt 12/4 Lý Thường Kiệt, TT.Thị Trấn Phú Hòa, H.Phú Hòa, Phú Yên",22319,22319
+795,no_comma,Kiệt 12/4 Lý Thường Kiệt Thị Trấn Phú Hòa Huyện Phú Hòa Tỉnh Phú Yên,22319,22319
+796,no_district,"Kiệt 12/4 Lý Thường Kiệt, Thị Trấn Phú Hòa, Tỉnh Phú Yên",22319,22319
+797,typo,"Kiệt 12/4 Lý Thường Kiệt, Thị Trấn Phú Haò, Huyện Phú Hòa, Tỉnh Phú Yên",22319,22319
+798,worst,kiet 12/4 ly thuong kiet ttthi tran phu hoa hphu hoa phu yen,22319,22319
+799,clean,"Ấp 3, Xã An Hiệp, Huyện Tuy An, Tỉnh Phú Yên",22150,22147
+800,no_accent,"ap 3, xa an hiep, huyen tuy an, tinh phu yen",22150,22147
+801,abbrev,"Ấp 3, X.An Hiệp, H.Tuy An, Phú Yên",22150,22147
+802,no_comma,Ấp 3 Xã An Hiệp Huyện Tuy An Tỉnh Phú Yên,22150,22147
+803,no_district,"Ấp 3, Xã An Hiệp, Tỉnh Phú Yên",22150,22147
+804,typo,"Ấp 3, Xã An Hipệ, Huyện Tuy An, Tỉnh Phú Yên",22150,22147
+805,worst,ap 3 xan hiep htuy an phu yen,22150,22147
+806,clean,"Tổ 5, Xã Đông Hòa, Huyện Trảng Bom, Tỉnh Đồng Nai",26266,26281
+807,no_accent,"to 5, xa dong hoa, huyen trang bom, tinh dong nai",26266,26281
+808,abbrev,"Tổ 5, X.Đông Hòa, H.Trảng Bom, Đồng Nai",26266,26281
+809,no_comma,Tổ 5 Xã Đông Hòa Huyện Trảng Bom Tỉnh Đồng Nai,26266,26281
+810,no_district,"Tổ 5, Xã Đông Hòa, Tỉnh Đồng Nai",26266,26281
+811,typo,"Tổ 5, Xã Đông Hòa, Huyện Trảng Bom, Tỉnh Đồng Nai",26266,26281
+812,worst,to 5 xdong hoa htrang bom dong nai,26266,26281
+813,clean,"102/7 Phan Đình Phùng, Xã Long An, Huyện Long Hồ, Tỉnh Vĩnh Long",29608,29602
+814,no_accent,"102/7 phan dinh phung, xa long an, huyen long ho, tinh vinh long",29608,29602
+815,abbrev,"102/7 Phan Đình Phùng, X.Long An, H.Long Hồ, Vĩnh Long",29608,29602
+816,no_comma,102/7 Phan Đình Phùng Xã Long An Huyện Long Hồ Tỉnh Vĩnh Long,29608,29602
+817,no_district,"102/7 Phan Đình Phùng, Xã Long An, Tỉnh Vĩnh Long",29608,29602
+818,typo,"102/7 Phan Đình Phùng, Xã Long nA, Huyện Long Hồ, Tỉnh Vĩnh Long",29608,29602
+819,worst,102/7 phan dinh phung xlong an hlong ho vinh long,29608,29602
+820,clean,"Thôn Đông, Xã Hạ Trung, Huyện Bá Thước, Tỉnh Thanh Hóa",14962,14923
+821,no_accent,"thon dong, xa ha trung, huyen ba thuoc, tinh thanh hoa",14962,14923
+822,abbrev,"Thôn Đông, X.Hạ Trung, H.Bá Thước, Thanh Hóa",14962,14923
+823,no_comma,Thôn Đông Xã Hạ Trung Huyện Bá Thước Tỉnh Thanh Hóa,14962,14923
+824,no_district,"Thôn Đông, Xã Hạ Trung, Tỉnh Thanh Hóa",14962,14923
+825,typo,"Thôn Đông, Xã Hạ Trnug, Huyện Bá Thước, Tỉnh Thanh Hóa",14962,14923
+826,worst,thon dong xha trung hba thuoc thanh hoa,14962,14923
+827,clean,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn Sóc Sơn, Huyện Hòn Đất, Tỉnh Kiên Giang",30820,30838
+828,no_accent,"kiet 12/4 ly thuong kiet, thi tran soc son, huyen hon dat, tinh kien giang",30820,30838
+829,abbrev,"Kiệt 12/4 Lý Thường Kiệt, TT.Sóc Sơn, H.Hòn Đất, Kiên Giang",30820,30838
+830,no_comma,Kiệt 12/4 Lý Thường Kiệt Thị trấn Sóc Sơn Huyện Hòn Đất Tỉnh Kiên Giang,30820,30838
+831,no_district,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn Sóc Sơn, Tỉnh Kiên Giang",30820,30838
+832,typo,"Kiệt 12/4 Lý Thường Kiệt, Thị trnấ Sóc Sơn, Huyện Hòn Đất, Tỉnh Kiên Giang",30820,30838
+833,worst,kiet 12/4 ly thuong kiet ttsoc son hhon dat kien giang,30820,30838
+834,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Yên Phong, Huyện Bắc Mê, Tỉnh Hà Giang",997,991
+835,no_accent,"kiet 12/4 ly thuong kiet, xa yen phong, huyen bac me, tinh ha giang",997,991
+836,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Yên Phong, H.Bắc Mê, Hà Giang",997,991
+837,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Yên Phong Huyện Bắc Mê Tỉnh Hà Giang,997,991
+838,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Yên Phong, Tỉnh Hà Giang",997,991
+839,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Yên hPong, Huyện Bắc Mê, Tỉnh Hà Giang",997,991
+840,worst,kiet 12/4 ly thuong kiet xyen phong hbac me ha giang,997,991
+841,clean,"3 Hai Bà Trưng, Xã Hòa Bình, Huyện Hữu Lũng, Tỉnh Lạng Sơn",6397,6391
+842,no_accent,"3 hai ba trung, xa hoa binh, huyen huu lung, tinh lang son",6397,6391
+843,abbrev,"3 Hai Bà Trưng, X.Hòa Bình, H.Hữu Lũng, Lạng Sơn",6397,6391
+844,no_comma,3 Hai Bà Trưng Xã Hòa Bình Huyện Hữu Lũng Tỉnh Lạng Sơn,6397,6391
+845,no_district,"3 Hai Bà Trưng, Xã Hòa Bình, Tỉnh Lạng Sơn",6397,6391
+846,typo,"3 Hai Bà Trưng, Xã Haò Bình, Huyện Hữu Lũng, Tỉnh Lạng Sơn",6397,6391
+847,worst,3 hai ba trung xhoa binh hhuu lung lang son,6397,6391
+848,clean,"3 Hai Bà Trưng, Xã Phú Cường, Huyện Tam Nông, Tỉnh Đồng Tháp",30025,30025
+849,no_accent,"3 hai ba trung, xa phu cuong, huyen tam nong, tinh dong thap",30025,30025
+850,abbrev,"3 Hai Bà Trưng, X.Phú Cường, H.Tam Nông, Đồng Tháp",30025,30025
+851,no_comma,3 Hai Bà Trưng Xã Phú Cường Huyện Tam Nông Tỉnh Đồng Tháp,30025,30025
+852,no_district,"3 Hai Bà Trưng, Xã Phú Cường, Tỉnh Đồng Tháp",30025,30025
+853,typo,"3 Hai Bà Trưng, Xã Phú Cườgn, Huyện Tam Nông, Tỉnh Đồng Tháp",30025,30025
+854,worst,3 hai ba trung xphu cuong htam nong dong thap,30025,30025
+855,clean,"Ấp 3, Xã Hoằng Quỳ, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",15886,15880
+856,no_accent,"ap 3, xa hoang quy, huyen hoang hoa, tinh thanh hoa",15886,15880
+857,abbrev,"Ấp 3, X.Hoằng Quỳ, H.Hoằng Hóa, Thanh Hóa",15886,15880
+858,no_comma,Ấp 3 Xã Hoằng Quỳ Huyện Hoằng Hóa Tỉnh Thanh Hóa,15886,15880
+859,no_district,"Ấp 3, Xã Hoằng Quỳ, Tỉnh Thanh Hóa",15886,15880
+860,typo,"Ấp 3, Xã Hoằgn Quỳ, Huyện Hoằng Hóa, Tỉnh Thanh Hóa",15886,15880
+861,worst,ap 3 xhoang quy hhoang hoa thanh hoa,15886,15880
+862,clean,"88 Quang Trung, Xã Hương Phong, Huyện A Lưới, Thành phố Huế",20080,20101
+863,no_accent,"88 quang trung, xa huong phong, huyen a luoi, thanh pho hue",20080,20101
+864,abbrev,"88 Quang Trung, X.Hương Phong, H.A Lưới, Huế",20080,20101
+865,no_comma,88 Quang Trung Xã Hương Phong Huyện A Lưới Thành phố Huế,20080,20101
+866,no_district,"88 Quang Trung, Xã Hương Phong, Thành phố Huế",20080,20101
+867,typo,"88 Quang Trung, Xã Hương Phong, Huyện A Lưới, Thành phố Huế",20080,20101
+868,worst,88 quang trung xhuong phong ha luoi hue,20080,20101
+869,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Phú Xá, Huyện Cao Lộc, Tỉnh Lạng Sơn",6214,6184
+870,no_accent,"kiet 12/4 ly thuong kiet, xa phu xa, huyen cao loc, tinh lang son",6214,6184
+871,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Phú Xá, H.Cao Lộc, Lạng Sơn",6214,6184
+872,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Phú Xá Huyện Cao Lộc Tỉnh Lạng Sơn,6214,6184
+873,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Phú Xá, Tỉnh Lạng Sơn",6214,6184
+874,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã hPú Xá, Huyện Cao Lộc, Tỉnh Lạng Sơn",6214,6184
+875,worst,kiet 12/4 ly thuong kiet xphu xa hcao loc lang son,6214,6184
+876,clean,"3 Hai Bà Trưng, Xã Lạng Sơn, Huyện Anh Sơn, Tỉnh Nghệ An",17365,17365
+877,no_accent,"3 hai ba trung, xa lang son, huyen anh son, tinh nghe an",17365,17365
+878,abbrev,"3 Hai Bà Trưng, X.Lạng Sơn, H.Anh Sơn, Nghệ An",17365,17365
+879,no_comma,3 Hai Bà Trưng Xã Lạng Sơn Huyện Anh Sơn Tỉnh Nghệ An,17365,17365
+880,no_district,"3 Hai Bà Trưng, Xã Lạng Sơn, Tỉnh Nghệ An",17365,17365
+881,typo,"3 Hai Bà Trưng, Xã Lnạg Sơn, Huyện Anh Sơn, Tỉnh Nghệ An",17365,17365
+882,worst,3 hai ba trung xlang son hanh son nghe an,17365,17365
+883,clean,"3 Hai Bà Trưng, Xã Quảng Khê, Huyện Đăk Glong, Tỉnh Đắk Nông",24631,24631
+884,no_accent,"3 hai ba trung, xa quang khe, huyen dak glong, tinh dak nong",24631,24631
+885,abbrev,"3 Hai Bà Trưng, X.Quảng Khê, H.Đăk Glong, Đắk Nông",24631,24631
+886,no_comma,3 Hai Bà Trưng Xã Quảng Khê Huyện Đăk Glong Tỉnh Đắk Nông,24631,24631
+887,no_district,"3 Hai Bà Trưng, Xã Quảng Khê, Tỉnh Đắk Nông",24631,24631
+888,typo,"3 Hai Bà Trưng, Xã Qunảg Khê, Huyện Đăk Glong, Tỉnh Đắk Nông",24631,24631
+889,worst,3 hai ba trung xquang khe hdak glong dak nong,24631,24631
+890,clean,"Tổ 5, Thị trấn Quang Minh, Huyện Mê Linh, Thành phố Hà Nội",8989,8974
+891,no_accent,"to 5, thi tran quang minh, huyen me linh, thanh pho ha noi",8989,8974
+892,abbrev,"Tổ 5, TT.Quang Minh, H.Mê Linh, HN",8989,8974
+893,no_comma,Tổ 5 Thị trấn Quang Minh Huyện Mê Linh Thành phố Hà Nội,8989,8974
+894,no_district,"Tổ 5, Thị trấn Quang Minh, Thành phố Hà Nội",8989,8974
+895,typo,"Tổ 5, Thị trấn Quang Minh, Huyện Mê Linh, Thành phố Hà Nội",8989,8974
+896,worst,to 5 ttquang minh hme linh hn,8989,8974
+897,clean,"45 Trần Hưng Đạo, Phường 2, Thành phố Tây Ninh, Tỉnh Tây Ninh",25468,25459
+898,no_accent,"45 tran hung dao, phuong 2, thanh pho tay ninh, tinh tay ninh",25468,25459
+899,abbrev,"45 Trần Hưng Đạo, P2, TP.Tây Ninh, Tây Ninh",25468,25459
+900,no_comma,45 Trần Hưng Đạo Phường 2 Thành phố Tây Ninh Tỉnh Tây Ninh,25468,25459
+901,no_district,"45 Trần Hưng Đạo, Phường 2, Tỉnh Tây Ninh",25468,25459
+902,typo,"45 Trần Hưng Đạo, Phường 2, Thành phố Tây Ninh, Tỉnh Tây Ninh",25468,25459
+903,worst,45 tran hung dao p2 tptay ninh tay ninh,25468,25459
+904,clean,"Số 7 Nguyễn Huệ, Xã Kim Lũ, Huyện Sóc Sơn, Thành phố Hà Nội",439,430
+905,no_accent,"so 7 nguyen hue, xa kim lu, huyen soc son, thanh pho ha noi",439,430
+906,abbrev,"Số 7 Nguyễn Huệ, X.Kim Lũ, H.Sóc Sơn, HN",439,430
+907,no_comma,Số 7 Nguyễn Huệ Xã Kim Lũ Huyện Sóc Sơn Thành phố Hà Nội,439,430
+908,no_district,"Số 7 Nguyễn Huệ, Xã Kim Lũ, Thành phố Hà Nội",439,430
+909,typo,"Số 7 Nguyễn Huệ, Xã Kmi Lũ, Huyện Sóc Sơn, Thành phố Hà Nội",439,430
+910,worst,so 7 nguyen hue xkim lu hsoc son hn,439,430
+911,clean,"88 Quang Trung, Xã Hợp Tiến, Huyện Triệu Sơn, Tỉnh Thanh Hóa",15679,15682
+912,no_accent,"88 quang trung, xa hop tien, huyen trieu son, tinh thanh hoa",15679,15682
+913,abbrev,"88 Quang Trung, X.Hợp Tiến, H.Triệu Sơn, Thanh Hóa",15679,15682
+914,no_comma,88 Quang Trung Xã Hợp Tiến Huyện Triệu Sơn Tỉnh Thanh Hóa,15679,15682
+915,no_district,"88 Quang Trung, Xã Hợp Tiến, Tỉnh Thanh Hóa",15679,15682
+916,typo,"88 Quang Trung, Xã Hợp iTến, Huyện Triệu Sơn, Tỉnh Thanh Hóa",15679,15682
+917,worst,88 quang trung xhop tien htrieu son thanh hoa,15679,15682
+918,clean,"Số 7 Nguyễn Huệ, Xã Tân Trạch, Huyện Cần Đước, Tỉnh Long An",28132,28132
+919,no_accent,"so 7 nguyen hue, xa tan trach, huyen can duoc, tinh long an",28132,28132
+920,abbrev,"Số 7 Nguyễn Huệ, X.Tân Trạch, H.Cần Đước, Long An",28132,28132
+921,no_comma,Số 7 Nguyễn Huệ Xã Tân Trạch Huyện Cần Đước Tỉnh Long An,28132,28132
+922,no_district,"Số 7 Nguyễn Huệ, Xã Tân Trạch, Tỉnh Long An",28132,28132
+923,typo,"Số 7 Nguyễn Huệ, Xã Tân Trcạh, Huyện Cần Đước, Tỉnh Long An",28132,28132
+924,worst,so 7 nguyen hue xtan trach hcan duoc long an,28132,28132
+925,clean,"88 Quang Trung, Xã Phú Túc, Huyện Phú Xuyên, Thành phố Hà Nội",10294,10279
+926,no_accent,"88 quang trung, xa phu tuc, huyen phu xuyen, thanh pho ha noi",10294,10279
+927,abbrev,"88 Quang Trung, X.Phú Túc, H.Phú Xuyên, HN",10294,10279
+928,no_comma,88 Quang Trung Xã Phú Túc Huyện Phú Xuyên Thành phố Hà Nội,10294,10279
+929,no_district,"88 Quang Trung, Xã Phú Túc, Thành phố Hà Nội",10294,10279
+930,typo,"88 Quang Trung, Xã hPú Túc, Huyện Phú Xuyên, Thành phố Hà Nội",10294,10279
+931,worst,88 quang trung xphu tuc hphu xuyen hn,10294,10279
+932,clean,"Thôn Đông, Xã Long Trung, Huyện Cai Lậy, Tỉnh Tiền Giang",28504,28504
+933,no_accent,"thon dong, xa long trung, huyen cai lay, tinh tien giang",28504,28504
+934,abbrev,"Thôn Đông, X.Long Trung, H.Cai Lậy, Tiền Giang",28504,28504
+935,no_comma,Thôn Đông Xã Long Trung Huyện Cai Lậy Tỉnh Tiền Giang,28504,28504
+936,no_district,"Thôn Đông, Xã Long Trung, Tỉnh Tiền Giang",28504,28504
+937,typo,"Thôn Đông, Xã Long Trnug, Huyện Cai Lậy, Tỉnh Tiền Giang",28504,28504
+938,worst,thon dong xlong trung hcai lay tien giang,28504,28504
+939,clean,"Tổ 5, Xã Nhã Lộng, Huyện Phú Bình, Tỉnh Thái Nguyên",5938,5908
+940,no_accent,"to 5, xa nha long, huyen phu binh, tinh thai nguyen",5938,5908
+941,abbrev,"Tổ 5, X.Nhã Lộng, H.Phú Bình, Thái Nguyên",5938,5908
+942,no_comma,Tổ 5 Xã Nhã Lộng Huyện Phú Bình Tỉnh Thái Nguyên,5938,5908
+943,no_district,"Tổ 5, Xã Nhã Lộng, Tỉnh Thái Nguyên",5938,5908
+944,typo,"Tổ 5, Xã Nhã Lnộg, Huyện Phú Bình, Tỉnh Thái Nguyên",5938,5908
+945,worst,to 5 xnha long hphu binh thai nguyen,5938,5908
+946,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Hòa Sơn, Huyện Đô Lương, Tỉnh Nghệ An",17647,17677
+947,no_accent,"kiet 12/4 ly thuong kiet, xa hoa son, huyen do luong, tinh nghe an",17647,17677
+948,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Hòa Sơn, H.Đô Lương, Nghệ An",17647,17677
+949,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Hòa Sơn Huyện Đô Lương Tỉnh Nghệ An,17647,17677
+950,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Hòa Sơn, Tỉnh Nghệ An",17647,17677
+951,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Hòa ơSn, Huyện Đô Lương, Tỉnh Nghệ An",17647,17677
+952,worst,kiet 12/4 ly thuong kiet xhoa son hdo luong nghe an,17647,17677
+953,clean,"12 Lê Lợi, Xã Trung Lập, Huyện Vĩnh Bảo, Thành phố Hải Phòng",11836,11836
+954,no_accent,"12 le loi, xa trung lap, huyen vinh bao, thanh pho hai phong",11836,11836
+955,abbrev,"12 Lê Lợi, X.Trung Lập, H.Vĩnh Bảo, Hải Phòng",11836,11836
+956,no_comma,12 Lê Lợi Xã Trung Lập Huyện Vĩnh Bảo Thành phố Hải Phòng,11836,11836
+957,no_district,"12 Lê Lợi, Xã Trung Lập, Thành phố Hải Phòng",11836,11836
+958,typo,"12 Lê Lợi, Xã Turng Lập, Huyện Vĩnh Bảo, Thành phố Hải Phòng",11836,11836
+959,worst,12 le loi xtrung lap hvinh bao hai phong,11836,11836
+960,clean,"Thôn Đông, Xã Mỹ Chánh, Huyện Phù Mỹ, Tỉnh Bình Định",21769,21769
+961,no_accent,"thon dong, xa my chanh, huyen phu my, tinh binh dinh",21769,21769
+962,abbrev,"Thôn Đông, X.Mỹ Chánh, H.Phù Mỹ, Bình Định",21769,21769
+963,no_comma,Thôn Đông Xã Mỹ Chánh Huyện Phù Mỹ Tỉnh Bình Định,21769,21769
+964,no_district,"Thôn Đông, Xã Mỹ Chánh, Tỉnh Bình Định",21769,21769
+965,typo,"Thôn Đông, Xã Mỹ Cáhnh, Huyện Phù Mỹ, Tỉnh Bình Định",21769,21769
+966,worst,thon dong xmy chanh hphu my binh dinh,21769,21769
+967,clean,"102/7 Phan Đình Phùng, Xã Thụy Hòa, Huyện Yên Phong, Tỉnh Bắc Ninh",9208,9208
+968,no_accent,"102/7 phan dinh phung, xa thuy hoa, huyen yen phong, tinh bac ninh",9208,9208
+969,abbrev,"102/7 Phan Đình Phùng, X.Thụy Hòa, H.Yên Phong, Bắc Ninh",9208,9208
+970,no_comma,102/7 Phan Đình Phùng Xã Thụy Hòa Huyện Yên Phong Tỉnh Bắc Ninh,9208,9208
+971,no_district,"102/7 Phan Đình Phùng, Xã Thụy Hòa, Tỉnh Bắc Ninh",9208,9208
+972,typo,"102/7 Phan Đình Phùng, Xã Thụy Haò, Huyện Yên Phong, Tỉnh Bắc Ninh",9208,9208
+973,worst,102/7 phan dinh phung xthuy hoa hyen phong bac ninh,9208,9208
+974,clean,"12 Lê Lợi, Xã Bình Tấn, Huyện Thanh Bình, Tỉnh Đồng Tháp",30148,30163
+975,no_accent,"12 le loi, xa binh tan, huyen thanh binh, tinh dong thap",30148,30163
+976,abbrev,"12 Lê Lợi, X.Bình Tấn, H.Thanh Bình, Đồng Tháp",30148,30163
+977,no_comma,12 Lê Lợi Xã Bình Tấn Huyện Thanh Bình Tỉnh Đồng Tháp,30148,30163
+978,no_district,"12 Lê Lợi, Xã Bình Tấn, Tỉnh Đồng Tháp",30148,30163
+979,typo,"12 Lê Lợi, Xã Bình ấTn, Huyện Thanh Bình, Tỉnh Đồng Tháp",30148,30163
+980,worst,12 le loi xbinh tan hthanh binh dong thap,30148,30163
+981,clean,"Thôn Đông, Xã Tân An Luông, Huyện Vũng Liêm, Tỉnh Vĩnh Long",29674,29683
+982,no_accent,"thon dong, xa tan an luong, huyen vung liem, tinh vinh long",29674,29683
+983,abbrev,"Thôn Đông, X.Tân An Luông, H.Vũng Liêm, Vĩnh Long",29674,29683
+984,no_comma,Thôn Đông Xã Tân An Luông Huyện Vũng Liêm Tỉnh Vĩnh Long,29674,29683
+985,no_district,"Thôn Đông, Xã Tân An Luông, Tỉnh Vĩnh Long",29674,29683
+986,typo,"Thôn Đông, Xã Tân An Lunôg, Huyện Vũng Liêm, Tỉnh Vĩnh Long",29674,29683
+987,worst,thon dong xtan an luong hvung liem vinh long,29674,29683
+988,clean,"12 Lê Lợi, Phường Hàng Đào, Quận Hoàn Kiếm, Thành phố Hà Nội",49,70
+989,no_accent,"12 le loi, phuong hang dao, quan hoan kiem, thanh pho ha noi",49,70
+990,abbrev,"12 Lê Lợi, P.Hàng Đào, Q.Hoàn Kiếm, HN",49,70
+991,no_comma,12 Lê Lợi Phường Hàng Đào Quận Hoàn Kiếm Thành phố Hà Nội,49,70
+992,no_district,"12 Lê Lợi, Phường Hàng Đào, Thành phố Hà Nội",49,70
+993,typo,"12 Lê Lợi, Phường Hàgn Đào, Quận Hoàn Kiếm, Thành phố Hà Nội",49,70
+994,worst,12 le loi phang dao qhoan kiem hn,49,70
+995,clean,"3 Hai Bà Trưng, Xã Tây Trạch, Huyện Bố Trạch, Tỉnh Quảng Bình",19180,19111
+996,no_accent,"3 hai ba trung, xa tay trach, huyen bo trach, tinh quang binh",19180,19111
+997,abbrev,"3 Hai Bà Trưng, X.Tây Trạch, H.Bố Trạch, Quảng Bình",19180,19111
+998,no_comma,3 Hai Bà Trưng Xã Tây Trạch Huyện Bố Trạch Tỉnh Quảng Bình,19180,19111
+999,no_district,"3 Hai Bà Trưng, Xã Tây Trạch, Tỉnh Quảng Bình",19180,19111
+1000,typo,"3 Hai Bà Trưng, Xã Tây Trạhc, Huyện Bố Trạch, Tỉnh Quảng Bình",19180,19111
+1001,worst,3 hai ba trung xtay trach hbo trach quang binh,19180,19111
+1002,clean,"Thôn Đông, Phường Tân Phong, Quận 7, Thành phố Hồ Chí Minh",27490,27475
+1003,no_accent,"thon dong, phuong tan phong, quan 7, thanh pho ho chi minh",27490,27475
+1004,abbrev,"Thôn Đông, P.Tân Phong, Q7, HCM",27490,27475
+1005,no_comma,Thôn Đông Phường Tân Phong Quận 7 Thành phố Hồ Chí Minh,27490,27475
+1006,no_district,"Thôn Đông, Phường Tân Phong, Thành phố Hồ Chí Minh",27490,27475
+1007,typo,"Thôn Đông, Phường Tân Phogn, Quận 7, Thành phố Hồ Chí Minh",27490,27475
+1008,worst,thon dong ptan phong q7 hcm,27490,27475
+1009,clean,"Thôn Đông, Xã Ngọc Động, Huyện Hà Quảng, Tỉnh Cao Bằng",1378,1387
+1010,no_accent,"thon dong, xa ngoc dong, huyen ha quang, tinh cao bang",1378,1387
+1011,abbrev,"Thôn Đông, X.Ngọc Động, H.Hà Quảng, Cao Bằng",1378,1387
+1012,no_comma,Thôn Đông Xã Ngọc Động Huyện Hà Quảng Tỉnh Cao Bằng,1378,1387
+1013,no_district,"Thôn Đông, Xã Ngọc Động, Tỉnh Cao Bằng",1378,1387
+1014,typo,"Thôn Đông, Xã Ngọc ộĐng, Huyện Hà Quảng, Tỉnh Cao Bằng",1378,1387
+1015,worst,thon dong xngoc dong hha quang cao bang,1378,1387
+1016,clean,"Ấp 3, Xã Công Sơn, Huyện Cao Lộc, Tỉnh Lạng Sơn",6232,6220
+1017,no_accent,"ap 3, xa cong son, huyen cao loc, tinh lang son",6232,6220
+1018,abbrev,"Ấp 3, X.Công Sơn, H.Cao Lộc, Lạng Sơn",6232,6220
+1019,no_comma,Ấp 3 Xã Công Sơn Huyện Cao Lộc Tỉnh Lạng Sơn,6232,6220
+1020,no_district,"Ấp 3, Xã Công Sơn, Tỉnh Lạng Sơn",6232,6220
+1021,typo,"Ấp 3, Xã Công ơSn, Huyện Cao Lộc, Tỉnh Lạng Sơn",6232,6220
+1022,worst,ap 3 xcong son hcao loc lang son,6232,6220
+1023,clean,"88 Quang Trung, Xã Tịnh Khê, Thành phố Quảng Ngãi, Tỉnh Quảng Ngãi",21211,21211
+1024,no_accent,"88 quang trung, xa tinh khe, thanh pho quang ngai, tinh quang ngai",21211,21211
+1025,abbrev,"88 Quang Trung, X.Tịnh Khê, TP.Quảng Ngãi, Quảng Ngãi",21211,21211
+1026,no_comma,88 Quang Trung Xã Tịnh Khê Thành phố Quảng Ngãi Tỉnh Quảng Ngãi,21211,21211
+1027,no_district,"88 Quang Trung, Xã Tịnh Khê, Tỉnh Quảng Ngãi",21211,21211
+1028,typo,"88 Quang Trung, Xã Tịnh Khê, Thành phố Quảng Ngãi, Tỉnh Quảng Ngãi",21211,21211
+1029,worst,88 quang trung xtinh khe tpquang ngai quang ngai,21211,21211
+1030,clean,"88 Quang Trung, Xã Sơn Kim 1, Huyện Hương Sơn, Tỉnh Hà Tĩnh",18196,18196
+1031,no_accent,"88 quang trung, xa son kim 1, huyen huong son, tinh ha tinh",18196,18196
+1032,abbrev,"88 Quang Trung, X.Sơn Kim 1, H.Hương Sơn, Hà Tĩnh",18196,18196
+1033,no_comma,88 Quang Trung Xã Sơn Kim 1 Huyện Hương Sơn Tỉnh Hà Tĩnh,18196,18196
+1034,no_district,"88 Quang Trung, Xã Sơn Kim 1, Tỉnh Hà Tĩnh",18196,18196
+1035,typo,"88 Quang Trung, Xã Sơn Kim 1, Huyện Hương Sơn, Tỉnh Hà Tĩnh",18196,18196
+1036,worst,88 quang trung xson kim 1 hhuong son ha tinh,18196,18196
+1037,clean,"Thôn Đông, Xã Hải An, Huyện Hải Hậu, Tỉnh Nam Định",14284,14281
+1038,no_accent,"thon dong, xa hai an, huyen hai hau, tinh nam dinh",14284,14281
+1039,abbrev,"Thôn Đông, X.Hải An, H.Hải Hậu, Nam Định",14284,14281
+1040,no_comma,Thôn Đông Xã Hải An Huyện Hải Hậu Tỉnh Nam Định,14284,14281
+1041,no_district,"Thôn Đông, Xã Hải An, Tỉnh Nam Định",14284,14281
+1042,typo,"Thôn Đông, Xã Hải nA, Huyện Hải Hậu, Tỉnh Nam Định",14284,14281
+1043,worst,thon dong xhai an hhai hau nam dinh,14284,14281
+1044,clean,"12 Lê Lợi, Xã Mường Lói, Huyện Điện Biên, Tỉnh Điện Biên",3367,3368
+1045,no_accent,"12 le loi, xa muong loi, huyen dien bien, tinh dien bien",3367,3368
+1046,abbrev,"12 Lê Lợi, X.Mường Lói, H.Điện Biên, Điện Biên",3367,3368
+1047,no_comma,12 Lê Lợi Xã Mường Lói Huyện Điện Biên Tỉnh Điện Biên,3367,3368
+1048,no_district,"12 Lê Lợi, Xã Mường Lói, Tỉnh Điện Biên",3367,3368
+1049,typo,"12 Lê Lợi, Xã Mườgn Lói, Huyện Điện Biên, Tỉnh Điện Biên",3367,3368
+1050,worst,12 le loi xmuong loi hdien bien dien bien,3367,3368
+1051,clean,"Tổ 5, Phường Tây Sơn, Thành phố Tam Điệp, Tỉnh Ninh Bình",14369,14362
+1052,no_accent,"to 5, phuong tay son, thanh pho tam diep, tinh ninh binh",14369,14362
+1053,abbrev,"Tổ 5, P.Tây Sơn, TP.Tam Điệp, Ninh Bình",14369,14362
+1054,no_comma,Tổ 5 Phường Tây Sơn Thành phố Tam Điệp Tỉnh Ninh Bình,14369,14362
+1055,no_district,"Tổ 5, Phường Tây Sơn, Tỉnh Ninh Bình",14369,14362
+1056,typo,"Tổ 5, Phường Tây ơSn, Thành phố Tam Điệp, Tỉnh Ninh Bình",14369,14362
+1057,worst,to 5 ptay son tptam diep ninh binh,14369,14362
+1058,clean,"Số 7 Nguyễn Huệ, Thị trấn Nàng Mau, Huyện Vị Thủy, Tỉnh Hậu Giang",31441,31441
+1059,no_accent,"so 7 nguyen hue, thi tran nang mau, huyen vi thuy, tinh hau giang",31441,31441
+1060,abbrev,"Số 7 Nguyễn Huệ, TT.Nàng Mau, H.Vị Thủy, Hậu Giang",31441,31441
+1061,no_comma,Số 7 Nguyễn Huệ Thị trấn Nàng Mau Huyện Vị Thủy Tỉnh Hậu Giang,31441,31441
+1062,no_district,"Số 7 Nguyễn Huệ, Thị trấn Nàng Mau, Tỉnh Hậu Giang",31441,31441
+1063,typo,"Số 7 Nguyễn Huệ, Thị trấn Nàng Mau, Huyện Vị Thủy, Tỉnh Hậu Giang",31441,31441
+1064,worst,so 7 nguyen hue ttnang mau hvi thuy hau giang,31441,31441
+1065,clean,"Số 7 Nguyễn Huệ, Xã Mường Lai, Huyện Lục Yên, Tỉnh Yên Bái",4324,4345
+1066,no_accent,"so 7 nguyen hue, xa muong lai, huyen luc yen, tinh yen bai",4324,4345
+1067,abbrev,"Số 7 Nguyễn Huệ, X.Mường Lai, H.Lục Yên, Yên Bái",4324,4345
+1068,no_comma,Số 7 Nguyễn Huệ Xã Mường Lai Huyện Lục Yên Tỉnh Yên Bái,4324,4345
+1069,no_district,"Số 7 Nguyễn Huệ, Xã Mường Lai, Tỉnh Yên Bái",4324,4345
+1070,typo,"Số 7 Nguyễn Huệ, Xã Mường Lai, Huyện Lục Yên, Tỉnh Yên Bái",4324,4345
+1071,worst,so 7 nguyen hue xmuong lai hluc yen yen bai,4324,4345
+1072,clean,"Ấp 3, Xã Đồng Khê, Huyện Văn Chấn, Tỉnh Yên Bái",4690,4672
+1073,no_accent,"ap 3, xa dong khe, huyen van chan, tinh yen bai",4690,4672
+1074,abbrev,"Ấp 3, X.Đồng Khê, H.Văn Chấn, Yên Bái",4690,4672
+1075,no_comma,Ấp 3 Xã Đồng Khê Huyện Văn Chấn Tỉnh Yên Bái,4690,4672
+1076,no_district,"Ấp 3, Xã Đồng Khê, Tỉnh Yên Bái",4690,4672
+1077,typo,"Ấp 3, Xã ồĐng Khê, Huyện Văn Chấn, Tỉnh Yên Bái",4690,4672
+1078,worst,ap 3 xdong khe hvan chan yen bai,4690,4672
+1079,clean,"Thôn Đông, Phường 16, Quận 4, Thành phố Hồ Chí Minh",27289,27259
+1080,no_accent,"thon dong, phuong 16, quan 4, thanh pho ho chi minh",27289,27259
+1081,abbrev,"Thôn Đông, P16, Q4, HCM",27289,27259
+1082,no_comma,Thôn Đông Phường 16 Quận 4 Thành phố Hồ Chí Minh,27289,27259
+1083,no_district,"Thôn Đông, Phường 16, Thành phố Hồ Chí Minh",27289,27259
+1084,typo,"Thôn Đông, Phường 16, Quận 4, Thành phố Hồ Chí Minh",27289,27259
+1085,worst,thon dong p16 q4 hcm,27289,27259
+1086,clean,"102/7 Phan Đình Phùng, Thị trấn Bắc Yên, Huyện Bắc Yên, Tỉnh Sơn La",3856,3856
+1087,no_accent,"102/7 phan dinh phung, thi tran bac yen, huyen bac yen, tinh son la",3856,3856
+1088,abbrev,"102/7 Phan Đình Phùng, TT.Bắc Yên, H.Bắc Yên, Sơn La",3856,3856
+1089,no_comma,102/7 Phan Đình Phùng Thị trấn Bắc Yên Huyện Bắc Yên Tỉnh Sơn La,3856,3856
+1090,no_district,"102/7 Phan Đình Phùng, Thị trấn Bắc Yên, Tỉnh Sơn La",3856,3856
+1091,typo,"102/7 Phan Đình Phùng, Thị rtấn Bắc Yên, Huyện Bắc Yên, Tỉnh Sơn La",3856,3856
+1092,worst,102/7 phan dinh phung ttbac yen hbac yen son la,3856,3856
+1093,clean,"45 Trần Hưng Đạo, Xã Đông Thạnh, Thị xã Bình Minh, Tỉnh Vĩnh Long",29809,29812
+1094,no_accent,"45 tran hung dao, xa dong thanh, thi xa binh minh, tinh vinh long",29809,29812
+1095,abbrev,"45 Trần Hưng Đạo, X.Đông Thạnh, TX.Bình Minh, Vĩnh Long",29809,29812
+1096,no_comma,45 Trần Hưng Đạo Xã Đông Thạnh Thị xã Bình Minh Tỉnh Vĩnh Long,29809,29812
+1097,no_district,"45 Trần Hưng Đạo, Xã Đông Thạnh, Tỉnh Vĩnh Long",29809,29812
+1098,typo,"45 Trần Hưng Đạo, Xã Đông Thnạh, Thị xã Bình Minh, Tỉnh Vĩnh Long",29809,29812
+1099,worst,45 tran hung dao xdong thanh txbinh minh vinh long,29809,29812
+1100,clean,"Số 7 Nguyễn Huệ, Xã Quảng La, Thành phố Hạ Long, Tỉnh Quảng Ninh",7054,7054
+1101,no_accent,"so 7 nguyen hue, xa quang la, thanh pho ha long, tinh quang ninh",7054,7054
+1102,abbrev,"Số 7 Nguyễn Huệ, X.Quảng La, TP.Hạ Long, Quảng Ninh",7054,7054
+1103,no_comma,Số 7 Nguyễn Huệ Xã Quảng La Thành phố Hạ Long Tỉnh Quảng Ninh,7054,7054
+1104,no_district,"Số 7 Nguyễn Huệ, Xã Quảng La, Tỉnh Quảng Ninh",7054,7054
+1105,typo,"Số 7 Nguyễn Huệ, Xã Quảgn La, Thành phố Hạ Long, Tỉnh Quảng Ninh",7054,7054
+1106,worst,so 7 nguyen hue xquang la tpha long quang ninh,7054,7054
+1107,clean,"Số 7 Nguyễn Huệ, Xã Thanh Lân, Huyện Cô Tô, Tỉnh Quảng Ninh",7198,7192
+1108,no_accent,"so 7 nguyen hue, xa thanh lan, huyen co to, tinh quang ninh",7198,7192
+1109,abbrev,"Số 7 Nguyễn Huệ, X.Thanh Lân, H.Cô Tô, Quảng Ninh",7198,7192
+1110,no_comma,Số 7 Nguyễn Huệ Xã Thanh Lân Huyện Cô Tô Tỉnh Quảng Ninh,7198,7192
+1111,no_district,"Số 7 Nguyễn Huệ, Xã Thanh Lân, Tỉnh Quảng Ninh",7198,7192
+1112,typo,"Số 7 Nguyễn Huệ, Xã hTanh Lân, Huyện Cô Tô, Tỉnh Quảng Ninh",7198,7192
+1113,worst,so 7 nguyen hue xthanh lan hco to quang ninh,7198,7192
+1114,clean,"3 Hai Bà Trưng, Xã Đá Bạc, Huyện Châu Đức, Tỉnh Bà Rịa - Vũng Tàu",26614,26617
+1115,no_accent,"3 hai ba trung, xa da bac, huyen chau duc, tinh ba ria - vung tau",26614,26617
+1116,abbrev,"3 Hai Bà Trưng, X.Đá Bạc, H.Châu Đức, Bà Rịa - Vũng Tàu",26614,26617
+1117,no_comma,3 Hai Bà Trưng Xã Đá Bạc Huyện Châu Đức Tỉnh Bà Rịa - Vũng Tàu,26614,26617
+1118,no_district,"3 Hai Bà Trưng, Xã Đá Bạc, Tỉnh Bà Rịa - Vũng Tàu",26614,26617
+1119,typo,"3 Hai Bà Trưng, Xã Đá Bcạ, Huyện Châu Đức, Tỉnh Bà Rịa - Vũng Tàu",26614,26617
+1120,worst,3 hai ba trung xda bac hchau duc ba ria - vung tau,26614,26617
+1121,clean,"Tổ 5, Xã Nhơn Mỹ, Huyện Chợ Mới, Tỉnh An Giang",30658,30658
+1122,no_accent,"to 5, xa nhon my, huyen cho moi, tinh an giang",30658,30658
+1123,abbrev,"Tổ 5, X.Nhơn Mỹ, H.Chợ Mới, An Giang",30658,30658
+1124,no_comma,Tổ 5 Xã Nhơn Mỹ Huyện Chợ Mới Tỉnh An Giang,30658,30658
+1125,no_district,"Tổ 5, Xã Nhơn Mỹ, Tỉnh An Giang",30658,30658
+1126,typo,"Tổ 5, Xã Nơhn Mỹ, Huyện Chợ Mới, Tỉnh An Giang",30658,30658
+1127,worst,to 5 xnhon my hcho moi an giang,30658,30658
+1128,clean,"Kiệt 12/4 Lý Thường Kiệt, Phường Đồng Nguyên, Thành phố Từ Sơn, Tỉnh Bắc Ninh",9385,9385
+1129,no_accent,"kiet 12/4 ly thuong kiet, phuong dong nguyen, thanh pho tu son, tinh bac ninh",9385,9385
+1130,abbrev,"Kiệt 12/4 Lý Thường Kiệt, P.Đồng Nguyên, TP.Từ Sơn, Bắc Ninh",9385,9385
+1131,no_comma,Kiệt 12/4 Lý Thường Kiệt Phường Đồng Nguyên Thành phố Từ Sơn Tỉnh Bắc Ninh,9385,9385
+1132,no_district,"Kiệt 12/4 Lý Thường Kiệt, Phường Đồng Nguyên, Tỉnh Bắc Ninh",9385,9385
+1133,typo,"Kiệt 12/4 Lý Thường Kiệt, Phường Đồng Nugyên, Thành phố Từ Sơn, Tỉnh Bắc Ninh",9385,9385
+1134,worst,kiet 12/4 ly thuong kiet pdong nguyen tptu son bac ninh,9385,9385
+1135,clean,"Tổ 5, Xã Thiệu Ngọc, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",15775,15778
+1136,no_accent,"to 5, xa thieu ngoc, huyen thieu hoa, tinh thanh hoa",15775,15778
+1137,abbrev,"Tổ 5, X.Thiệu Ngọc, H.Thiệu Hóa, Thanh Hóa",15775,15778
+1138,no_comma,Tổ 5 Xã Thiệu Ngọc Huyện Thiệu Hóa Tỉnh Thanh Hóa,15775,15778
+1139,no_district,"Tổ 5, Xã Thiệu Ngọc, Tỉnh Thanh Hóa",15775,15778
+1140,typo,"Tổ 5, Xã Thiệu Nọgc, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",15775,15778
+1141,worst,to 5 xthieu ngoc hthieu hoa thanh hoa,15775,15778
+1142,clean,"3 Hai Bà Trưng, Xã Ngũ Lạc, Huyện Duyên Hải, Tỉnh Trà Vinh",29530,29530
+1143,no_accent,"3 hai ba trung, xa ngu lac, huyen duyen hai, tinh tra vinh",29530,29530
+1144,abbrev,"3 Hai Bà Trưng, X.Ngũ Lạc, H.Duyên Hải, Trà Vinh",29530,29530
+1145,no_comma,3 Hai Bà Trưng Xã Ngũ Lạc Huyện Duyên Hải Tỉnh Trà Vinh,29530,29530
+1146,no_district,"3 Hai Bà Trưng, Xã Ngũ Lạc, Tỉnh Trà Vinh",29530,29530
+1147,typo,"3 Hai Bà Trưng, Xã Ngũ ạLc, Huyện Duyên Hải, Tỉnh Trà Vinh",29530,29530
+1148,worst,3 hai ba trung xngu lac hduyen hai tra vinh,29530,29530
+1149,clean,"3 Hai Bà Trưng, Phường Tân Lập, Thành phố Buôn Ma Thuột, Tỉnh Đắk Lắk",24118,24121
+1150,no_accent,"3 hai ba trung, phuong tan lap, thanh pho buon ma thuot, tinh dak lak",24118,24121
+1151,abbrev,"3 Hai Bà Trưng, P.Tân Lập, TP.Buôn Ma Thuột, Đắk Lắk",24118,24121
+1152,no_comma,3 Hai Bà Trưng Phường Tân Lập Thành phố Buôn Ma Thuột Tỉnh Đắk Lắk,24118,24121
+1153,no_district,"3 Hai Bà Trưng, Phường Tân Lập, Tỉnh Đắk Lắk",24118,24121
+1154,typo,"3 Hai Bà Trưng, Phường âTn Lập, Thành phố Buôn Ma Thuột, Tỉnh Đắk Lắk",24118,24121
+1155,worst,3 hai ba trung ptan lap tpbuon ma thuot dak lak,24118,24121
+1156,clean,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn Hưng Hà, Huyện Hưng Hà, Tỉnh Thái Bình",12586,12586
+1157,no_accent,"kiet 12/4 ly thuong kiet, thi tran hung ha, huyen hung ha, tinh thai binh",12586,12586
+1158,abbrev,"Kiệt 12/4 Lý Thường Kiệt, TT.Hưng Hà, H.Hưng Hà, Thái Bình",12586,12586
+1159,no_comma,Kiệt 12/4 Lý Thường Kiệt Thị trấn Hưng Hà Huyện Hưng Hà Tỉnh Thái Bình,12586,12586
+1160,no_district,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn Hưng Hà, Tỉnh Thái Bình",12586,12586
+1161,typo,"Kiệt 12/4 Lý Thường Kiệt, Thị rtấn Hưng Hà, Huyện Hưng Hà, Tỉnh Thái Bình",12586,12586
+1162,worst,kiet 12/4 ly thuong kiet tthung ha hhung ha thai binh,12586,12586
+1163,clean,"Ấp 3, Xã Phú Lợi, Huyện Thanh Bình, Tỉnh Đồng Tháp",30142,30157
+1164,no_accent,"ap 3, xa phu loi, huyen thanh binh, tinh dong thap",30142,30157
+1165,abbrev,"Ấp 3, X.Phú Lợi, H.Thanh Bình, Đồng Tháp",30142,30157
+1166,no_comma,Ấp 3 Xã Phú Lợi Huyện Thanh Bình Tỉnh Đồng Tháp,30142,30157
+1167,no_district,"Ấp 3, Xã Phú Lợi, Tỉnh Đồng Tháp",30142,30157
+1168,typo,"Ấp 3, Xã hPú Lợi, Huyện Thanh Bình, Tỉnh Đồng Tháp",30142,30157
+1169,worst,ap 3 xphu loi hthanh binh dong thap,30142,30157
+1170,clean,"Tổ 5, Xã Bảo Khê, Thành phố Hưng Yên, Tỉnh Hưng Yên",11983,11983
+1171,no_accent,"to 5, xa bao khe, thanh pho hung yen, tinh hung yen",11983,11983
+1172,abbrev,"Tổ 5, X.Bảo Khê, TP.Hưng Yên, Hưng Yên",11983,11983
+1173,no_comma,Tổ 5 Xã Bảo Khê Thành phố Hưng Yên Tỉnh Hưng Yên,11983,11983
+1174,no_district,"Tổ 5, Xã Bảo Khê, Tỉnh Hưng Yên",11983,11983
+1175,typo,"Tổ 5, Xã Boả Khê, Thành phố Hưng Yên, Tỉnh Hưng Yên",11983,11983
+1176,worst,to 5 xbao khe tphung yen hung yen,11983,11983
+1177,clean,"45 Trần Hưng Đạo, Xã Mỹ Lộc, Huyện Can Lộc, Tỉnh Hà Tĩnh",18487,18484
+1178,no_accent,"45 tran hung dao, xa my loc, huyen can loc, tinh ha tinh",18487,18484
+1179,abbrev,"45 Trần Hưng Đạo, X.Mỹ Lộc, H.Can Lộc, Hà Tĩnh",18487,18484
+1180,no_comma,45 Trần Hưng Đạo Xã Mỹ Lộc Huyện Can Lộc Tỉnh Hà Tĩnh,18487,18484
+1181,no_district,"45 Trần Hưng Đạo, Xã Mỹ Lộc, Tỉnh Hà Tĩnh",18487,18484
+1182,typo,"45 Trần Hưng Đạo, Xã ỹM Lộc, Huyện Can Lộc, Tỉnh Hà Tĩnh",18487,18484
+1183,worst,45 tran hung dao xmy loc hcan loc ha tinh,18487,18484
+1184,clean,"12 Lê Lợi, Xã La Dạ, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",23065,23065
+1185,no_accent,"12 le loi, xa la da, huyen ham thuan bac, tinh binh thuan",23065,23065
+1186,abbrev,"12 Lê Lợi, X.La Dạ, H.Hàm Thuận Bắc, Bình Thuận",23065,23065
+1187,no_comma,12 Lê Lợi Xã La Dạ Huyện Hàm Thuận Bắc Tỉnh Bình Thuận,23065,23065
+1188,no_district,"12 Lê Lợi, Xã La Dạ, Tỉnh Bình Thuận",23065,23065
+1189,typo,"12 Lê Lợi, Xã aL Dạ, Huyện Hàm Thuận Bắc, Tỉnh Bình Thuận",23065,23065
+1190,worst,12 le loi xla da hham thuan bac binh thuan,23065,23065
+1191,clean,"88 Quang Trung, Xã Mỹ Lộc, Huyện Phù Mỹ, Tỉnh Bình Định",21745,21739
+1192,no_accent,"88 quang trung, xa my loc, huyen phu my, tinh binh dinh",21745,21739
+1193,abbrev,"88 Quang Trung, X.Mỹ Lộc, H.Phù Mỹ, Bình Định",21745,21739
+1194,no_comma,88 Quang Trung Xã Mỹ Lộc Huyện Phù Mỹ Tỉnh Bình Định,21745,21739
+1195,no_district,"88 Quang Trung, Xã Mỹ Lộc, Tỉnh Bình Định",21745,21739
+1196,typo,"88 Quang Trung, Xã ỹM Lộc, Huyện Phù Mỹ, Tỉnh Bình Định",21745,21739
+1197,worst,88 quang trung xmy loc hphu my binh dinh,21745,21739
+1198,clean,"102/7 Phan Đình Phùng, Xã Đạo Nghĩa, Huyện Đắk R'Lấp, Tỉnh Đắk Nông",24757,24733
+1199,no_accent,"102/7 phan dinh phung, xa dao nghia, huyen dak r'lap, tinh dak nong",24757,24733
+1200,abbrev,"102/7 Phan Đình Phùng, X.Đạo Nghĩa, H.Đắk R'Lấp, Đắk Nông",24757,24733
+1201,no_comma,102/7 Phan Đình Phùng Xã Đạo Nghĩa Huyện Đắk R'Lấp Tỉnh Đắk Nông,24757,24733
+1202,no_district,"102/7 Phan Đình Phùng, Xã Đạo Nghĩa, Tỉnh Đắk Nông",24757,24733
+1203,typo,"102/7 Phan Đình Phùng, Xã Đoạ Nghĩa, Huyện Đắk R'Lấp, Tỉnh Đắk Nông",24757,24733
+1204,worst,102/7 phan dinh phung xdao nghia hdak r'lap dak nong,24757,24733
+1205,clean,"88 Quang Trung, Xã Tân Hào, Huyện Giồng Trôm, Tỉnh Bến Tre",29029,29029
+1206,no_accent,"88 quang trung, xa tan hao, huyen giong trom, tinh ben tre",29029,29029
+1207,abbrev,"88 Quang Trung, X.Tân Hào, H.Giồng Trôm, Bến Tre",29029,29029
+1208,no_comma,88 Quang Trung Xã Tân Hào Huyện Giồng Trôm Tỉnh Bến Tre,29029,29029
+1209,no_district,"88 Quang Trung, Xã Tân Hào, Tỉnh Bến Tre",29029,29029
+1210,typo,"88 Quang Trung, Xã Tnâ Hào, Huyện Giồng Trôm, Tỉnh Bến Tre",29029,29029
+1211,worst,88 quang trung xtan hao hgiong trom ben tre,29029,29029
+1212,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Tân Hưng, Huyện Đồng Phú, Tỉnh Bình Phước",25375,25378
+1213,no_accent,"kiet 12/4 ly thuong kiet, xa tan hung, huyen dong phu, tinh binh phuoc",25375,25378
+1214,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Tân Hưng, H.Đồng Phú, Bình Phước",25375,25378
+1215,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Tân Hưng Huyện Đồng Phú Tỉnh Bình Phước,25375,25378
+1216,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Tân Hưng, Tỉnh Bình Phước",25375,25378
+1217,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Tân Hưgn, Huyện Đồng Phú, Tỉnh Bình Phước",25375,25378
+1218,worst,kiet 12/4 ly thuong kiet xtan hung hdong phu binh phuoc,25375,25378
+1219,clean,"45 Trần Hưng Đạo, Phường Cẩm Đông, Thành phố Cẩm Phả, Tỉnh Quảng Ninh",6769,6793
+1220,no_accent,"45 tran hung dao, phuong cam dong, thanh pho cam pha, tinh quang ninh",6769,6793
+1221,abbrev,"45 Trần Hưng Đạo, P.Cẩm Đông, TP.Cẩm Phả, Quảng Ninh",6769,6793
+1222,no_comma,45 Trần Hưng Đạo Phường Cẩm Đông Thành phố Cẩm Phả Tỉnh Quảng Ninh,6769,6793
+1223,no_district,"45 Trần Hưng Đạo, Phường Cẩm Đông, Tỉnh Quảng Ninh",6769,6793
+1224,typo,"45 Trần Hưng Đạo, Phường Cẩm Đnôg, Thành phố Cẩm Phả, Tỉnh Quảng Ninh",6769,6793
+1225,worst,45 tran hung dao pcam dong tpcam pha quang ninh,6769,6793
+1226,clean,"88 Quang Trung, Phường Ba Đình, Thành phố Thanh Hóa, Tỉnh Thanh Hóa",14776,14797
+1227,no_accent,"88 quang trung, phuong ba dinh, thanh pho thanh hoa, tinh thanh hoa",14776,14797
+1228,abbrev,"88 Quang Trung, P.Ba Đình, TP.Thanh Hóa, Thanh Hóa",14776,14797
+1229,no_comma,88 Quang Trung Phường Ba Đình Thành phố Thanh Hóa Tỉnh Thanh Hóa,14776,14797
+1230,no_district,"88 Quang Trung, Phường Ba Đình, Tỉnh Thanh Hóa",14776,14797
+1231,typo,"88 Quang Trung, Phường Ba Đnìh, Thành phố Thanh Hóa, Tỉnh Thanh Hóa",14776,14797
+1232,worst,88 quang trung pba dinh tpthanh hoa thanh hoa,14776,14797
+1233,clean,"3 Hai Bà Trưng, Xã Tiên Sơn, Thị xã Duy Tiên, Tỉnh Hà Nam",13369,13363
+1234,no_accent,"3 hai ba trung, xa tien son, thi xa duy tien, tinh ha nam",13369,13363
+1235,abbrev,"3 Hai Bà Trưng, X.Tiên Sơn, TX.Duy Tiên, Hà Nam",13369,13363
+1236,no_comma,3 Hai Bà Trưng Xã Tiên Sơn Thị xã Duy Tiên Tỉnh Hà Nam,13369,13363
+1237,no_district,"3 Hai Bà Trưng, Xã Tiên Sơn, Tỉnh Hà Nam",13369,13363
+1238,typo,"3 Hai Bà Trưng, Xã Tinê Sơn, Thị xã Duy Tiên, Tỉnh Hà Nam",13369,13363
+1239,worst,3 hai ba trung xtien son txduy tien ha nam,13369,13363
+1240,clean,"Số 7 Nguyễn Huệ, Xã Trung Đồng, Huyện Tân Uyên, Tỉnh Lai Châu",3605,3598
+1241,no_accent,"so 7 nguyen hue, xa trung dong, huyen tan uyen, tinh lai chau",3605,3598
+1242,abbrev,"Số 7 Nguyễn Huệ, X.Trung Đồng, H.Tân Uyên, Lai Châu",3605,3598
+1243,no_comma,Số 7 Nguyễn Huệ Xã Trung Đồng Huyện Tân Uyên Tỉnh Lai Châu,3605,3598
+1244,no_district,"Số 7 Nguyễn Huệ, Xã Trung Đồng, Tỉnh Lai Châu",3605,3598
+1245,typo,"Số 7 Nguyễn Huệ, Xã Turng Đồng, Huyện Tân Uyên, Tỉnh Lai Châu",3605,3598
+1246,worst,so 7 nguyen hue xtrung dong htan uyen lai chau,3605,3598
+1247,clean,"Số 7 Nguyễn Huệ, Phường Thủy Vân, Quận Thuận Hóa, Thành phố Huế",19963,19777
+1248,no_accent,"so 7 nguyen hue, phuong thuy van, quan thuan hoa, thanh pho hue",19963,19777
+1249,abbrev,"Số 7 Nguyễn Huệ, P.Thủy Vân, Q.Thuận Hóa, Huế",19963,19777
+1250,no_comma,Số 7 Nguyễn Huệ Phường Thủy Vân Quận Thuận Hóa Thành phố Huế,19963,19777
+1251,no_district,"Số 7 Nguyễn Huệ, Phường Thủy Vân, Thành phố Huế",19963,19777
+1252,typo,"Số 7 Nguyễn Huệ, Phường Thyủ Vân, Quận Thuận Hóa, Thành phố Huế",19963,19777
+1253,worst,so 7 nguyen hue pthuy van qthuan hoa hue,19963,19777
+1254,clean,"45 Trần Hưng Đạo, Xã Ngọc Khê, Huyện Trùng Khánh, Tỉnh Cao Bằng",1480,1489
+1255,no_accent,"45 tran hung dao, xa ngoc khe, huyen trung khanh, tinh cao bang",1480,1489
+1256,abbrev,"45 Trần Hưng Đạo, X.Ngọc Khê, H.Trùng Khánh, Cao Bằng",1480,1489
+1257,no_comma,45 Trần Hưng Đạo Xã Ngọc Khê Huyện Trùng Khánh Tỉnh Cao Bằng,1480,1489
+1258,no_district,"45 Trần Hưng Đạo, Xã Ngọc Khê, Tỉnh Cao Bằng",1480,1489
+1259,typo,"45 Trần Hưng Đạo, Xã Ngọc hKê, Huyện Trùng Khánh, Tỉnh Cao Bằng",1480,1489
+1260,worst,45 tran hung dao xngoc khe htrung khanh cao bang,1480,1489
+1261,clean,"12 Lê Lợi, Xã Mỹ Lâm, Huyện Hòn Đất, Tỉnh Kiên Giang",30844,30760
+1262,no_accent,"12 le loi, xa my lam, huyen hon dat, tinh kien giang",30844,30760
+1263,abbrev,"12 Lê Lợi, X.Mỹ Lâm, H.Hòn Đất, Kiên Giang",30844,30760
+1264,no_comma,12 Lê Lợi Xã Mỹ Lâm Huyện Hòn Đất Tỉnh Kiên Giang,30844,30760
+1265,no_district,"12 Lê Lợi, Xã Mỹ Lâm, Tỉnh Kiên Giang",30844,30760
+1266,typo,"12 Lê Lợi, Xã Mỹ âLm, Huyện Hòn Đất, Tỉnh Kiên Giang",30844,30760
+1267,worst,12 le loi xmy lam hhon dat kien giang,30844,30760
+1268,clean,"102/7 Phan Đình Phùng, Xã Mỹ Hà, Thành phố Nam Định, Tỉnh Nam Định",13711,13693
+1269,no_accent,"102/7 phan dinh phung, xa my ha, thanh pho nam dinh, tinh nam dinh",13711,13693
+1270,abbrev,"102/7 Phan Đình Phùng, X.Mỹ Hà, TP.Nam Định, Nam Định",13711,13693
+1271,no_comma,102/7 Phan Đình Phùng Xã Mỹ Hà Thành phố Nam Định Tỉnh Nam Định,13711,13693
+1272,no_district,"102/7 Phan Đình Phùng, Xã Mỹ Hà, Tỉnh Nam Định",13711,13693
+1273,typo,"102/7 Phan Đình Phùng, Xã Mỹ àH, Thành phố Nam Định, Tỉnh Nam Định",13711,13693
+1274,worst,102/7 phan dinh phung xmy ha tpnam dinh nam dinh,13711,13693
+1275,clean,"Thôn Đông, Xã Bình Nguyên, Huyện Kiến Xương, Tỉnh Thái Bình",13096,13096
+1276,no_accent,"thon dong, xa binh nguyen, huyen kien xuong, tinh thai binh",13096,13096
+1277,abbrev,"Thôn Đông, X.Bình Nguyên, H.Kiến Xương, Thái Bình",13096,13096
+1278,no_comma,Thôn Đông Xã Bình Nguyên Huyện Kiến Xương Tỉnh Thái Bình,13096,13096
+1279,no_district,"Thôn Đông, Xã Bình Nguyên, Tỉnh Thái Bình",13096,13096
+1280,typo,"Thôn Đông, Xã Bình Ngyuên, Huyện Kiến Xương, Tỉnh Thái Bình",13096,13096
+1281,worst,thon dong xbinh nguyen hkien xuong thai binh,13096,13096
+1282,clean,"88 Quang Trung, Xã Pả Vi, Huyện Mèo Vạc, Tỉnh Hà Giang",781,769
+1283,no_accent,"88 quang trung, xa pa vi, huyen meo vac, tinh ha giang",781,769
+1284,abbrev,"88 Quang Trung, X.Pả Vi, H.Mèo Vạc, Hà Giang",781,769
+1285,no_comma,88 Quang Trung Xã Pả Vi Huyện Mèo Vạc Tỉnh Hà Giang,781,769
+1286,no_district,"88 Quang Trung, Xã Pả Vi, Tỉnh Hà Giang",781,769
+1287,typo,"88 Quang Trung, Xã ảP Vi, Huyện Mèo Vạc, Tỉnh Hà Giang",781,769
+1288,worst,88 quang trung xpa vi hmeo vac ha giang,781,769
+1289,clean,"102/7 Phan Đình Phùng, Xã Sập Xa, Huyện Phù Yên, Tỉnh Sơn La",3946,3922
+1290,no_accent,"102/7 phan dinh phung, xa sap xa, huyen phu yen, tinh son la",3946,3922
+1291,abbrev,"102/7 Phan Đình Phùng, X.Sập Xa, H.Phù Yên, Sơn La",3946,3922
+1292,no_comma,102/7 Phan Đình Phùng Xã Sập Xa Huyện Phù Yên Tỉnh Sơn La,3946,3922
+1293,no_district,"102/7 Phan Đình Phùng, Xã Sập Xa, Tỉnh Sơn La",3946,3922
+1294,typo,"102/7 Phan Đình Phùng, Xã Spậ Xa, Huyện Phù Yên, Tỉnh Sơn La",3946,3922
+1295,worst,102/7 phan dinh phung xsap xa hphu yen son la,3946,3922
+1296,clean,"45 Trần Hưng Đạo, Thị trấn Tam Đường, Huyện Tam Đường, Tỉnh Lai Châu",3390,3390
+1297,no_accent,"45 tran hung dao, thi tran tam duong, huyen tam duong, tinh lai chau",3390,3390
+1298,abbrev,"45 Trần Hưng Đạo, TT.Tam Đường, H.Tam Đường, Lai Châu",3390,3390
+1299,no_comma,45 Trần Hưng Đạo Thị trấn Tam Đường Huyện Tam Đường Tỉnh Lai Châu,3390,3390
+1300,no_district,"45 Trần Hưng Đạo, Thị trấn Tam Đường, Tỉnh Lai Châu",3390,3390
+1301,typo,"45 Trần Hưng Đạo, Thị trấn aTm Đường, Huyện Tam Đường, Tỉnh Lai Châu",3390,3390
+1302,worst,45 tran hung dao tttam duong htam duong lai chau,3390,3390
+1303,clean,"102/7 Phan Đình Phùng, Xã Nhân Chính, Huyện Lý Nhân, Tỉnh Hà Nam",13615,13597
+1304,no_accent,"102/7 phan dinh phung, xa nhan chinh, huyen ly nhan, tinh ha nam",13615,13597
+1305,abbrev,"102/7 Phan Đình Phùng, X.Nhân Chính, H.Lý Nhân, Hà Nam",13615,13597
+1306,no_comma,102/7 Phan Đình Phùng Xã Nhân Chính Huyện Lý Nhân Tỉnh Hà Nam,13615,13597
+1307,no_district,"102/7 Phan Đình Phùng, Xã Nhân Chính, Tỉnh Hà Nam",13615,13597
+1308,typo,"102/7 Phan Đình Phùng, Xã Nâhn Chính, Huyện Lý Nhân, Tỉnh Hà Nam",13615,13597
+1309,worst,102/7 phan dinh phung xnhan chinh hly nhan ha nam,13615,13597
+1310,clean,"102/7 Phan Đình Phùng, Xã Thôm Mòn, Huyện Thuận Châu, Tỉnh Sơn La",3769,3721
+1311,no_accent,"102/7 phan dinh phung, xa thom mon, huyen thuan chau, tinh son la",3769,3721
+1312,abbrev,"102/7 Phan Đình Phùng, X.Thôm Mòn, H.Thuận Châu, Sơn La",3769,3721
+1313,no_comma,102/7 Phan Đình Phùng Xã Thôm Mòn Huyện Thuận Châu Tỉnh Sơn La,3769,3721
+1314,no_district,"102/7 Phan Đình Phùng, Xã Thôm Mòn, Tỉnh Sơn La",3769,3721
+1315,typo,"102/7 Phan Đình Phùng, Xã hTôm Mòn, Huyện Thuận Châu, Tỉnh Sơn La",3769,3721
+1316,worst,102/7 phan dinh phung xthom mon hthuan chau son la,3769,3721
+1317,clean,"Tổ 5, Thị trấn Đồng Tâm, Huyện Chợ Mới, Tỉnh Bắc Kạn",2086,2086
+1318,no_accent,"to 5, thi tran dong tam, huyen cho moi, tinh bac kan",2086,2086
+1319,abbrev,"Tổ 5, TT.Đồng Tâm, H.Chợ Mới, Bắc Kạn",2086,2086
+1320,no_comma,Tổ 5 Thị trấn Đồng Tâm Huyện Chợ Mới Tỉnh Bắc Kạn,2086,2086
+1321,no_district,"Tổ 5, Thị trấn Đồng Tâm, Tỉnh Bắc Kạn",2086,2086
+1322,typo,"Tổ 5, Thị trấn Đồng âTm, Huyện Chợ Mới, Tỉnh Bắc Kạn",2086,2086
+1323,worst,to 5 ttdong tam hcho moi bac kan,2086,2086
+1324,clean,"Thôn Đông, Xã Phong Bình, Huyện Gio Linh, Tỉnh Quảng Trị",19507,19495
+1325,no_accent,"thon dong, xa phong binh, huyen gio linh, tinh quang tri",19507,19495
+1326,abbrev,"Thôn Đông, X.Phong Bình, H.Gio Linh, Quảng Trị",19507,19495
+1327,no_comma,Thôn Đông Xã Phong Bình Huyện Gio Linh Tỉnh Quảng Trị,19507,19495
+1328,no_district,"Thôn Đông, Xã Phong Bình, Tỉnh Quảng Trị",19507,19495
+1329,typo,"Thôn Đông, Xã Phong ìBnh, Huyện Gio Linh, Tỉnh Quảng Trị",19507,19495
+1330,worst,thon dong xphong binh hgio linh quang tri,19507,19495
+1331,clean,"45 Trần Hưng Đạo, Xã Suối Bau, Huyện Phù Yên, Tỉnh Sơn La",3937,3922
+1332,no_accent,"45 tran hung dao, xa suoi bau, huyen phu yen, tinh son la",3937,3922
+1333,abbrev,"45 Trần Hưng Đạo, X.Suối Bau, H.Phù Yên, Sơn La",3937,3922
+1334,no_comma,45 Trần Hưng Đạo Xã Suối Bau Huyện Phù Yên Tỉnh Sơn La,3937,3922
+1335,no_district,"45 Trần Hưng Đạo, Xã Suối Bau, Tỉnh Sơn La",3937,3922
+1336,typo,"45 Trần Hưng Đạo, Xã Suối aBu, Huyện Phù Yên, Tỉnh Sơn La",3937,3922
+1337,worst,45 tran hung dao xsuoi bau hphu yen son la,3937,3922
+1338,clean,"Tổ 5, Xã Tường Đa, Huyện Châu Thành, Tỉnh Bến Tre",28855,28810
+1339,no_accent,"to 5, xa tuong da, huyen chau thanh, tinh ben tre",28855,28810
+1340,abbrev,"Tổ 5, X.Tường Đa, H.Châu Thành, Bến Tre",28855,28810
+1341,no_comma,Tổ 5 Xã Tường Đa Huyện Châu Thành Tỉnh Bến Tre,28855,28810
+1342,no_district,"Tổ 5, Xã Tường Đa, Tỉnh Bến Tre",28855,28810
+1343,typo,"Tổ 5, Xã ưTờng Đa, Huyện Châu Thành, Tỉnh Bến Tre",28855,28810
+1344,worst,to 5 xtuong da hchau thanh ben tre,28855,28810
+1345,clean,"Thôn Đông, Xã Giao Tân, Huyện Giao Thủy, Tỉnh Nam Định",14191,14194
+1346,no_accent,"thon dong, xa giao tan, huyen giao thuy, tinh nam dinh",14191,14194
+1347,abbrev,"Thôn Đông, X.Giao Tân, H.Giao Thủy, Nam Định",14191,14194
+1348,no_comma,Thôn Đông Xã Giao Tân Huyện Giao Thủy Tỉnh Nam Định,14191,14194
+1349,no_district,"Thôn Đông, Xã Giao Tân, Tỉnh Nam Định",14191,14194
+1350,typo,"Thôn Đông, Xã Giao Tân, Huyện Giao Thủy, Tỉnh Nam Định",14191,14194
+1351,worst,thon dong xgiao tan hgiao thuy nam dinh,14191,14194
+1352,clean,"45 Trần Hưng Đạo, Phường Hải Hòa, Thị xã Nghi Sơn, Tỉnh Thanh Hóa",16561,16561
+1353,no_accent,"45 tran hung dao, phuong hai hoa, thi xa nghi son, tinh thanh hoa",16561,16561
+1354,abbrev,"45 Trần Hưng Đạo, P.Hải Hòa, TX.Nghi Sơn, Thanh Hóa",16561,16561
+1355,no_comma,45 Trần Hưng Đạo Phường Hải Hòa Thị xã Nghi Sơn Tỉnh Thanh Hóa,16561,16561
+1356,no_district,"45 Trần Hưng Đạo, Phường Hải Hòa, Tỉnh Thanh Hóa",16561,16561
+1357,typo,"45 Trần Hưng Đạo, Phường Hải òHa, Thị xã Nghi Sơn, Tỉnh Thanh Hóa",16561,16561
+1358,worst,45 tran hung dao phai hoa txnghi son thanh hoa,16561,16561
+1359,clean,"Tổ 5, Phường 10, Quận 11, Thành phố Hồ Chí Minh",27232,27232
+1360,no_accent,"to 5, phuong 10, quan 11, thanh pho ho chi minh",27232,27232
+1361,abbrev,"Tổ 5, P10, Q11, HCM",27232,27232
+1362,no_comma,Tổ 5 Phường 10 Quận 11 Thành phố Hồ Chí Minh,27232,27232
+1363,no_district,"Tổ 5, Phường 10, Thành phố Hồ Chí Minh",27232,27232
+1364,typo,"Tổ 5, Phường 10, Quận 11, Thành phố Hồ Chí Minh",27232,27232
+1365,worst,to 5 p10 q11 hcm,27232,27232
+1366,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Lô Giang, Huyện Đông Hưng, Tỉnh Thái Bình",12715,12700
+1367,no_accent,"kiet 12/4 ly thuong kiet, xa lo giang, huyen dong hung, tinh thai binh",12715,12700
+1368,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Lô Giang, H.Đông Hưng, Thái Bình",12715,12700
+1369,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Lô Giang Huyện Đông Hưng Tỉnh Thái Bình,12715,12700
+1370,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Lô Giang, Tỉnh Thái Bình",12715,12700
+1371,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Lô Giagn, Huyện Đông Hưng, Tỉnh Thái Bình",12715,12700
+1372,worst,kiet 12/4 ly thuong kiet xlo giang hdong hung thai binh,12715,12700
+1373,clean,"Số 7 Nguyễn Huệ, Xã An Phong, Huyện Thanh Bình, Tỉnh Đồng Tháp",30139,30028
+1374,no_accent,"so 7 nguyen hue, xa an phong, huyen thanh binh, tinh dong thap",30139,30028
+1375,abbrev,"Số 7 Nguyễn Huệ, X.An Phong, H.Thanh Bình, Đồng Tháp",30139,30028
+1376,no_comma,Số 7 Nguyễn Huệ Xã An Phong Huyện Thanh Bình Tỉnh Đồng Tháp,30139,30028
+1377,no_district,"Số 7 Nguyễn Huệ, Xã An Phong, Tỉnh Đồng Tháp",30139,30028
+1378,typo,"Số 7 Nguyễn Huệ, Xã An Pohng, Huyện Thanh Bình, Tỉnh Đồng Tháp",30139,30028
+1379,worst,so 7 nguyen hue xan phong hthanh binh dong thap,30139,30028
+1380,clean,"Số 7 Nguyễn Huệ, Xã Thái Đào, Huyện Lạng Giang, Tỉnh Bắc Giang",7438,7432
+1381,no_accent,"so 7 nguyen hue, xa thai dao, huyen lang giang, tinh bac giang",7438,7432
+1382,abbrev,"Số 7 Nguyễn Huệ, X.Thái Đào, H.Lạng Giang, Bắc Giang",7438,7432
+1383,no_comma,Số 7 Nguyễn Huệ Xã Thái Đào Huyện Lạng Giang Tỉnh Bắc Giang,7438,7432
+1384,no_district,"Số 7 Nguyễn Huệ, Xã Thái Đào, Tỉnh Bắc Giang",7438,7432
+1385,typo,"Số 7 Nguyễn Huệ, Xã Thái Đoà, Huyện Lạng Giang, Tỉnh Bắc Giang",7438,7432
+1386,worst,so 7 nguyen hue xthai dao hlang giang bac giang,7438,7432
+1387,clean,"Ấp 3, Xã Phú Mỹ, Huyện Mỹ Tú, Tỉnh Sóc Trăng",31612,31591
+1388,no_accent,"ap 3, xa phu my, huyen my tu, tinh soc trang",31612,31591
+1389,abbrev,"Ấp 3, X.Phú Mỹ, H.Mỹ Tú, Sóc Trăng",31612,31591
+1390,no_comma,Ấp 3 Xã Phú Mỹ Huyện Mỹ Tú Tỉnh Sóc Trăng,31612,31591
+1391,no_district,"Ấp 3, Xã Phú Mỹ, Tỉnh Sóc Trăng",31612,31591
+1392,typo,"Ấp 3, Xã Phú Mỹ, Huyện Mỹ Tú, Tỉnh Sóc Trăng",31612,31591
+1393,worst,ap 3 xphu my hmy tu soc trang,31612,31591
+1394,clean,"102/7 Phan Đình Phùng, Xã Vĩnh Phú Tây, Huyện Phước Long, Tỉnh Bạc Liêu",31873,31876
+1395,no_accent,"102/7 phan dinh phung, xa vinh phu tay, huyen phuoc long, tinh bac lieu",31873,31876
+1396,abbrev,"102/7 Phan Đình Phùng, X.Vĩnh Phú Tây, H.Phước Long, Bạc Liêu",31873,31876
+1397,no_comma,102/7 Phan Đình Phùng Xã Vĩnh Phú Tây Huyện Phước Long Tỉnh Bạc Liêu,31873,31876
+1398,no_district,"102/7 Phan Đình Phùng, Xã Vĩnh Phú Tây, Tỉnh Bạc Liêu",31873,31876
+1399,typo,"102/7 Phan Đình Phùng, Xã Vĩnh Phú Tyâ, Huyện Phước Long, Tỉnh Bạc Liêu",31873,31876
+1400,worst,102/7 phan dinh phung xvinh phu tay hphuoc long bac lieu,31873,31876
+1401,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Phước Khánh, Huyện Nhơn Trạch, Tỉnh Đồng Nai",26500,26491
+1402,no_accent,"kiet 12/4 ly thuong kiet, xa phuoc khanh, huyen nhon trach, tinh dong nai",26500,26491
+1403,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Phước Khánh, H.Nhơn Trạch, Đồng Nai",26500,26491
+1404,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Phước Khánh Huyện Nhơn Trạch Tỉnh Đồng Nai,26500,26491
+1405,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Phước Khánh, Tỉnh Đồng Nai",26500,26491
+1406,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Phước Khnáh, Huyện Nhơn Trạch, Tỉnh Đồng Nai",26500,26491
+1407,worst,kiet 12/4 ly thuong kiet xphuoc khanh hnhon trach dong nai,26500,26491
+1408,clean,"Thôn Đông, Xã Gia Phú, Huyện Gia Viễn, Tỉnh Ninh Bình",14482,14482
+1409,no_accent,"thon dong, xa gia phu, huyen gia vien, tinh ninh binh",14482,14482
+1410,abbrev,"Thôn Đông, X.Gia Phú, H.Gia Viễn, Ninh Bình",14482,14482
+1411,no_comma,Thôn Đông Xã Gia Phú Huyện Gia Viễn Tỉnh Ninh Bình,14482,14482
+1412,no_district,"Thôn Đông, Xã Gia Phú, Tỉnh Ninh Bình",14482,14482
+1413,typo,"Thôn Đông, Xã Gia Púh, Huyện Gia Viễn, Tỉnh Ninh Bình",14482,14482
+1414,worst,thon dong xgia phu hgia vien ninh binh,14482,14482
+1415,clean,"3 Hai Bà Trưng, Phường 3, Thành phố Vũng Tàu, Tỉnh Bà Rịa - Vũng Tàu",26512,26506
+1416,no_accent,"3 hai ba trung, phuong 3, thanh pho vung tau, tinh ba ria - vung tau",26512,26506
+1417,abbrev,"3 Hai Bà Trưng, P3, TP.Vũng Tàu, Bà Rịa - Vũng Tàu",26512,26506
+1418,no_comma,3 Hai Bà Trưng Phường 3 Thành phố Vũng Tàu Tỉnh Bà Rịa - Vũng Tàu,26512,26506
+1419,no_district,"3 Hai Bà Trưng, Phường 3, Tỉnh Bà Rịa - Vũng Tàu",26512,26506
+1420,typo,"3 Hai Bà Trưng, Phường 3, Thành phố Vũng Tàu, Tỉnh Bà Rịa - Vũng Tàu",26512,26506
+1421,worst,3 hai ba trung p3 tpvung tau ba ria - vung tau,26512,26506
+1422,clean,"Tổ 5, Xã Diên Bình, Huyện Đắk Tô, Tỉnh Kon Tum",23440,23401
+1423,no_accent,"to 5, xa dien binh, huyen dak to, tinh kon tum",23440,23401
+1424,abbrev,"Tổ 5, X.Diên Bình, H.Đắk Tô, Kon Tum",23440,23401
+1425,no_comma,Tổ 5 Xã Diên Bình Huyện Đắk Tô Tỉnh Kon Tum,23440,23401
+1426,no_district,"Tổ 5, Xã Diên Bình, Tỉnh Kon Tum",23440,23401
+1427,typo,"Tổ 5, Xã Diên Bìhn, Huyện Đắk Tô, Tỉnh Kon Tum",23440,23401
+1428,worst,to 5 xdien binh hdak to kon tum,23440,23401
+1429,clean,"88 Quang Trung, Xã Minh Đức, Huyện Tứ Kỳ, Tỉnh Hải Dương",11128,11074
+1430,no_accent,"88 quang trung, xa minh duc, huyen tu ky, tinh hai duong",11128,11074
+1431,abbrev,"88 Quang Trung, X.Minh Đức, H.Tứ Kỳ, Hải Dương",11128,11074
+1432,no_comma,88 Quang Trung Xã Minh Đức Huyện Tứ Kỳ Tỉnh Hải Dương,11128,11074
+1433,no_district,"88 Quang Trung, Xã Minh Đức, Tỉnh Hải Dương",11128,11074
+1434,typo,"88 Quang Trung, Xã iMnh Đức, Huyện Tứ Kỳ, Tỉnh Hải Dương",11128,11074
+1435,worst,88 quang trung xminh duc htu ky hai duong,11128,11074
+1436,clean,"3 Hai Bà Trưng, Xã Tuân Đạo, Huyện Lạc Sơn, Tỉnh Hòa Bình",5278,5287
+1437,no_accent,"3 hai ba trung, xa tuan dao, huyen lac son, tinh hoa binh",5278,5287
+1438,abbrev,"3 Hai Bà Trưng, X.Tuân Đạo, H.Lạc Sơn, Hòa Bình",5278,5287
+1439,no_comma,3 Hai Bà Trưng Xã Tuân Đạo Huyện Lạc Sơn Tỉnh Hòa Bình,5278,5287
+1440,no_district,"3 Hai Bà Trưng, Xã Tuân Đạo, Tỉnh Hòa Bình",5278,5287
+1441,typo,"3 Hai Bà Trưng, Xã Tuân Đạo, Huyện Lạc Sơn, Tỉnh Hòa Bình",5278,5287
+1442,worst,3 hai ba trung xtuan dao hlac son hoa binh,5278,5287
+1443,clean,"88 Quang Trung, Phường Hoàng Văn Thụ, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",5440,5443
+1444,no_accent,"88 quang trung, phuong hoang van thu, thanh pho thai nguyen, tinh thai nguyen",5440,5443
+1445,abbrev,"88 Quang Trung, P.Hoàng Văn Thụ, TP.Thái Nguyên, Thái Nguyên",5440,5443
+1446,no_comma,88 Quang Trung Phường Hoàng Văn Thụ Thành phố Thái Nguyên Tỉnh Thái Nguyên,5440,5443
+1447,no_district,"88 Quang Trung, Phường Hoàng Văn Thụ, Tỉnh Thái Nguyên",5440,5443
+1448,typo,"88 Quang Trung, Phường Hoàng Văn Thụ, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",5440,5443
+1449,worst,88 quang trung phoang van thu tpthai nguyen thai nguyen,5440,5443
+1450,clean,"102/7 Phan Đình Phùng, Xã Yang Reh, Huyện Krông Bông, Tỉnh Đắk Lắk",24469,24472
+1451,no_accent,"102/7 phan dinh phung, xa yang reh, huyen krong bong, tinh dak lak",24469,24472
+1452,abbrev,"102/7 Phan Đình Phùng, X.Yang Reh, H.Krông Bông, Đắk Lắk",24469,24472
+1453,no_comma,102/7 Phan Đình Phùng Xã Yang Reh Huyện Krông Bông Tỉnh Đắk Lắk,24469,24472
+1454,no_district,"102/7 Phan Đình Phùng, Xã Yang Reh, Tỉnh Đắk Lắk",24469,24472
+1455,typo,"102/7 Phan Đình Phùng, Xã Yang eRh, Huyện Krông Bông, Tỉnh Đắk Lắk",24469,24472
+1456,worst,102/7 phan dinh phung xyang reh hkrong bong dak lak,24469,24472
+1457,clean,"Thôn Đông, Xã Quế Thọ, Huyện Hiệp Đức, Tỉnh Quảng Nam",20764,20767
+1458,no_accent,"thon dong, xa que tho, huyen hiep duc, tinh quang nam",20764,20767
+1459,abbrev,"Thôn Đông, X.Quế Thọ, H.Hiệp Đức, Quảng Nam",20764,20767
+1460,no_comma,Thôn Đông Xã Quế Thọ Huyện Hiệp Đức Tỉnh Quảng Nam,20764,20767
+1461,no_district,"Thôn Đông, Xã Quế Thọ, Tỉnh Quảng Nam",20764,20767
+1462,typo,"Thôn Đông, Xã Quế Thọ, Huyện Hiệp Đức, Tỉnh Quảng Nam",20764,20767
+1463,worst,thon dong xque tho hhiep duc quang nam,20764,20767
+1464,clean,"12 Lê Lợi, Phường Tân Tiến, Thành phố Buôn Ma Thuột, Tỉnh Đắk Lắk",24145,24133
+1465,no_accent,"12 le loi, phuong tan tien, thanh pho buon ma thuot, tinh dak lak",24145,24133
+1466,abbrev,"12 Lê Lợi, P.Tân Tiến, TP.Buôn Ma Thuột, Đắk Lắk",24145,24133
+1467,no_comma,12 Lê Lợi Phường Tân Tiến Thành phố Buôn Ma Thuột Tỉnh Đắk Lắk,24145,24133
+1468,no_district,"12 Lê Lợi, Phường Tân Tiến, Tỉnh Đắk Lắk",24145,24133
+1469,typo,"12 Lê Lợi, Phường Tân iTến, Thành phố Buôn Ma Thuột, Tỉnh Đắk Lắk",24145,24133
+1470,worst,12 le loi ptan tien tpbuon ma thuot dak lak,24145,24133
+1471,clean,"Tổ 5, Phường An Bình, Thị xã An Khê, Tỉnh Gia Lai",23614,23614
+1472,no_accent,"to 5, phuong an binh, thi xa an khe, tinh gia lai",23614,23614
+1473,abbrev,"Tổ 5, P.An Bình, TX.An Khê, Gia Lai",23614,23614
+1474,no_comma,Tổ 5 Phường An Bình Thị xã An Khê Tỉnh Gia Lai,23614,23614
+1475,no_district,"Tổ 5, Phường An Bình, Tỉnh Gia Lai",23614,23614
+1476,typo,"Tổ 5, Phường An Bình, Thị xã An Khê, Tỉnh Gia Lai",23614,23614
+1477,worst,to 5 pan binh txan khe gia lai,23614,23614
+1478,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Phú Vinh, Huyện Định Quán, Tỉnh Đồng Nai",26215,26215
+1479,no_accent,"kiet 12/4 ly thuong kiet, xa phu vinh, huyen dinh quan, tinh dong nai",26215,26215
+1480,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Phú Vinh, H.Định Quán, Đồng Nai",26215,26215
+1481,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Phú Vinh Huyện Định Quán Tỉnh Đồng Nai,26215,26215
+1482,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Phú Vinh, Tỉnh Đồng Nai",26215,26215
+1483,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Púh Vinh, Huyện Định Quán, Tỉnh Đồng Nai",26215,26215
+1484,worst,kiet 12/4 ly thuong kiet xphu vinh hdinh quan dong nai,26215,26215
+1485,clean,"Tổ 5, Xã Sín Chải, Huyện Tủa Chùa, Tỉnh Điện Biên",3223,3226
+1486,no_accent,"to 5, xa sin chai, huyen tua chua, tinh dien bien",3223,3226
+1487,abbrev,"Tổ 5, X.Sín Chải, H.Tủa Chùa, Điện Biên",3223,3226
+1488,no_comma,Tổ 5 Xã Sín Chải Huyện Tủa Chùa Tỉnh Điện Biên,3223,3226
+1489,no_district,"Tổ 5, Xã Sín Chải, Tỉnh Điện Biên",3223,3226
+1490,typo,"Tổ 5, Xã Sín Chải, Huyện Tủa Chùa, Tỉnh Điện Biên",3223,3226
+1491,worst,to 5 xsin chai htua chua dien bien,3223,3226
+1492,clean,"Tổ 5, Phường Thắng Lợi, Thành phố Sông Công, Tỉnh Thái Nguyên",5518,5518
+1493,no_accent,"to 5, phuong thang loi, thanh pho song cong, tinh thai nguyen",5518,5518
+1494,abbrev,"Tổ 5, P.Thắng Lợi, TP.Sông Công, Thái Nguyên",5518,5518
+1495,no_comma,Tổ 5 Phường Thắng Lợi Thành phố Sông Công Tỉnh Thái Nguyên,5518,5518
+1496,no_district,"Tổ 5, Phường Thắng Lợi, Tỉnh Thái Nguyên",5518,5518
+1497,typo,"Tổ 5, Phường Thnắg Lợi, Thành phố Sông Công, Tỉnh Thái Nguyên",5518,5518
+1498,worst,to 5 pthang loi tpsong cong thai nguyen,5518,5518
+1499,clean,"102/7 Phan Đình Phùng, Xã Tà Tổng, Huyện Mường Tè, Tỉnh Lai Châu",3463,3463
+1500,no_accent,"102/7 phan dinh phung, xa ta tong, huyen muong te, tinh lai chau",3463,3463
+1501,abbrev,"102/7 Phan Đình Phùng, X.Tà Tổng, H.Mường Tè, Lai Châu",3463,3463
+1502,no_comma,102/7 Phan Đình Phùng Xã Tà Tổng Huyện Mường Tè Tỉnh Lai Châu,3463,3463
+1503,no_district,"102/7 Phan Đình Phùng, Xã Tà Tổng, Tỉnh Lai Châu",3463,3463
+1504,typo,"102/7 Phan Đình Phùng, Xã Tà ổTng, Huyện Mường Tè, Tỉnh Lai Châu",3463,3463
+1505,worst,102/7 phan dinh phung xta tong hmuong te lai chau,3463,3463
+1506,clean,"Ấp 3, Phường Bình Tân, Thị xã La Gi, Tỉnh Bình Thuận",23237,23235
+1507,no_accent,"ap 3, phuong binh tan, thi xa la gi, tinh binh thuan",23237,23235
+1508,abbrev,"Ấp 3, P.Bình Tân, TX.La Gi, Bình Thuận",23237,23235
+1509,no_comma,Ấp 3 Phường Bình Tân Thị xã La Gi Tỉnh Bình Thuận,23237,23235
+1510,no_district,"Ấp 3, Phường Bình Tân, Tỉnh Bình Thuận",23237,23235
+1511,typo,"Ấp 3, Phường ìBnh Tân, Thị xã La Gi, Tỉnh Bình Thuận",23237,23235
+1512,worst,ap 3 pbinh tan txla gi binh thuan,23237,23235
+1513,clean,"Ấp 3, Xã Hương Bình, Thị xã Hương Trà, Thành phố Huế",20026,20035
+1514,no_accent,"ap 3, xa huong binh, thi xa huong tra, thanh pho hue",20026,20035
+1515,abbrev,"Ấp 3, X.Hương Bình, TX.Hương Trà, Huế",20026,20035
+1516,no_comma,Ấp 3 Xã Hương Bình Thị xã Hương Trà Thành phố Huế,20026,20035
+1517,no_district,"Ấp 3, Xã Hương Bình, Thành phố Huế",20026,20035
+1518,typo,"Ấp 3, Xã Hươgn Bình, Thị xã Hương Trà, Thành phố Huế",20026,20035
+1519,worst,ap 3 xhuong binh txhuong tra hue,20026,20035
+1520,clean,"45 Trần Hưng Đạo, Xã Minh Khai, Huyện Bình Gia, Tỉnh Lạng Sơn",6094,6079
+1521,no_accent,"45 tran hung dao, xa minh khai, huyen binh gia, tinh lang son",6094,6079
+1522,abbrev,"45 Trần Hưng Đạo, X.Minh Khai, H.Bình Gia, Lạng Sơn",6094,6079
+1523,no_comma,45 Trần Hưng Đạo Xã Minh Khai Huyện Bình Gia Tỉnh Lạng Sơn,6094,6079
+1524,no_district,"45 Trần Hưng Đạo, Xã Minh Khai, Tỉnh Lạng Sơn",6094,6079
+1525,typo,"45 Trần Hưng Đạo, Xã Mnih Khai, Huyện Bình Gia, Tỉnh Lạng Sơn",6094,6079
+1526,worst,45 tran hung dao xminh khai hbinh gia lang son,6094,6079
+1527,clean,"Thôn Đông, Phường Lam Sơn, Thị xã Bỉm Sơn, Tỉnh Thanh Hóa",14815,14812
+1528,no_accent,"thon dong, phuong lam son, thi xa bim son, tinh thanh hoa",14815,14812
+1529,abbrev,"Thôn Đông, P.Lam Sơn, TX.Bỉm Sơn, Thanh Hóa",14815,14812
+1530,no_comma,Thôn Đông Phường Lam Sơn Thị xã Bỉm Sơn Tỉnh Thanh Hóa,14815,14812
+1531,no_district,"Thôn Đông, Phường Lam Sơn, Tỉnh Thanh Hóa",14815,14812
+1532,typo,"Thôn Đông, Phường Lam ơSn, Thị xã Bỉm Sơn, Tỉnh Thanh Hóa",14815,14812
+1533,worst,thon dong plam son txbim son thanh hoa,14815,14812
+1534,clean,"Ấp 3, Xã Hiệp Lực, Huyện Ninh Giang, Tỉnh Hải Dương",11227,11203
+1535,no_accent,"ap 3, xa hiep luc, huyen ninh giang, tinh hai duong",11227,11203
+1536,abbrev,"Ấp 3, X.Hiệp Lực, H.Ninh Giang, Hải Dương",11227,11203
+1537,no_comma,Ấp 3 Xã Hiệp Lực Huyện Ninh Giang Tỉnh Hải Dương,11227,11203
+1538,no_district,"Ấp 3, Xã Hiệp Lực, Tỉnh Hải Dương",11227,11203
+1539,typo,"Ấp 3, Xã Hệip Lực, Huyện Ninh Giang, Tỉnh Hải Dương",11227,11203
+1540,worst,ap 3 xhiep luc hninh giang hai duong,11227,11203
+1541,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Đại Hợp, Huyện Tứ Kỳ, Tỉnh Hải Dương",11119,11113
+1542,no_accent,"kiet 12/4 ly thuong kiet, xa dai hop, huyen tu ky, tinh hai duong",11119,11113
+1543,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Đại Hợp, H.Tứ Kỳ, Hải Dương",11119,11113
+1544,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Đại Hợp Huyện Tứ Kỳ Tỉnh Hải Dương,11119,11113
+1545,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Đại Hợp, Tỉnh Hải Dương",11119,11113
+1546,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Đại ợHp, Huyện Tứ Kỳ, Tỉnh Hải Dương",11119,11113
+1547,worst,kiet 12/4 ly thuong kiet xdai hop htu ky hai duong,11119,11113
+1548,clean,"Kiệt 12/4 Lý Thường Kiệt, Phường An Bình A, Thành phố Hồng Ngự, Tỉnh Đồng Tháp",29989,29954
+1549,no_accent,"kiet 12/4 ly thuong kiet, phuong an binh a, thanh pho hong ngu, tinh dong thap",29989,29954
+1550,abbrev,"Kiệt 12/4 Lý Thường Kiệt, P.An Bình A, TP.Hồng Ngự, Đồng Tháp",29989,29954
+1551,no_comma,Kiệt 12/4 Lý Thường Kiệt Phường An Bình A Thành phố Hồng Ngự Tỉnh Đồng Tháp,29989,29954
+1552,no_district,"Kiệt 12/4 Lý Thường Kiệt, Phường An Bình A, Tỉnh Đồng Tháp",29989,29954
+1553,typo,"Kiệt 12/4 Lý Thường Kiệt, Phường nA Bình A, Thành phố Hồng Ngự, Tỉnh Đồng Tháp",29989,29954
+1554,worst,kiet 12/4 ly thuong kiet pan binh a tphong ngu dong thap,29989,29954
+1555,clean,"45 Trần Hưng Đạo, Xã Phú Riềng, Huyện Phú Riềng, Tỉnh Bình Phước",25264,25252
+1556,no_accent,"45 tran hung dao, xa phu rieng, huyen phu rieng, tinh binh phuoc",25264,25252
+1557,abbrev,"45 Trần Hưng Đạo, X.Phú Riềng, H.Phú Riềng, Bình Phước",25264,25252
+1558,no_comma,45 Trần Hưng Đạo Xã Phú Riềng Huyện Phú Riềng Tỉnh Bình Phước,25264,25252
+1559,no_district,"45 Trần Hưng Đạo, Xã Phú Riềng, Tỉnh Bình Phước",25264,25252
+1560,typo,"45 Trần Hưng Đạo, Xã Phú Riềng, Huyện Phú Riềng, Tỉnh Bình Phước",25264,25252
+1561,worst,45 tran hung dao xphu rieng hphu rieng binh phuoc,25264,25252
+1562,clean,"88 Quang Trung, Phường Dữu Lâu, Thành phố Việt Trì, Tỉnh Phú Thọ",7888,7900
+1563,no_accent,"88 quang trung, phuong duu lau, thanh pho viet tri, tinh phu tho",7888,7900
+1564,abbrev,"88 Quang Trung, P.Dữu Lâu, TP.Việt Trì, Phú Thọ",7888,7900
+1565,no_comma,88 Quang Trung Phường Dữu Lâu Thành phố Việt Trì Tỉnh Phú Thọ,7888,7900
+1566,no_district,"88 Quang Trung, Phường Dữu Lâu, Tỉnh Phú Thọ",7888,7900
+1567,typo,"88 Quang Trung, Phường Dữu âLu, Thành phố Việt Trì, Tỉnh Phú Thọ",7888,7900
+1568,worst,88 quang trung pduu lau tpviet tri phu tho,7888,7900
+1569,clean,"88 Quang Trung, Phường Chí Minh, Thành phố Chí Linh, Tỉnh Hải Dương",10582,10549
+1570,no_accent,"88 quang trung, phuong chi minh, thanh pho chi linh, tinh hai duong",10582,10549
+1571,abbrev,"88 Quang Trung, P.Chí Minh, TP.Chí Linh, Hải Dương",10582,10549
+1572,no_comma,88 Quang Trung Phường Chí Minh Thành phố Chí Linh Tỉnh Hải Dương,10582,10549
+1573,no_district,"88 Quang Trung, Phường Chí Minh, Tỉnh Hải Dương",10582,10549
+1574,typo,"88 Quang Trung, Phường Chí Minh, Thành phố Chí Linh, Tỉnh Hải Dương",10582,10549
+1575,worst,88 quang trung pchi minh tpchi linh hai duong,10582,10549
+1576,clean,"102/7 Phan Đình Phùng, Phường Hải Châu, Thị xã Nghi Sơn, Tỉnh Thanh Hóa",16564,16576
+1577,no_accent,"102/7 phan dinh phung, phuong hai chau, thi xa nghi son, tinh thanh hoa",16564,16576
+1578,abbrev,"102/7 Phan Đình Phùng, P.Hải Châu, TX.Nghi Sơn, Thanh Hóa",16564,16576
+1579,no_comma,102/7 Phan Đình Phùng Phường Hải Châu Thị xã Nghi Sơn Tỉnh Thanh Hóa,16564,16576
+1580,no_district,"102/7 Phan Đình Phùng, Phường Hải Châu, Tỉnh Thanh Hóa",16564,16576
+1581,typo,"102/7 Phan Đình Phùng, Phường Hải Châu, Thị xã Nghi Sơn, Tỉnh Thanh Hóa",16564,16576
+1582,worst,102/7 phan dinh phung phai chau txnghi son thanh hoa,16564,16576
+1583,clean,"Kiệt 12/4 Lý Thường Kiệt, Phường An Bình, Thành phố Dĩ An, Tỉnh Bình Dương",25960,25942
+1584,no_accent,"kiet 12/4 ly thuong kiet, phuong an binh, thanh pho di an, tinh binh duong",25960,25942
+1585,abbrev,"Kiệt 12/4 Lý Thường Kiệt, P.An Bình, TP.Dĩ An, Bình Dương",25960,25942
+1586,no_comma,Kiệt 12/4 Lý Thường Kiệt Phường An Bình Thành phố Dĩ An Tỉnh Bình Dương,25960,25942
+1587,no_district,"Kiệt 12/4 Lý Thường Kiệt, Phường An Bình, Tỉnh Bình Dương",25960,25942
+1588,typo,"Kiệt 12/4 Lý Thường Kiệt, Phường An Bìhn, Thành phố Dĩ An, Tỉnh Bình Dương",25960,25942
+1589,worst,kiet 12/4 ly thuong kiet pan binh tpdi an binh duong,25960,25942
+1590,clean,"Ấp 3, Xã Thành Sơn, Huyện Quan Hóa, Tỉnh Thanh Hóa",14872,14872
+1591,no_accent,"ap 3, xa thanh son, huyen quan hoa, tinh thanh hoa",14872,14872
+1592,abbrev,"Ấp 3, X.Thành Sơn, H.Quan Hóa, Thanh Hóa",14872,14872
+1593,no_comma,Ấp 3 Xã Thành Sơn Huyện Quan Hóa Tỉnh Thanh Hóa,14872,14872
+1594,no_district,"Ấp 3, Xã Thành Sơn, Tỉnh Thanh Hóa",14872,14872
+1595,typo,"Ấp 3, Xã Thnàh Sơn, Huyện Quan Hóa, Tỉnh Thanh Hóa",14872,14872
+1596,worst,ap 3 xthanh son hquan hoa thanh hoa,14872,14872
+1597,clean,"Thôn Đông, Xã Chiềng Lương, Huyện Mai Sơn, Tỉnh Sơn La",4156,4159
+1598,no_accent,"thon dong, xa chieng luong, huyen mai son, tinh son la",4156,4159
+1599,abbrev,"Thôn Đông, X.Chiềng Lương, H.Mai Sơn, Sơn La",4156,4159
+1600,no_comma,Thôn Đông Xã Chiềng Lương Huyện Mai Sơn Tỉnh Sơn La,4156,4159
+1601,no_district,"Thôn Đông, Xã Chiềng Lương, Tỉnh Sơn La",4156,4159
+1602,typo,"Thôn Đông, Xã Chiềng Lưnơg, Huyện Mai Sơn, Tỉnh Sơn La",4156,4159
+1603,worst,thon dong xchieng luong hmai son son la,4156,4159
+1604,clean,"Tổ 5, Xã Tà Hine, Huyện Đức Trọng, Tỉnh Lâm Đồng",24991,24991
+1605,no_accent,"to 5, xa ta hine, huyen duc trong, tinh lam dong",24991,24991
+1606,abbrev,"Tổ 5, X.Tà Hine, H.Đức Trọng, Lâm Đồng",24991,24991
+1607,no_comma,Tổ 5 Xã Tà Hine Huyện Đức Trọng Tỉnh Lâm Đồng,24991,24991
+1608,no_district,"Tổ 5, Xã Tà Hine, Tỉnh Lâm Đồng",24991,24991
+1609,typo,"Tổ 5, Xã Tà iHne, Huyện Đức Trọng, Tỉnh Lâm Đồng",24991,24991
+1610,worst,to 5 xta hine hduc trong lam dong,24991,24991
+1611,clean,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn Phú Hòa, Huyện Thoại Sơn, Tỉnh An Giang",30685,30685
+1612,no_accent,"kiet 12/4 ly thuong kiet, thi tran phu hoa, huyen thoai son, tinh an giang",30685,30685
+1613,abbrev,"Kiệt 12/4 Lý Thường Kiệt, TT.Phú Hòa, H.Thoại Sơn, An Giang",30685,30685
+1614,no_comma,Kiệt 12/4 Lý Thường Kiệt Thị trấn Phú Hòa Huyện Thoại Sơn Tỉnh An Giang,30685,30685
+1615,no_district,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn Phú Hòa, Tỉnh An Giang",30685,30685
+1616,typo,"Kiệt 12/4 Lý Thường Kiệt, Thị trấn hPú Hòa, Huyện Thoại Sơn, Tỉnh An Giang",30685,30685
+1617,worst,kiet 12/4 ly thuong kiet ttphu hoa hthoai son an giang,30685,30685
+1618,clean,"3 Hai Bà Trưng, Xã Phúc Trìu, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",5494,5488
+1619,no_accent,"3 hai ba trung, xa phuc triu, thanh pho thai nguyen, tinh thai nguyen",5494,5488
+1620,abbrev,"3 Hai Bà Trưng, X.Phúc Trìu, TP.Thái Nguyên, Thái Nguyên",5494,5488
+1621,no_comma,3 Hai Bà Trưng Xã Phúc Trìu Thành phố Thái Nguyên Tỉnh Thái Nguyên,5494,5488
+1622,no_district,"3 Hai Bà Trưng, Xã Phúc Trìu, Tỉnh Thái Nguyên",5494,5488
+1623,typo,"3 Hai Bà Trưng, Xã Phcú Trìu, Thành phố Thái Nguyên, Tỉnh Thái Nguyên",5494,5488
+1624,worst,3 hai ba trung xphuc triu tpthai nguyen thai nguyen,5494,5488
+1625,clean,"88 Quang Trung, Xã Thẩm Dương, Huyện Văn Bàn, Tỉnh Lào Cai",3115,3106
+1626,no_accent,"88 quang trung, xa tham duong, huyen van ban, tinh lao cai",3115,3106
+1627,abbrev,"88 Quang Trung, X.Thẩm Dương, H.Văn Bàn, Lào Cai",3115,3106
+1628,no_comma,88 Quang Trung Xã Thẩm Dương Huyện Văn Bàn Tỉnh Lào Cai,3115,3106
+1629,no_district,"88 Quang Trung, Xã Thẩm Dương, Tỉnh Lào Cai",3115,3106
+1630,typo,"88 Quang Trung, Xã Tẩhm Dương, Huyện Văn Bàn, Tỉnh Lào Cai",3115,3106
+1631,worst,88 quang trung xtham duong hvan ban lao cai,3115,3106
+1632,clean,"88 Quang Trung, Thị trấn Lai Vung, Huyện Lai Vung, Tỉnh Đồng Tháp",30208,30208
+1633,no_accent,"88 quang trung, thi tran lai vung, huyen lai vung, tinh dong thap",30208,30208
+1634,abbrev,"88 Quang Trung, TT.Lai Vung, H.Lai Vung, Đồng Tháp",30208,30208
+1635,no_comma,88 Quang Trung Thị trấn Lai Vung Huyện Lai Vung Tỉnh Đồng Tháp,30208,30208
+1636,no_district,"88 Quang Trung, Thị trấn Lai Vung, Tỉnh Đồng Tháp",30208,30208
+1637,typo,"88 Quang Trung, Thị trấn Lia Vung, Huyện Lai Vung, Tỉnh Đồng Tháp",30208,30208
+1638,worst,88 quang trung ttlai vung hlai vung dong thap,30208,30208
+1639,clean,"45 Trần Hưng Đạo, Xã Tân Thành, Huyện Bắc Quang, Tỉnh Hà Giang",1162,1171
+1640,no_accent,"45 tran hung dao, xa tan thanh, huyen bac quang, tinh ha giang",1162,1171
+1641,abbrev,"45 Trần Hưng Đạo, X.Tân Thành, H.Bắc Quang, Hà Giang",1162,1171
+1642,no_comma,45 Trần Hưng Đạo Xã Tân Thành Huyện Bắc Quang Tỉnh Hà Giang,1162,1171
+1643,no_district,"45 Trần Hưng Đạo, Xã Tân Thành, Tỉnh Hà Giang",1162,1171
+1644,typo,"45 Trần Hưng Đạo, Xã Tân Thnàh, Huyện Bắc Quang, Tỉnh Hà Giang",1162,1171
+1645,worst,45 tran hung dao xtan thanh hbac quang ha giang,1162,1171
+1646,clean,"Ấp 3, Xã Sơn Thủy, Huyện Mai Châu, Tỉnh Hòa Bình",5206,5206
+1647,no_accent,"ap 3, xa son thuy, huyen mai chau, tinh hoa binh",5206,5206
+1648,abbrev,"Ấp 3, X.Sơn Thủy, H.Mai Châu, Hòa Bình",5206,5206
+1649,no_comma,Ấp 3 Xã Sơn Thủy Huyện Mai Châu Tỉnh Hòa Bình,5206,5206
+1650,no_district,"Ấp 3, Xã Sơn Thủy, Tỉnh Hòa Bình",5206,5206
+1651,typo,"Ấp 3, Xã Sơn Thyủ, Huyện Mai Châu, Tỉnh Hòa Bình",5206,5206
+1652,worst,ap 3 xson thuy hmai chau hoa binh,5206,5206
+1653,clean,"Số 7 Nguyễn Huệ, Xã Trực Thắng, Huyện Trực Ninh, Tỉnh Nam Định",14086,14071
+1654,no_accent,"so 7 nguyen hue, xa truc thang, huyen truc ninh, tinh nam dinh",14086,14071
+1655,abbrev,"Số 7 Nguyễn Huệ, X.Trực Thắng, H.Trực Ninh, Nam Định",14086,14071
+1656,no_comma,Số 7 Nguyễn Huệ Xã Trực Thắng Huyện Trực Ninh Tỉnh Nam Định,14086,14071
+1657,no_district,"Số 7 Nguyễn Huệ, Xã Trực Thắng, Tỉnh Nam Định",14086,14071
+1658,typo,"Số 7 Nguyễn Huệ, Xã Trực Thắng, Huyện Trực Ninh, Tỉnh Nam Định",14086,14071
+1659,worst,so 7 nguyen hue xtruc thang htruc ninh nam dinh,14086,14071
+1660,clean,"88 Quang Trung, Xã Nguyệt Đức, Thị xã Thuận Thành, Tỉnh Bắc Ninh",9442,9445
+1661,no_accent,"88 quang trung, xa nguyet duc, thi xa thuan thanh, tinh bac ninh",9442,9445
+1662,abbrev,"88 Quang Trung, X.Nguyệt Đức, TX.Thuận Thành, Bắc Ninh",9442,9445
+1663,no_comma,88 Quang Trung Xã Nguyệt Đức Thị xã Thuận Thành Tỉnh Bắc Ninh,9442,9445
+1664,no_district,"88 Quang Trung, Xã Nguyệt Đức, Tỉnh Bắc Ninh",9442,9445
+1665,typo,"88 Quang Trung, Xã Nguyệt Đcứ, Thị xã Thuận Thành, Tỉnh Bắc Ninh",9442,9445
+1666,worst,88 quang trung xnguyet duc txthuan thanh bac ninh,9442,9445
+1667,clean,"3 Hai Bà Trưng, Xã Đăk Sao, Huyện Tu Mơ Rông, Tỉnh Kon Tum",23416,23416
+1668,no_accent,"3 hai ba trung, xa dak sao, huyen tu mo rong, tinh kon tum",23416,23416
+1669,abbrev,"3 Hai Bà Trưng, X.Đăk Sao, H.Tu Mơ Rông, Kon Tum",23416,23416
+1670,no_comma,3 Hai Bà Trưng Xã Đăk Sao Huyện Tu Mơ Rông Tỉnh Kon Tum,23416,23416
+1671,no_district,"3 Hai Bà Trưng, Xã Đăk Sao, Tỉnh Kon Tum",23416,23416
+1672,typo,"3 Hai Bà Trưng, Xã Đăk Soa, Huyện Tu Mơ Rông, Tỉnh Kon Tum",23416,23416
+1673,worst,3 hai ba trung xdak sao htu mo rong kon tum,23416,23416
+1674,clean,"Ấp 3, Phường 16, Quận 11, Thành phố Hồ Chí Minh",27253,27238
+1675,no_accent,"ap 3, phuong 16, quan 11, thanh pho ho chi minh",27253,27238
+1676,abbrev,"Ấp 3, P16, Q11, HCM",27253,27238
+1677,no_comma,Ấp 3 Phường 16 Quận 11 Thành phố Hồ Chí Minh,27253,27238
+1678,no_district,"Ấp 3, Phường 16, Thành phố Hồ Chí Minh",27253,27238
+1679,typo,"Ấp 3, Phường 16, Quận 11, Thành phố Hồ Chí Minh",27253,27238
+1680,worst,ap 3 p16 q11 hcm,27253,27238
+1681,clean,"102/7 Phan Đình Phùng, Phường 17, Quận Bình Thạnh, Thành phố Hồ Chí Minh",26950,26944
+1682,no_accent,"102/7 phan dinh phung, phuong 17, quan binh thanh, thanh pho ho chi minh",26950,26944
+1683,abbrev,"102/7 Phan Đình Phùng, P17, Q.Bình Thạnh, HCM",26950,26944
+1684,no_comma,102/7 Phan Đình Phùng Phường 17 Quận Bình Thạnh Thành phố Hồ Chí Minh,26950,26944
+1685,no_district,"102/7 Phan Đình Phùng, Phường 17, Thành phố Hồ Chí Minh",26950,26944
+1686,typo,"102/7 Phan Đình Phùng, Phường 17, Quận Bình Thạnh, Thành phố Hồ Chí Minh",26950,26944
+1687,worst,102/7 phan dinh phung p17 qbinh thanh hcm,26950,26944
+1688,clean,"3 Hai Bà Trưng, Xã Hồng Minh, Huyện Hưng Hà, Tỉnh Thái Bình",12685,12685
+1689,no_accent,"3 hai ba trung, xa hong minh, huyen hung ha, tinh thai binh",12685,12685
+1690,abbrev,"3 Hai Bà Trưng, X.Hồng Minh, H.Hưng Hà, Thái Bình",12685,12685
+1691,no_comma,3 Hai Bà Trưng Xã Hồng Minh Huyện Hưng Hà Tỉnh Thái Bình,12685,12685
+1692,no_district,"3 Hai Bà Trưng, Xã Hồng Minh, Tỉnh Thái Bình",12685,12685
+1693,typo,"3 Hai Bà Trưng, Xã ồHng Minh, Huyện Hưng Hà, Tỉnh Thái Bình",12685,12685
+1694,worst,3 hai ba trung xhong minh hhung ha thai binh,12685,12685
+1695,clean,"88 Quang Trung, Xã Măng Tố, Huyện Tánh Linh, Tỉnh Bình Thuận",23167,23152
+1696,no_accent,"88 quang trung, xa mang to, huyen tanh linh, tinh binh thuan",23167,23152
+1697,abbrev,"88 Quang Trung, X.Măng Tố, H.Tánh Linh, Bình Thuận",23167,23152
+1698,no_comma,88 Quang Trung Xã Măng Tố Huyện Tánh Linh Tỉnh Bình Thuận,23167,23152
+1699,no_district,"88 Quang Trung, Xã Măng Tố, Tỉnh Bình Thuận",23167,23152
+1700,typo,"88 Quang Trung, Xã Măgn Tố, Huyện Tánh Linh, Tỉnh Bình Thuận",23167,23152
+1701,worst,88 quang trung xmang to htanh linh binh thuan,23167,23152
+1702,clean,"88 Quang Trung, Phường Quyết Thắng, Thành phố Lai Châu, Tỉnh Lai Châu",3386,3388
+1703,no_accent,"88 quang trung, phuong quyet thang, thanh pho lai chau, tinh lai chau",3386,3388
+1704,abbrev,"88 Quang Trung, P.Quyết Thắng, TP.Lai Châu, Lai Châu",3386,3388
+1705,no_comma,88 Quang Trung Phường Quyết Thắng Thành phố Lai Châu Tỉnh Lai Châu,3386,3388
+1706,no_district,"88 Quang Trung, Phường Quyết Thắng, Tỉnh Lai Châu",3386,3388
+1707,typo,"88 Quang Trung, Phường Quyết hTắng, Thành phố Lai Châu, Tỉnh Lai Châu",3386,3388
+1708,worst,88 quang trung pquyet thang tplai chau lai chau,3386,3388
+1709,clean,"Số 7 Nguyễn Huệ, Xã Cảnh Hưng, Huyện Tiên Du, Tỉnh Bắc Ninh",9364,9349
+1710,no_accent,"so 7 nguyen hue, xa canh hung, huyen tien du, tinh bac ninh",9364,9349
+1711,abbrev,"Số 7 Nguyễn Huệ, X.Cảnh Hưng, H.Tiên Du, Bắc Ninh",9364,9349
+1712,no_comma,Số 7 Nguyễn Huệ Xã Cảnh Hưng Huyện Tiên Du Tỉnh Bắc Ninh,9364,9349
+1713,no_district,"Số 7 Nguyễn Huệ, Xã Cảnh Hưng, Tỉnh Bắc Ninh",9364,9349
+1714,typo,"Số 7 Nguyễn Huệ, Xã Cảhn Hưng, Huyện Tiên Du, Tỉnh Bắc Ninh",9364,9349
+1715,worst,so 7 nguyen hue xcanh hung htien du bac ninh,9364,9349
+1716,clean,"12 Lê Lợi, Phường 2, Thành phố Tuy Hòa, Tỉnh Phú Yên",22018,22015
+1717,no_accent,"12 le loi, phuong 2, thanh pho tuy hoa, tinh phu yen",22018,22015
+1718,abbrev,"12 Lê Lợi, P2, TP.Tuy Hòa, Phú Yên",22018,22015
+1719,no_comma,12 Lê Lợi Phường 2 Thành phố Tuy Hòa Tỉnh Phú Yên,22018,22015
+1720,no_district,"12 Lê Lợi, Phường 2, Tỉnh Phú Yên",22018,22015
+1721,typo,"12 Lê Lợi, Phường 2, Thành phố Tuy Hòa, Tỉnh Phú Yên",22018,22015
+1722,worst,12 le loi p2 tptuy hoa phu yen,22018,22015
+1723,clean,"Ấp 3, Xã Bắc Sơn, Huyện Sóc Sơn, Thành phố Hà Nội",379,385
+1724,no_accent,"ap 3, xa bac son, huyen soc son, thanh pho ha noi",379,385
+1725,abbrev,"Ấp 3, X.Bắc Sơn, H.Sóc Sơn, HN",379,385
+1726,no_comma,Ấp 3 Xã Bắc Sơn Huyện Sóc Sơn Thành phố Hà Nội,379,385
+1727,no_district,"Ấp 3, Xã Bắc Sơn, Thành phố Hà Nội",379,385
+1728,typo,"Ấp 3, Xã Bcắ Sơn, Huyện Sóc Sơn, Thành phố Hà Nội",379,385
+1729,worst,ap 3 xbac son hsoc son hn,379,385
+1730,clean,"3 Hai Bà Trưng, Xã Sông Cầu, Huyện Khánh Vĩnh, Tỉnh Khánh Hòa",22630,22609
+1731,no_accent,"3 hai ba trung, xa song cau, huyen khanh vinh, tinh khanh hoa",22630,22609
+1732,abbrev,"3 Hai Bà Trưng, X.Sông Cầu, H.Khánh Vĩnh, Khánh Hòa",22630,22609
+1733,no_comma,3 Hai Bà Trưng Xã Sông Cầu Huyện Khánh Vĩnh Tỉnh Khánh Hòa,22630,22609
+1734,no_district,"3 Hai Bà Trưng, Xã Sông Cầu, Tỉnh Khánh Hòa",22630,22609
+1735,typo,"3 Hai Bà Trưng, Xã ôSng Cầu, Huyện Khánh Vĩnh, Tỉnh Khánh Hòa",22630,22609
+1736,worst,3 hai ba trung xsong cau hkhanh vinh khanh hoa,22630,22609
+1737,clean,"12 Lê Lợi, Xã Thiệu Tiến, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",15784,15778
+1738,no_accent,"12 le loi, xa thieu tien, huyen thieu hoa, tinh thanh hoa",15784,15778
+1739,abbrev,"12 Lê Lợi, X.Thiệu Tiến, H.Thiệu Hóa, Thanh Hóa",15784,15778
+1740,no_comma,12 Lê Lợi Xã Thiệu Tiến Huyện Thiệu Hóa Tỉnh Thanh Hóa,15784,15778
+1741,no_district,"12 Lê Lợi, Xã Thiệu Tiến, Tỉnh Thanh Hóa",15784,15778
+1742,typo,"12 Lê Lợi, Xã Thiệu Tiến, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",15784,15778
+1743,worst,12 le loi xthieu tien hthieu hoa thanh hoa,15784,15778
+1744,clean,"Số 7 Nguyễn Huệ, Xã Tân Thành, Huyện Tân Châu, Tỉnh Tây Ninh",25543,25534
+1745,no_accent,"so 7 nguyen hue, xa tan thanh, huyen tan chau, tinh tay ninh",25543,25534
+1746,abbrev,"Số 7 Nguyễn Huệ, X.Tân Thành, H.Tân Châu, Tây Ninh",25543,25534
+1747,no_comma,Số 7 Nguyễn Huệ Xã Tân Thành Huyện Tân Châu Tỉnh Tây Ninh,25543,25534
+1748,no_district,"Số 7 Nguyễn Huệ, Xã Tân Thành, Tỉnh Tây Ninh",25543,25534
+1749,typo,"Số 7 Nguyễn Huệ, Xã Tân Thnàh, Huyện Tân Châu, Tỉnh Tây Ninh",25543,25534
+1750,worst,so 7 nguyen hue xtan thanh htan chau tay ninh,25543,25534
+1751,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Xá Lượng, Huyện Tương Dương, Tỉnh Nghệ An",16921,16876
+1752,no_accent,"kiet 12/4 ly thuong kiet, xa xa luong, huyen tuong duong, tinh nghe an",16921,16876
+1753,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Xá Lượng, H.Tương Dương, Nghệ An",16921,16876
+1754,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Xá Lượng Huyện Tương Dương Tỉnh Nghệ An,16921,16876
+1755,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Xá Lượng, Tỉnh Nghệ An",16921,16876
+1756,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã áX Lượng, Huyện Tương Dương, Tỉnh Nghệ An",16921,16876
+1757,worst,kiet 12/4 ly thuong kiet xxa luong htuong duong nghe an,16921,16876
+1758,clean,"12 Lê Lợi, Xã Chư Rcăm, Huyện Krông Pa, Tỉnh Gia Lai",24112,24112
+1759,no_accent,"12 le loi, xa chu rcam, huyen krong pa, tinh gia lai",24112,24112
+1760,abbrev,"12 Lê Lợi, X.Chư Rcăm, H.Krông Pa, Gia Lai",24112,24112
+1761,no_comma,12 Lê Lợi Xã Chư Rcăm Huyện Krông Pa Tỉnh Gia Lai,24112,24112
+1762,no_district,"12 Lê Lợi, Xã Chư Rcăm, Tỉnh Gia Lai",24112,24112
+1763,typo,"12 Lê Lợi, Xã Chư Răcm, Huyện Krông Pa, Tỉnh Gia Lai",24112,24112
+1764,worst,12 le loi xchu rcam hkrong pa gia lai,24112,24112
+1765,clean,"3 Hai Bà Trưng, Xã Bàn Tân Định, Huyện Giồng Riềng, Tỉnh Kiên Giang",30922,30904
+1766,no_accent,"3 hai ba trung, xa ban tan dinh, huyen giong rieng, tinh kien giang",30922,30904
+1767,abbrev,"3 Hai Bà Trưng, X.Bàn Tân Định, H.Giồng Riềng, Kiên Giang",30922,30904
+1768,no_comma,3 Hai Bà Trưng Xã Bàn Tân Định Huyện Giồng Riềng Tỉnh Kiên Giang,30922,30904
+1769,no_district,"3 Hai Bà Trưng, Xã Bàn Tân Định, Tỉnh Kiên Giang",30922,30904
+1770,typo,"3 Hai Bà Trưng, Xã Bàn Tân Đnịh, Huyện Giồng Riềng, Tỉnh Kiên Giang",30922,30904
+1771,worst,3 hai ba trung xban tan dinh hgiong rieng kien giang,30922,30904
+1772,clean,"Kiệt 12/4 Lý Thường Kiệt, Phường 13, Quận 5, Thành phố Hồ Chí Minh",27343,27343
+1773,no_accent,"kiet 12/4 ly thuong kiet, phuong 13, quan 5, thanh pho ho chi minh",27343,27343
+1774,abbrev,"Kiệt 12/4 Lý Thường Kiệt, P13, Q5, HCM",27343,27343
+1775,no_comma,Kiệt 12/4 Lý Thường Kiệt Phường 13 Quận 5 Thành phố Hồ Chí Minh,27343,27343
+1776,no_district,"Kiệt 12/4 Lý Thường Kiệt, Phường 13, Thành phố Hồ Chí Minh",27343,27343
+1777,typo,"Kiệt 12/4 Lý Thường Kiệt, Phường 13, Quận 5, Thành phố Hồ Chí Minh",27343,27343
+1778,worst,kiet 12/4 ly thuong kiet p13 q5 hcm,27343,27343
+1779,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Đôn Nhân, Huyện Sông Lô, Tỉnh Vĩnh Phúc",8806,8782
+1780,no_accent,"kiet 12/4 ly thuong kiet, xa don nhan, huyen song lo, tinh vinh phuc",8806,8782
+1781,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Đôn Nhân, H.Sông Lô, Vĩnh Phúc",8806,8782
+1782,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Đôn Nhân Huyện Sông Lô Tỉnh Vĩnh Phúc,8806,8782
+1783,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Đôn Nhân, Tỉnh Vĩnh Phúc",8806,8782
+1784,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Đôn Nhân, Huyện Sông Lô, Tỉnh Vĩnh Phúc",8806,8782
+1785,worst,kiet 12/4 ly thuong kiet xdon nhan hsong lo vinh phuc,8806,8782
+1786,clean,"Số 7 Nguyễn Huệ, Xã Chí Minh, Huyện Tứ Kỳ, Tỉnh Hải Dương",11095,11131
+1787,no_accent,"so 7 nguyen hue, xa chi minh, huyen tu ky, tinh hai duong",11095,11131
+1788,abbrev,"Số 7 Nguyễn Huệ, X.Chí Minh, H.Tứ Kỳ, Hải Dương",11095,11131
+1789,no_comma,Số 7 Nguyễn Huệ Xã Chí Minh Huyện Tứ Kỳ Tỉnh Hải Dương,11095,11131
+1790,no_district,"Số 7 Nguyễn Huệ, Xã Chí Minh, Tỉnh Hải Dương",11095,11131
+1791,typo,"Số 7 Nguyễn Huệ, Xã hCí Minh, Huyện Tứ Kỳ, Tỉnh Hải Dương",11095,11131
+1792,worst,so 7 nguyen hue xchi minh htu ky hai duong,11095,11131
+1793,clean,"3 Hai Bà Trưng, Xã Đồng Thành, Huyện Yên Thành, Tỉnh Nghệ An",17545,17521
+1794,no_accent,"3 hai ba trung, xa dong thanh, huyen yen thanh, tinh nghe an",17545,17521
+1795,abbrev,"3 Hai Bà Trưng, X.Đồng Thành, H.Yên Thành, Nghệ An",17545,17521
+1796,no_comma,3 Hai Bà Trưng Xã Đồng Thành Huyện Yên Thành Tỉnh Nghệ An,17545,17521
+1797,no_district,"3 Hai Bà Trưng, Xã Đồng Thành, Tỉnh Nghệ An",17545,17521
+1798,typo,"3 Hai Bà Trưng, Xã Đồng Thàhn, Huyện Yên Thành, Tỉnh Nghệ An",17545,17521
+1799,worst,3 hai ba trung xdong thanh hyen thanh nghe an,17545,17521
+1800,clean,"45 Trần Hưng Đạo, Xã Thái Đô, Huyện Thái Thụy, Tỉnh Thái Bình",12940,12943
+1801,no_accent,"45 tran hung dao, xa thai do, huyen thai thuy, tinh thai binh",12940,12943
+1802,abbrev,"45 Trần Hưng Đạo, X.Thái Đô, H.Thái Thụy, Thái Bình",12940,12943
+1803,no_comma,45 Trần Hưng Đạo Xã Thái Đô Huyện Thái Thụy Tỉnh Thái Bình,12940,12943
+1804,no_district,"45 Trần Hưng Đạo, Xã Thái Đô, Tỉnh Thái Bình",12940,12943
+1805,typo,"45 Trần Hưng Đạo, Xã hTái Đô, Huyện Thái Thụy, Tỉnh Thái Bình",12940,12943
+1806,worst,45 tran hung dao xthai do hthai thuy thai binh,12940,12943
+1807,clean,"Thôn Đông, Xã Tìa Dình, Huyện Điện Biên Đông, Tỉnh Điện Biên",3384,3385
+1808,no_accent,"thon dong, xa tia dinh, huyen dien bien dong, tinh dien bien",3384,3385
+1809,abbrev,"Thôn Đông, X.Tìa Dình, H.Điện Biên Đông, Điện Biên",3384,3385
+1810,no_comma,Thôn Đông Xã Tìa Dình Huyện Điện Biên Đông Tỉnh Điện Biên,3384,3385
+1811,no_district,"Thôn Đông, Xã Tìa Dình, Tỉnh Điện Biên",3384,3385
+1812,typo,"Thôn Đông, Xã Tìa ìDnh, Huyện Điện Biên Đông, Tỉnh Điện Biên",3384,3385
+1813,worst,thon dong xtia dinh hdien bien dong dien bien,3384,3385
+1814,clean,"45 Trần Hưng Đạo, Xã An Xuyên, Thành phố Cà Mau, Tỉnh Cà Mau",32023,32002
+1815,no_accent,"45 tran hung dao, xa an xuyen, thanh pho ca mau, tinh ca mau",32023,32002
+1816,abbrev,"45 Trần Hưng Đạo, X.An Xuyên, TP.Cà Mau, Cà Mau",32023,32002
+1817,no_comma,45 Trần Hưng Đạo Xã An Xuyên Thành phố Cà Mau Tỉnh Cà Mau,32023,32002
+1818,no_district,"45 Trần Hưng Đạo, Xã An Xuyên, Tỉnh Cà Mau",32023,32002
+1819,typo,"45 Trần Hưng Đạo, Xã An Xuêyn, Thành phố Cà Mau, Tỉnh Cà Mau",32023,32002
+1820,worst,45 tran hung dao xan xuyen tpca mau ca mau,32023,32002
+1821,clean,"12 Lê Lợi, Phường Bình Đức, Thành phố Long Xuyên, Tỉnh An Giang",30289,30292
+1822,no_accent,"12 le loi, phuong binh duc, thanh pho long xuyen, tinh an giang",30289,30292
+1823,abbrev,"12 Lê Lợi, P.Bình Đức, TP.Long Xuyên, An Giang",30289,30292
+1824,no_comma,12 Lê Lợi Phường Bình Đức Thành phố Long Xuyên Tỉnh An Giang,30289,30292
+1825,no_district,"12 Lê Lợi, Phường Bình Đức, Tỉnh An Giang",30289,30292
+1826,typo,"12 Lê Lợi, Phường Bnìh Đức, Thành phố Long Xuyên, Tỉnh An Giang",30289,30292
+1827,worst,12 le loi pbinh duc tplong xuyen an giang,30289,30292
+1828,clean,"Số 7 Nguyễn Huệ, Xã Nậm Chà, Huyện Nậm Nhùn, Tỉnh Lai Châu",3473,3472
+1829,no_accent,"so 7 nguyen hue, xa nam cha, huyen nam nhun, tinh lai chau",3473,3472
+1830,abbrev,"Số 7 Nguyễn Huệ, X.Nậm Chà, H.Nậm Nhùn, Lai Châu",3473,3472
+1831,no_comma,Số 7 Nguyễn Huệ Xã Nậm Chà Huyện Nậm Nhùn Tỉnh Lai Châu,3473,3472
+1832,no_district,"Số 7 Nguyễn Huệ, Xã Nậm Chà, Tỉnh Lai Châu",3473,3472
+1833,typo,"Số 7 Nguyễn Huệ, Xã Nậm Càh, Huyện Nậm Nhùn, Tỉnh Lai Châu",3473,3472
+1834,worst,so 7 nguyen hue xnam cha hnam nhun lai chau,3473,3472
+1835,clean,"3 Hai Bà Trưng, Xã Thạch Sơn, Huyện Thạch Hà, Tỉnh Hà Tĩnh",18589,18562
+1836,no_accent,"3 hai ba trung, xa thach son, huyen thach ha, tinh ha tinh",18589,18562
+1837,abbrev,"3 Hai Bà Trưng, X.Thạch Sơn, H.Thạch Hà, Hà Tĩnh",18589,18562
+1838,no_comma,3 Hai Bà Trưng Xã Thạch Sơn Huyện Thạch Hà Tỉnh Hà Tĩnh,18589,18562
+1839,no_district,"3 Hai Bà Trưng, Xã Thạch Sơn, Tỉnh Hà Tĩnh",18589,18562
+1840,typo,"3 Hai Bà Trưng, Xã hTạch Sơn, Huyện Thạch Hà, Tỉnh Hà Tĩnh",18589,18562
+1841,worst,3 hai ba trung xthach son hthach ha ha tinh,18589,18562
+1842,clean,"88 Quang Trung, Xã Thanh Chăn, Huyện Điện Biên, Tỉnh Điện Biên",3337,3328
+1843,no_accent,"88 quang trung, xa thanh chan, huyen dien bien, tinh dien bien",3337,3328
+1844,abbrev,"88 Quang Trung, X.Thanh Chăn, H.Điện Biên, Điện Biên",3337,3328
+1845,no_comma,88 Quang Trung Xã Thanh Chăn Huyện Điện Biên Tỉnh Điện Biên,3337,3328
+1846,no_district,"88 Quang Trung, Xã Thanh Chăn, Tỉnh Điện Biên",3337,3328
+1847,typo,"88 Quang Trung, Xã Tahnh Chăn, Huyện Điện Biên, Tỉnh Điện Biên",3337,3328
+1848,worst,88 quang trung xthanh chan hdien bien dien bien,3337,3328
+1849,clean,"Ấp 3, Xã Làng Giàng, Huyện Văn Bàn, Tỉnh Lào Cai",3094,3082
+1850,no_accent,"ap 3, xa lang giang, huyen van ban, tinh lao cai",3094,3082
+1851,abbrev,"Ấp 3, X.Làng Giàng, H.Văn Bàn, Lào Cai",3094,3082
+1852,no_comma,Ấp 3 Xã Làng Giàng Huyện Văn Bàn Tỉnh Lào Cai,3094,3082
+1853,no_district,"Ấp 3, Xã Làng Giàng, Tỉnh Lào Cai",3094,3082
+1854,typo,"Ấp 3, Xã Làng Ginàg, Huyện Văn Bàn, Tỉnh Lào Cai",3094,3082
+1855,worst,ap 3 xlang giang hvan ban lao cai,3094,3082
+1856,clean,"102/7 Phan Đình Phùng, Xã Long Tân, Huyện Long Đất, Tỉnh Bà Rịa - Vũng Tàu",26695,26680
+1857,no_accent,"102/7 phan dinh phung, xa long tan, huyen long dat, tinh ba ria - vung tau",26695,26680
+1858,abbrev,"102/7 Phan Đình Phùng, X.Long Tân, H.Long Đất, Bà Rịa - Vũng Tàu",26695,26680
+1859,no_comma,102/7 Phan Đình Phùng Xã Long Tân Huyện Long Đất Tỉnh Bà Rịa - Vũng Tàu,26695,26680
+1860,no_district,"102/7 Phan Đình Phùng, Xã Long Tân, Tỉnh Bà Rịa - Vũng Tàu",26695,26680
+1861,typo,"102/7 Phan Đình Phùng, Xã Long âTn, Huyện Long Đất, Tỉnh Bà Rịa - Vũng Tàu",26695,26680
+1862,worst,102/7 phan dinh phung xlong tan hlong dat ba ria - vung tau,26695,26680
+1863,clean,"102/7 Phan Đình Phùng, Phường 5, Thành phố Mỹ Tho, Tỉnh Tiền Giang",28249,28249
+1864,no_accent,"102/7 phan dinh phung, phuong 5, thanh pho my tho, tinh tien giang",28249,28249
+1865,abbrev,"102/7 Phan Đình Phùng, P5, TP.Mỹ Tho, Tiền Giang",28249,28249
+1866,no_comma,102/7 Phan Đình Phùng Phường 5 Thành phố Mỹ Tho Tỉnh Tiền Giang,28249,28249
+1867,no_district,"102/7 Phan Đình Phùng, Phường 5, Tỉnh Tiền Giang",28249,28249
+1868,typo,"102/7 Phan Đình Phùng, Phường 5, Thành phố Mỹ Tho, Tỉnh Tiền Giang",28249,28249
+1869,worst,102/7 phan dinh phung p5 tpmy tho tien giang,28249,28249
+1870,clean,"88 Quang Trung, Xã Hiếu Nhơn, Huyện Vũng Liêm, Tỉnh Vĩnh Long",29710,29713
+1871,no_accent,"88 quang trung, xa hieu nhon, huyen vung liem, tinh vinh long",29710,29713
+1872,abbrev,"88 Quang Trung, X.Hiếu Nhơn, H.Vũng Liêm, Vĩnh Long",29710,29713
+1873,no_comma,88 Quang Trung Xã Hiếu Nhơn Huyện Vũng Liêm Tỉnh Vĩnh Long,29710,29713
+1874,no_district,"88 Quang Trung, Xã Hiếu Nhơn, Tỉnh Vĩnh Long",29710,29713
+1875,typo,"88 Quang Trung, Xã Hiếu Nhnơ, Huyện Vũng Liêm, Tỉnh Vĩnh Long",29710,29713
+1876,worst,88 quang trung xhieu nhon hvung liem vinh long,29710,29713
+1877,clean,"Ấp 3, Xã Thiện Kế, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",8947,8950
+1878,no_accent,"ap 3, xa thien ke, huyen binh xuyen, tinh vinh phuc",8947,8950
+1879,abbrev,"Ấp 3, X.Thiện Kế, H.Bình Xuyên, Vĩnh Phúc",8947,8950
+1880,no_comma,Ấp 3 Xã Thiện Kế Huyện Bình Xuyên Tỉnh Vĩnh Phúc,8947,8950
+1881,no_district,"Ấp 3, Xã Thiện Kế, Tỉnh Vĩnh Phúc",8947,8950
+1882,typo,"Ấp 3, Xã Thinệ Kế, Huyện Bình Xuyên, Tỉnh Vĩnh Phúc",8947,8950
+1883,worst,ap 3 xthien ke hbinh xuyen vinh phuc,8947,8950
+1884,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Mường Phăng, Thành phố Điện Biên Phủ, Tỉnh Điện Biên",3325,3325
+1885,no_accent,"kiet 12/4 ly thuong kiet, xa muong phang, thanh pho dien bien phu, tinh dien bien",3325,3325
+1886,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Mường Phăng, TP.Điện Biên Phủ, Điện Biên",3325,3325
+1887,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Mường Phăng Thành phố Điện Biên Phủ Tỉnh Điện Biên,3325,3325
+1888,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Mường Phăng, Tỉnh Điện Biên",3325,3325
+1889,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Mường Phnăg, Thành phố Điện Biên Phủ, Tỉnh Điện Biên",3325,3325
+1890,worst,kiet 12/4 ly thuong kiet xmuong phang tpdien bien phu dien bien,3325,3325
+1891,clean,"3 Hai Bà Trưng, Xã Tam Bình, Huyện Cai Lậy, Tỉnh Tiền Giang",28513,28516
+1892,no_accent,"3 hai ba trung, xa tam binh, huyen cai lay, tinh tien giang",28513,28516
+1893,abbrev,"3 Hai Bà Trưng, X.Tam Bình, H.Cai Lậy, Tiền Giang",28513,28516
+1894,no_comma,3 Hai Bà Trưng Xã Tam Bình Huyện Cai Lậy Tỉnh Tiền Giang,28513,28516
+1895,no_district,"3 Hai Bà Trưng, Xã Tam Bình, Tỉnh Tiền Giang",28513,28516
+1896,typo,"3 Hai Bà Trưng, Xã Tam Bnìh, Huyện Cai Lậy, Tỉnh Tiền Giang",28513,28516
+1897,worst,3 hai ba trung xtam binh hcai lay tien giang,28513,28516
+1898,clean,"Thôn Đông, Xã An Bình, Huyện Văn Yên, Tỉnh Yên Bái",4390,4399
+1899,no_accent,"thon dong, xa an binh, huyen van yen, tinh yen bai",4390,4399
+1900,abbrev,"Thôn Đông, X.An Bình, H.Văn Yên, Yên Bái",4390,4399
+1901,no_comma,Thôn Đông Xã An Bình Huyện Văn Yên Tỉnh Yên Bái,4390,4399
+1902,no_district,"Thôn Đông, Xã An Bình, Tỉnh Yên Bái",4390,4399
+1903,typo,"Thôn Đông, Xã An ìBnh, Huyện Văn Yên, Tỉnh Yên Bái",4390,4399
+1904,worst,thon dong xan binh hvan yen yen bai,4390,4399
+1905,clean,"102/7 Phan Đình Phùng, Phường An Phụ, Thị xã Kinh Môn, Tỉnh Hải Dương",10732,10729
+1906,no_accent,"102/7 phan dinh phung, phuong an phu, thi xa kinh mon, tinh hai duong",10732,10729
+1907,abbrev,"102/7 Phan Đình Phùng, P.An Phụ, TX.Kinh Môn, Hải Dương",10732,10729
+1908,no_comma,102/7 Phan Đình Phùng Phường An Phụ Thị xã Kinh Môn Tỉnh Hải Dương,10732,10729
+1909,no_district,"102/7 Phan Đình Phùng, Phường An Phụ, Tỉnh Hải Dương",10732,10729
+1910,typo,"102/7 Phan Đình Phùng, Phường nA Phụ, Thị xã Kinh Môn, Tỉnh Hải Dương",10732,10729
+1911,worst,102/7 phan dinh phung pan phu txkinh mon hai duong,10732,10729
+1912,clean,"102/7 Phan Đình Phùng, Xã Mường Trai, Huyện Mường La, Tỉnh Sơn La",3823,3808
+1913,no_accent,"102/7 phan dinh phung, xa muong trai, huyen muong la, tinh son la",3823,3808
+1914,abbrev,"102/7 Phan Đình Phùng, X.Mường Trai, H.Mường La, Sơn La",3823,3808
+1915,no_comma,102/7 Phan Đình Phùng Xã Mường Trai Huyện Mường La Tỉnh Sơn La,3823,3808
+1916,no_district,"102/7 Phan Đình Phùng, Xã Mường Trai, Tỉnh Sơn La",3823,3808
+1917,typo,"102/7 Phan Đình Phùng, Xã Mờưng Trai, Huyện Mường La, Tỉnh Sơn La",3823,3808
+1918,worst,102/7 phan dinh phung xmuong trai hmuong la son la,3823,3808
+1919,clean,"88 Quang Trung, Xã Co Tòng, Huyện Thuận Châu, Tỉnh Sơn La",3796,3781
+1920,no_accent,"88 quang trung, xa co tong, huyen thuan chau, tinh son la",3796,3781
+1921,abbrev,"88 Quang Trung, X.Co Tòng, H.Thuận Châu, Sơn La",3796,3781
+1922,no_comma,88 Quang Trung Xã Co Tòng Huyện Thuận Châu Tỉnh Sơn La,3796,3781
+1923,no_district,"88 Quang Trung, Xã Co Tòng, Tỉnh Sơn La",3796,3781
+1924,typo,"88 Quang Trung, Xã Co Tòng, Huyện Thuận Châu, Tỉnh Sơn La",3796,3781
+1925,worst,88 quang trung xco tong hthuan chau son la,3796,3781
+1926,clean,"3 Hai Bà Trưng, Xã Phương Định, Huyện Trực Ninh, Tỉnh Nam Định",14029,14038
+1927,no_accent,"3 hai ba trung, xa phuong dinh, huyen truc ninh, tinh nam dinh",14029,14038
+1928,abbrev,"3 Hai Bà Trưng, X.Phương Định, H.Trực Ninh, Nam Định",14029,14038
+1929,no_comma,3 Hai Bà Trưng Xã Phương Định Huyện Trực Ninh Tỉnh Nam Định,14029,14038
+1930,no_district,"3 Hai Bà Trưng, Xã Phương Định, Tỉnh Nam Định",14029,14038
+1931,typo,"3 Hai Bà Trưng, Xã Pưhơng Định, Huyện Trực Ninh, Tỉnh Nam Định",14029,14038
+1932,worst,3 hai ba trung xphuong dinh htruc ninh nam dinh,14029,14038
+1933,clean,"Số 7 Nguyễn Huệ, Phường Trường Chinh, Thành phố Kon Tum, Tỉnh Kon Tum",23290,23293
+1934,no_accent,"so 7 nguyen hue, phuong truong chinh, thanh pho kon tum, tinh kon tum",23290,23293
+1935,abbrev,"Số 7 Nguyễn Huệ, P.Trường Chinh, TP.Kon Tum, Kon Tum",23290,23293
+1936,no_comma,Số 7 Nguyễn Huệ Phường Trường Chinh Thành phố Kon Tum Tỉnh Kon Tum,23290,23293
+1937,no_district,"Số 7 Nguyễn Huệ, Phường Trường Chinh, Tỉnh Kon Tum",23290,23293
+1938,typo,"Số 7 Nguyễn Huệ, Phường Trưnờg Chinh, Thành phố Kon Tum, Tỉnh Kon Tum",23290,23293
+1939,worst,so 7 nguyen hue ptruong chinh tpkon tum kon tum,23290,23293
+1940,clean,"Số 7 Nguyễn Huệ, Phường Trần Phú, Thành phố Móng Cái, Tỉnh Quảng Ninh",6712,6712
+1941,no_accent,"so 7 nguyen hue, phuong tran phu, thanh pho mong cai, tinh quang ninh",6712,6712
+1942,abbrev,"Số 7 Nguyễn Huệ, P.Trần Phú, TP.Móng Cái, Quảng Ninh",6712,6712
+1943,no_comma,Số 7 Nguyễn Huệ Phường Trần Phú Thành phố Móng Cái Tỉnh Quảng Ninh,6712,6712
+1944,no_district,"Số 7 Nguyễn Huệ, Phường Trần Phú, Tỉnh Quảng Ninh",6712,6712
+1945,typo,"Số 7 Nguyễn Huệ, Phường Trần hPú, Thành phố Móng Cái, Tỉnh Quảng Ninh",6712,6712
+1946,worst,so 7 nguyen hue ptran phu tpmong cai quang ninh,6712,6712
+1947,clean,"45 Trần Hưng Đạo, Xã Trinh Phú, Huyện Kế Sách, Tỉnh Sóc Trăng",31543,31531
+1948,no_accent,"45 tran hung dao, xa trinh phu, huyen ke sach, tinh soc trang",31543,31531
+1949,abbrev,"45 Trần Hưng Đạo, X.Trinh Phú, H.Kế Sách, Sóc Trăng",31543,31531
+1950,no_comma,45 Trần Hưng Đạo Xã Trinh Phú Huyện Kế Sách Tỉnh Sóc Trăng,31543,31531
+1951,no_district,"45 Trần Hưng Đạo, Xã Trinh Phú, Tỉnh Sóc Trăng",31543,31531
+1952,typo,"45 Trần Hưng Đạo, Xã Tirnh Phú, Huyện Kế Sách, Tỉnh Sóc Trăng",31543,31531
+1953,worst,45 tran hung dao xtrinh phu hke sach soc trang,31543,31531
+1954,clean,"12 Lê Lợi, Xã Lai Thành, Huyện Kim Sơn, Tỉnh Ninh Bình",14674,14674
+1955,no_accent,"12 le loi, xa lai thanh, huyen kim son, tinh ninh binh",14674,14674
+1956,abbrev,"12 Lê Lợi, X.Lai Thành, H.Kim Sơn, Ninh Bình",14674,14674
+1957,no_comma,12 Lê Lợi Xã Lai Thành Huyện Kim Sơn Tỉnh Ninh Bình,14674,14674
+1958,no_district,"12 Lê Lợi, Xã Lai Thành, Tỉnh Ninh Bình",14674,14674
+1959,typo,"12 Lê Lợi, Xã Lai hTành, Huyện Kim Sơn, Tỉnh Ninh Bình",14674,14674
+1960,worst,12 le loi xlai thanh hkim son ninh binh,14674,14674
+1961,clean,"Kiệt 12/4 Lý Thường Kiệt, Phường 1, Thành phố Cà Mau, Tỉnh Cà Mau",32005,32002
+1962,no_accent,"kiet 12/4 ly thuong kiet, phuong 1, thanh pho ca mau, tinh ca mau",32005,32002
+1963,abbrev,"Kiệt 12/4 Lý Thường Kiệt, P1, TP.Cà Mau, Cà Mau",32005,32002
+1964,no_comma,Kiệt 12/4 Lý Thường Kiệt Phường 1 Thành phố Cà Mau Tỉnh Cà Mau,32005,32002
+1965,no_district,"Kiệt 12/4 Lý Thường Kiệt, Phường 1, Tỉnh Cà Mau",32005,32002
+1966,typo,"Kiệt 12/4 Lý Thường Kiệt, Phường 1, Thành phố Cà Mau, Tỉnh Cà Mau",32005,32002
+1967,worst,kiet 12/4 ly thuong kiet p1 tpca mau ca mau,32005,32002
+1968,clean,"102/7 Phan Đình Phùng, Xã Trung Yên, Huyện Sơn Dương, Tỉnh Tuyên Quang",2539,2545
+1969,no_accent,"102/7 phan dinh phung, xa trung yen, huyen son duong, tinh tuyen quang",2539,2545
+1970,abbrev,"102/7 Phan Đình Phùng, X.Trung Yên, H.Sơn Dương, Tuyên Quang",2539,2545
+1971,no_comma,102/7 Phan Đình Phùng Xã Trung Yên Huyện Sơn Dương Tỉnh Tuyên Quang,2539,2545
+1972,no_district,"102/7 Phan Đình Phùng, Xã Trung Yên, Tỉnh Tuyên Quang",2539,2545
+1973,typo,"102/7 Phan Đình Phùng, Xã Trugn Yên, Huyện Sơn Dương, Tỉnh Tuyên Quang",2539,2545
+1974,worst,102/7 phan dinh phung xtrung yen hson duong tuyen quang,2539,2545
+1975,clean,"3 Hai Bà Trưng, Xã Chế Tạo, Huyện Mù Căng Chải, Tỉnh Yên Bái",4489,4489
+1976,no_accent,"3 hai ba trung, xa che tao, huyen mu cang chai, tinh yen bai",4489,4489
+1977,abbrev,"3 Hai Bà Trưng, X.Chế Tạo, H.Mù Căng Chải, Yên Bái",4489,4489
+1978,no_comma,3 Hai Bà Trưng Xã Chế Tạo Huyện Mù Căng Chải Tỉnh Yên Bái,4489,4489
+1979,no_district,"3 Hai Bà Trưng, Xã Chế Tạo, Tỉnh Yên Bái",4489,4489
+1980,typo,"3 Hai Bà Trưng, Xã hCế Tạo, Huyện Mù Căng Chải, Tỉnh Yên Bái",4489,4489
+1981,worst,3 hai ba trung xche tao hmu cang chai yen bai,4489,4489
+1982,clean,"88 Quang Trung, Xã AYun, Huyện Chư Sê, Tỉnh Gia Lai",23956,23954
+1983,no_accent,"88 quang trung, xa ayun, huyen chu se, tinh gia lai",23956,23954
+1984,abbrev,"88 Quang Trung, X.AYun, H.Chư Sê, Gia Lai",23956,23954
+1985,no_comma,88 Quang Trung Xã AYun Huyện Chư Sê Tỉnh Gia Lai,23956,23954
+1986,no_district,"88 Quang Trung, Xã AYun, Tỉnh Gia Lai",23956,23954
+1987,typo,"88 Quang Trung, Xã AuYn, Huyện Chư Sê, Tỉnh Gia Lai",23956,23954
+1988,worst,88 quang trung xayun hchu se gia lai,23956,23954
+1989,clean,"3 Hai Bà Trưng, Thị trấn Rạch Gốc, Huyện Ngọc Hiển, Tỉnh Cà Mau",32244,32244
+1990,no_accent,"3 hai ba trung, thi tran rach goc, huyen ngoc hien, tinh ca mau",32244,32244
+1991,abbrev,"3 Hai Bà Trưng, TT.Rạch Gốc, H.Ngọc Hiển, Cà Mau",32244,32244
+1992,no_comma,3 Hai Bà Trưng Thị trấn Rạch Gốc Huyện Ngọc Hiển Tỉnh Cà Mau,32244,32244
+1993,no_district,"3 Hai Bà Trưng, Thị trấn Rạch Gốc, Tỉnh Cà Mau",32244,32244
+1994,typo,"3 Hai Bà Trưng, Thị trấn Rạch Gốc, Huyện Ngọc Hiển, Tỉnh Cà Mau",32244,32244
+1995,worst,3 hai ba trung ttrach goc hngoc hien ca mau,32244,32244
+1996,clean,"45 Trần Hưng Đạo, Phường Lái Hiếu, Thành phố Ngã Bảy, Tỉnh Hậu Giang",31341,31340
+1997,no_accent,"45 tran hung dao, phuong lai hieu, thanh pho nga bay, tinh hau giang",31341,31340
+1998,abbrev,"45 Trần Hưng Đạo, P.Lái Hiếu, TP.Ngã Bảy, Hậu Giang",31341,31340
+1999,no_comma,45 Trần Hưng Đạo Phường Lái Hiếu Thành phố Ngã Bảy Tỉnh Hậu Giang,31341,31340
+2000,no_district,"45 Trần Hưng Đạo, Phường Lái Hiếu, Tỉnh Hậu Giang",31341,31340
+2001,typo,"45 Trần Hưng Đạo, Phường Lái Hiuế, Thành phố Ngã Bảy, Tỉnh Hậu Giang",31341,31340
+2002,worst,45 tran hung dao plai hieu tpnga bay hau giang,31341,31340
+2003,clean,"88 Quang Trung, Xã Nhị Long, Huyện Càng Long, Tỉnh Trà Vinh",29302,29302
+2004,no_accent,"88 quang trung, xa nhi long, huyen cang long, tinh tra vinh",29302,29302
+2005,abbrev,"88 Quang Trung, X.Nhị Long, H.Càng Long, Trà Vinh",29302,29302
+2006,no_comma,88 Quang Trung Xã Nhị Long Huyện Càng Long Tỉnh Trà Vinh,29302,29302
+2007,no_district,"88 Quang Trung, Xã Nhị Long, Tỉnh Trà Vinh",29302,29302
+2008,typo,"88 Quang Trung, Xã Nhị Long, Huyện Càng Long, Tỉnh Trà Vinh",29302,29302
+2009,worst,88 quang trung xnhi long hcang long tra vinh,29302,29302
+2010,clean,"102/7 Phan Đình Phùng, Xã Kỳ Bắc, Huyện Kỳ Anh, Tỉnh Hà Tĩnh",18760,18766
+2011,no_accent,"102/7 phan dinh phung, xa ky bac, huyen ky anh, tinh ha tinh",18760,18766
+2012,abbrev,"102/7 Phan Đình Phùng, X.Kỳ Bắc, H.Kỳ Anh, Hà Tĩnh",18760,18766
+2013,no_comma,102/7 Phan Đình Phùng Xã Kỳ Bắc Huyện Kỳ Anh Tỉnh Hà Tĩnh,18760,18766
+2014,no_district,"102/7 Phan Đình Phùng, Xã Kỳ Bắc, Tỉnh Hà Tĩnh",18760,18766
+2015,typo,"102/7 Phan Đình Phùng, Xã Kỳ Bắc, Huyện Kỳ Anh, Tỉnh Hà Tĩnh",18760,18766
+2016,worst,102/7 phan dinh phung xky bac hky anh ha tinh,18760,18766
+2017,clean,"Thôn Đông, Xã Xuân Hòa, Huyện Thọ Xuân, Tỉnh Thanh Hóa",15517,15520
+2018,no_accent,"thon dong, xa xuan hoa, huyen tho xuan, tinh thanh hoa",15517,15520
+2019,abbrev,"Thôn Đông, X.Xuân Hòa, H.Thọ Xuân, Thanh Hóa",15517,15520
+2020,no_comma,Thôn Đông Xã Xuân Hòa Huyện Thọ Xuân Tỉnh Thanh Hóa,15517,15520
+2021,no_district,"Thôn Đông, Xã Xuân Hòa, Tỉnh Thanh Hóa",15517,15520
+2022,typo,"Thôn Đông, Xã uXân Hòa, Huyện Thọ Xuân, Tỉnh Thanh Hóa",15517,15520
+2023,worst,thon dong xxuan hoa htho xuan thanh hoa,15517,15520
+2024,clean,"Ấp 3, Xã Quang Vinh, Huyện Ân Thi, Tỉnh Hưng Yên",12157,12142
+2025,no_accent,"ap 3, xa quang vinh, huyen an thi, tinh hung yen",12157,12142
+2026,abbrev,"Ấp 3, X.Quang Vinh, H.Ân Thi, Hưng Yên",12157,12142
+2027,no_comma,Ấp 3 Xã Quang Vinh Huyện Ân Thi Tỉnh Hưng Yên,12157,12142
+2028,no_district,"Ấp 3, Xã Quang Vinh, Tỉnh Hưng Yên",12157,12142
+2029,typo,"Ấp 3, Xã Quagn Vinh, Huyện Ân Thi, Tỉnh Hưng Yên",12157,12142
+2030,worst,ap 3 xquang vinh han thi hung yen,12157,12142
+2031,clean,"Số 7 Nguyễn Huệ, Xã Thạch Ngọc, Huyện Thạch Hà, Tỉnh Hà Tĩnh",18625,18601
+2032,no_accent,"so 7 nguyen hue, xa thach ngoc, huyen thach ha, tinh ha tinh",18625,18601
+2033,abbrev,"Số 7 Nguyễn Huệ, X.Thạch Ngọc, H.Thạch Hà, Hà Tĩnh",18625,18601
+2034,no_comma,Số 7 Nguyễn Huệ Xã Thạch Ngọc Huyện Thạch Hà Tỉnh Hà Tĩnh,18625,18601
+2035,no_district,"Số 7 Nguyễn Huệ, Xã Thạch Ngọc, Tỉnh Hà Tĩnh",18625,18601
+2036,typo,"Số 7 Nguyễn Huệ, Xã Thạch Ngọc, Huyện Thạch Hà, Tỉnh Hà Tĩnh",18625,18601
+2037,worst,so 7 nguyen hue xthach ngoc hthach ha ha tinh,18625,18601
+2038,clean,"Số 7 Nguyễn Huệ, Xã Hải Nam, Huyện Hải Hậu, Tỉnh Nam Định",14224,14248
+2039,no_accent,"so 7 nguyen hue, xa hai nam, huyen hai hau, tinh nam dinh",14224,14248
+2040,abbrev,"Số 7 Nguyễn Huệ, X.Hải Nam, H.Hải Hậu, Nam Định",14224,14248
+2041,no_comma,Số 7 Nguyễn Huệ Xã Hải Nam Huyện Hải Hậu Tỉnh Nam Định,14224,14248
+2042,no_district,"Số 7 Nguyễn Huệ, Xã Hải Nam, Tỉnh Nam Định",14224,14248
+2043,typo,"Số 7 Nguyễn Huệ, Xã ảHi Nam, Huyện Hải Hậu, Tỉnh Nam Định",14224,14248
+2044,worst,so 7 nguyen hue xhai nam hhai hau nam dinh,14224,14248
+2045,clean,"12 Lê Lợi, Xã Thiệu Thịnh, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",15808,15796
+2046,no_accent,"12 le loi, xa thieu thinh, huyen thieu hoa, tinh thanh hoa",15808,15796
+2047,abbrev,"12 Lê Lợi, X.Thiệu Thịnh, H.Thiệu Hóa, Thanh Hóa",15808,15796
+2048,no_comma,12 Lê Lợi Xã Thiệu Thịnh Huyện Thiệu Hóa Tỉnh Thanh Hóa,15808,15796
+2049,no_district,"12 Lê Lợi, Xã Thiệu Thịnh, Tỉnh Thanh Hóa",15808,15796
+2050,typo,"12 Lê Lợi, Xã Thệiu Thịnh, Huyện Thiệu Hóa, Tỉnh Thanh Hóa",15808,15796
+2051,worst,12 le loi xthieu thinh hthieu hoa thanh hoa,15808,15796
+2052,clean,"3 Hai Bà Trưng, Xã Phước Hải, Huyện Ninh Phước, Tỉnh Ninh Thuận",22894,22870
+2053,no_accent,"3 hai ba trung, xa phuoc hai, huyen ninh phuoc, tinh ninh thuan",22894,22870
+2054,abbrev,"3 Hai Bà Trưng, X.Phước Hải, H.Ninh Phước, Ninh Thuận",22894,22870
+2055,no_comma,3 Hai Bà Trưng Xã Phước Hải Huyện Ninh Phước Tỉnh Ninh Thuận,22894,22870
+2056,no_district,"3 Hai Bà Trưng, Xã Phước Hải, Tỉnh Ninh Thuận",22894,22870
+2057,typo,"3 Hai Bà Trưng, Xã Phước Hải, Huyện Ninh Phước, Tỉnh Ninh Thuận",22894,22870
+2058,worst,3 hai ba trung xphuoc hai hninh phuoc ninh thuan,22894,22870
+2059,clean,"102/7 Phan Đình Phùng, Xã Việt Lập, Huyện Tân Yên, Tỉnh Bắc Giang",7354,7339
+2060,no_accent,"102/7 phan dinh phung, xa viet lap, huyen tan yen, tinh bac giang",7354,7339
+2061,abbrev,"102/7 Phan Đình Phùng, X.Việt Lập, H.Tân Yên, Bắc Giang",7354,7339
+2062,no_comma,102/7 Phan Đình Phùng Xã Việt Lập Huyện Tân Yên Tỉnh Bắc Giang,7354,7339
+2063,no_district,"102/7 Phan Đình Phùng, Xã Việt Lập, Tỉnh Bắc Giang",7354,7339
+2064,typo,"102/7 Phan Đình Phùng, Xã Vitệ Lập, Huyện Tân Yên, Tỉnh Bắc Giang",7354,7339
+2065,worst,102/7 phan dinh phung xviet lap htan yen bac giang,7354,7339
+2066,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Thanh Sơn, Huyện Thanh Chương, Tỉnh Nghệ An",17723,17759
+2067,no_accent,"kiet 12/4 ly thuong kiet, xa thanh son, huyen thanh chuong, tinh nghe an",17723,17759
+2068,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Thanh Sơn, H.Thanh Chương, Nghệ An",17723,17759
+2069,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Thanh Sơn Huyện Thanh Chương Tỉnh Nghệ An,17723,17759
+2070,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Thanh Sơn, Tỉnh Nghệ An",17723,17759
+2071,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã hTanh Sơn, Huyện Thanh Chương, Tỉnh Nghệ An",17723,17759
+2072,worst,kiet 12/4 ly thuong kiet xthanh son hthanh chuong nghe an,17723,17759
+2073,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Phước Đông, Huyện Gò Dầu, Tỉnh Tây Ninh",25672,25672
+2074,no_accent,"kiet 12/4 ly thuong kiet, xa phuoc dong, huyen go dau, tinh tay ninh",25672,25672
+2075,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Phước Đông, H.Gò Dầu, Tây Ninh",25672,25672
+2076,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Phước Đông Huyện Gò Dầu Tỉnh Tây Ninh,25672,25672
+2077,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Phước Đông, Tỉnh Tây Ninh",25672,25672
+2078,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Phước Đông, Huyện Gò Dầu, Tỉnh Tây Ninh",25672,25672
+2079,worst,kiet 12/4 ly thuong kiet xphuoc dong hgo dau tay ninh,25672,25672
+2080,clean,"Thôn Đông, Xã Cẩm Minh, Huyện Cẩm Xuyên, Tỉnh Hà Tĩnh",18751,18748
+2081,no_accent,"thon dong, xa cam minh, huyen cam xuyen, tinh ha tinh",18751,18748
+2082,abbrev,"Thôn Đông, X.Cẩm Minh, H.Cẩm Xuyên, Hà Tĩnh",18751,18748
+2083,no_comma,Thôn Đông Xã Cẩm Minh Huyện Cẩm Xuyên Tỉnh Hà Tĩnh,18751,18748
+2084,no_district,"Thôn Đông, Xã Cẩm Minh, Tỉnh Hà Tĩnh",18751,18748
+2085,typo,"Thôn Đông, Xã Cẩm Minh, Huyện Cẩm Xuyên, Tỉnh Hà Tĩnh",18751,18748
+2086,worst,thon dong xcam minh hcam xuyen ha tinh,18751,18748
+2087,clean,"Ấp 3, Xã Mường Tè, Huyện Vân Hồ, Tỉnh Sơn La",4021,4006
+2088,no_accent,"ap 3, xa muong te, huyen van ho, tinh son la",4021,4006
+2089,abbrev,"Ấp 3, X.Mường Tè, H.Vân Hồ, Sơn La",4021,4006
+2090,no_comma,Ấp 3 Xã Mường Tè Huyện Vân Hồ Tỉnh Sơn La,4021,4006
+2091,no_district,"Ấp 3, Xã Mường Tè, Tỉnh Sơn La",4021,4006
+2092,typo,"Ấp 3, Xã Mường Tè, Huyện Vân Hồ, Tỉnh Sơn La",4021,4006
+2093,worst,ap 3 xmuong te hvan ho son la,4021,4006
+2094,clean,"Kiệt 12/4 Lý Thường Kiệt, Xã Cán Tỷ, Huyện Quản Bạ, Tỉnh Hà Giang",883,883
+2095,no_accent,"kiet 12/4 ly thuong kiet, xa can ty, huyen quan ba, tinh ha giang",883,883
+2096,abbrev,"Kiệt 12/4 Lý Thường Kiệt, X.Cán Tỷ, H.Quản Bạ, Hà Giang",883,883
+2097,no_comma,Kiệt 12/4 Lý Thường Kiệt Xã Cán Tỷ Huyện Quản Bạ Tỉnh Hà Giang,883,883
+2098,no_district,"Kiệt 12/4 Lý Thường Kiệt, Xã Cán Tỷ, Tỉnh Hà Giang",883,883
+2099,typo,"Kiệt 12/4 Lý Thường Kiệt, Xã Cán ỷT, Huyện Quản Bạ, Tỉnh Hà Giang",883,883
+2100,worst,kiet 12/4 ly thuong kiet xcan ty hquan ba ha giang,883,883
