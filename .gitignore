@@ -488,3 +488,7 @@ data/raw/
 data/index/
 eval/.venv/
 eval/**/__pycache__/
+
+# Dữ liệu sinh từ Amazon Location (không phân phối lại)
+eval/datasets/split.csv
+eval/reports/*split*.md

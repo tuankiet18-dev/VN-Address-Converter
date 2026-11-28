@@ -1,3 +1,4 @@
+using VnAddr.Core.Geo;
 using VnAddr.Core.Matching;
 using VnAddr.Core.Model;
 
@@ -11,9 +12,13 @@ public sealed record OldAddress(
 public sealed record NewAddress(
     string? Street, string Ward, int WardCode, string Province, int ProvinceCode, string Formatted);
 
+/// <param name="MatchConfidence">Độ tin cậy của bước khớp phường cũ (chưa tính phường bị chia).</param>
+/// <param name="Split">Kết quả giải quyết phường bị chia; null nếu phường không bị chia hoặc chưa chạy.</param>
 public sealed record ConvertTrace(
     string Tier, double WardSim, double? DistrictSim, double? ProvinceSim,
-    bool SplitWard, bool LlmUsed, bool Geocoded);
+    bool SplitWard, bool LlmUsed, double MatchConfidence, SplitTrace? Split = null);
+
+public sealed record SplitTrace(SplitOutcome Outcome, string? GeocodePlaceType, string? GeocodeLabel, double? Lat, double? Lon);
 
 public sealed record ConvertResult(
     string Input,
@@ -34,15 +39,20 @@ public sealed class AddressConverter
     private readonly AddressIndex _index;
     private readonly LegacyAddressMatcher _matcher;
     private readonly Dictionary<int, OldDistrict> _oldDistricts;
+    private readonly Dictionary<int, OldWard> _oldWardsByCode;
     private readonly Dictionary<int, OldProvince> _oldProvinces;
     private readonly Dictionary<int, NewWard> _newWards;
     private readonly Dictionary<int, NewProvince> _newProvinces;
+    private readonly SplitWardResolver? _splitResolver;
 
-    public AddressConverter(AddressIndex index)
+    /// <param name="splitResolver">Không truyền thì phường bị chia trả về phường mặc định + needsReview.</param>
+    public AddressConverter(AddressIndex index, SplitWardResolver? splitResolver = null)
     {
         _index = index;
+        _splitResolver = splitResolver;
         _matcher = new LegacyAddressMatcher(index);
         _oldDistricts = index.OldDistricts.ToDictionary(d => d.Code);
+        _oldWardsByCode = index.OldWards.ToDictionary(w => w.Code);
         _oldProvinces = index.OldProvinces.ToDictionary(p => p.Code);
         _newWards = index.NewWards.ToDictionary(w => w.Code);
         _newProvinces = index.NewProvinces.ToDictionary(p => p.Code);
@@ -72,8 +82,8 @@ public sealed class AddressConverter
             .ToList();
         var split = targets.Count > 1;
 
-        var confidence = Confidence(best, match.Candidates);
-        if (split) confidence = Math.Min(confidence, 0.5);
+        var matchConfidence = Confidence(best, match.Candidates);
+        var confidence = split ? Math.Min(matchConfidence, 0.5) : matchConfidence;
 
         // Ứng viên khác (phường cũ khác) cũng được đưa vào lựa chọn thay thế khi kết quả chưa chắc chắn
         var alternatives = targets.Skip(1).ToList();
@@ -93,8 +103,41 @@ public sealed class AddressConverter
             targets[0],
             Math.Round(confidence, 3),
             alternatives.DistinctBy(a => a.WardCode).ToList(),
-            new ConvertTrace(tier, best.WardSim, best.DistrictSim, best.ProvinceSim, split, false, false),
+            new ConvertTrace(tier, best.WardSim, best.DistrictSim, best.ProvinceSim, split, false, Math.Round(matchConfidence, 3)),
             _index.DatasetVersion);
+    }
+
+    /// <summary>
+    /// Như <see cref="Convert"/>, thêm bước geocode cho phường bị chia (nếu có <see cref="SplitWardResolver"/>).
+    /// </summary>
+    public async Task<ConvertResult> ConvertAsync(string input, CancellationToken cancellationToken = default)
+    {
+        var r = Convert(input);
+        if (_splitResolver is null || r.Trace is not { SplitWard: true } trace || r.Parsed is null) return r;
+
+        var oldWard = _oldWardsByCode[r.Parsed.WardCode];
+        var district = _oldDistricts[oldWard.DistrictCode];
+        var province = _oldProvinces[oldWard.ProvinceCode];
+        var res = await _splitResolver.ResolveAsync(
+            r.Parsed.Street, oldWard.FullName, oldWard.Name, district.FullName, district.Name, province.FullName, province.Name,
+            oldWard.Targets.Select(t => t.NewWardCode).ToList(), cancellationToken);
+
+        var splitTrace = new SplitTrace(res.Outcome, res.Geocode?.PlaceType, res.Geocode?.Label, res.Geocode?.Lat, res.Geocode?.Lon);
+        if (res.WardCode is not { } chosen)
+        {
+            return r with { Trace = trace with { Split = splitTrace } };
+        }
+
+        var all = oldWard.Targets.Select(t => ToNewAddress(r.Parsed.Street, _newWards[t.NewWardCode])).ToList();
+        var confidence = Math.Round(Math.Min(trace.MatchConfidence, res.Confidence), 3);
+        return r with
+        {
+            Status = confidence >= ReviewThreshold ? ConvertStatus.Resolved : ConvertStatus.NeedsReview,
+            Result = all.Single(a => a.WardCode == chosen),
+            Alternatives = all.Where(a => a.WardCode != chosen).ToList(),
+            Confidence = confidence,
+            Trace = trace with { Split = splitTrace },
+        };
     }
 
     /// <summary>

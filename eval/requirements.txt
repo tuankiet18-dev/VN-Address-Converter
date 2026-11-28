@@ -1,0 +1,3 @@
+boto3
+shapely
+vietnamadminunits==1.0.4
