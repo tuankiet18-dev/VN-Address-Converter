@@ -1,6 +1,6 @@
 # VN Address Converter
 
-Chuyển địa chỉ Việt Nam **cũ (63 tỉnh, có quận/huyện)** sang **mới (34 tỉnh, sau sáp nhập 01/07/2025)**. Xử lý tốt địa chỉ lộn xộn, thiếu cấp huyện và gõ sai. Viết bằng .NET 8; phần API chạy trên AWS (đang làm).
+Chuyển địa chỉ Việt Nam **cũ (63 tỉnh, có quận/huyện)** sang **mới (34 tỉnh, sau sáp nhập 01/07/2025)**. Xử lý tốt địa chỉ lộn xộn, thiếu cấp huyện và gõ sai. Viết bằng .NET 10; phần API chạy trên AWS (đang làm).
 
 - Thiết kế: [docs/design.md](docs/design.md)
 - Kết quả thử nghiệm sớm: [S3+S4](docs/spikes/s3-s4-findings.md), [S1+S2](docs/spikes/s1-s2-findings.md)
@@ -39,6 +39,28 @@ Bộ test: **70 địa chỉ có số nhà thật** trong 60 phường bị chia
 - Các ca sai đều có `needsReview`: geocoder trả địa chỉ ở phường cũ khác (bị loại), hoặc nhà nằm sát ranh giới hai phường mới (< 40 m).
 - Độ trễ khi phải geocode: p50 ~200 ms (gọi Tokyo từ máy local). Chỉ áp dụng cho phường bị chia và địa chỉ có tên đường.
 - **Hạn chế**: đáp án cũng được sinh từ dữ liệu Amazon Location (reverse geocode), nên điểm số có thể lạc quan hơn so với địa chỉ thật do người dùng nhập. Bộ dữ liệu và báo cáo chi tiết không đưa lên repo vì chứa kết quả của Amazon Location; sinh lại bằng `eval/gen_split_dataset.py`.
+
+## API trên AWS
+
+ASP.NET Core Minimal API (.NET 10) chạy trên **Lambda (SnapStart)** sau **API Gateway REST API** có API key và usage plan (5 req/s, 1.000 req/ngày). Index (~315 KB) và ranh giới phường (~10 MB) được đóng gói cùng Lambda và nạp vào RAM lúc khởi động. Hạ tầng viết bằng **AWS CDK (C#)** trong [infra/](infra/ApiStack.cs), region `ap-southeast-1`; geocode gọi Amazon Location ở `ap-northeast-1`.
+
+| Method | Path | Mô tả |
+|---|---|---|
+| `GET` | `/health` | Phiên bản dataset, geocoding bật/tắt |
+| `POST` | `/v1/convert` | `{"address": "..."}` → kết quả chuyển đổi |
+| `POST` | `/v1/convert/batch` | `{"addresses": [...]}` (tối đa 100) |
+
+```powershell
+$key = aws apigateway get-api-key --api-key <ApiKeyId> --include-value --query value --output text
+Invoke-RestMethod -Method Post -Uri "<ApiUrl>v1/convert" -Headers @{ "x-api-key" = $key } -ContentType "application/json; charset=utf-8" -Body '{"address":"123 nguyen trai p2 q5 hcm"}'
+```
+
+Đo trên bản deploy .NET 8 đầu tiên (gọi từ Việt Nam; bản .NET 10 cho kết quả tương tự: cold start ~1,4 s tính cả mạng, request nóng 150–210 ms):
+- Cold start với SnapStart: restore ~750 ms + request đầu ~550 ms; RAM dùng ~200–225 MB / 1.024 MB.
+- Request nóng `/v1/convert` (không geocode): ~150–210 ms tính cả mạng và API Gateway.
+- Phường bị chia (geocode sang Tokyo): ~1 s ở request đầu.
+
+Deploy: `./scripts/deploy.ps1` (cần .NET 10 SDK, Node.js, AWS credentials, account đã `cdk bootstrap`). Gỡ: `cd infra; npx aws-cdk@2 destroy`.
 
 ## Chạy thử
 

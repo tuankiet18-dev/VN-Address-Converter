@@ -49,7 +49,7 @@ Hệ quả: địa chỉ trong database của các hệ thống giao vận, thư
                        │  Nguồn MIT (CSV/JSON/GIS) ──► IndexBuilder (console C#) ──► index-<version>.bin ──► S3 │
                        └────────────────────────────────────────────────────────────────────────────┘
                                                                          │ (nạp khi init, SnapStart)
-Client ──► API Gateway (REST, API key, usage plan) ──► Lambda "Api" (ASP.NET Core Minimal API, .NET 8, SnapStart)
+Client ──► API Gateway (REST, API key, usage plan) ──► Lambda "Api" (ASP.NET Core Minimal API, .NET 10, SnapStart)
                                                           │   MatchingEngine (in-memory)
                                                           │    ├─ Tầng 1: chuẩn hóa + tra từ điển
                                                           │    ├─ Tầng 2: fuzzy (FuzzySharp)

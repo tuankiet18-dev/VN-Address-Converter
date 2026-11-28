@@ -58,6 +58,11 @@ public sealed class AddressConverter
         _newProvinces = index.NewProvinces.ToDictionary(p => p.Code);
     }
 
+    public string DatasetVersion => _index.DatasetVersion;
+
+    /// <summary>Có giải quyết phường bị chia bằng geocode hay không.</summary>
+    public bool SplitResolutionEnabled => _splitResolver is not null;
+
     public ConvertResult Convert(string input)
     {
         // Vị trí token tính trên chuỗi NFC, nên chuẩn hóa trước để cắt phần đường cho đúng.

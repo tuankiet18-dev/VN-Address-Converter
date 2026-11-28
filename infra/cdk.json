@@ -1,0 +1,6 @@
+{
+  "app": "dotnet run --project VnAddr.Infra.csproj",
+  "context": {
+    "@aws-cdk/core:target-partitions": ["aws"]
+  }
+}

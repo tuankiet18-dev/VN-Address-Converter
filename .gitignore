@@ -492,3 +492,7 @@ eval/**/__pycache__/
 # Dữ liệu sinh từ Amazon Location (không phân phối lại)
 eval/datasets/split.csv
 eval/reports/*split*.md
+
+# Build/deploy artifacts
+artifacts/
+infra/cdk.out/

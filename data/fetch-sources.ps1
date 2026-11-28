@@ -1,4 +1,4 @@
-# Tải dữ liệu nguồn (MIT) vào data/raw. Chạy từ thư mục gốc repo:  ./data/fetch-sources.ps1
+﻿# Tải dữ liệu nguồn (MIT) vào data/raw. Chạy từ thư mục gốc repo:  ./data/fetch-sources.ps1
 $ErrorActionPreference = 'Stop'
 $raw = Join-Path $PSScriptRoot 'raw'
 New-Item -ItemType Directory -Force $raw | Out-Null

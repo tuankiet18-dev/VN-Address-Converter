@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- CDK hay có cảnh báo obsolete; không chặn build hạ tầng -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Amazon.CDK.Lib" Version="2.278.0" />
+    <PackageReference Include="Constructs" Version="10.8.1" />
+  </ItemGroup>
+
+</Project>
