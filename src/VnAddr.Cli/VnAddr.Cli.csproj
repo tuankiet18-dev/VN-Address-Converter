@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\VnAddr.Core\VnAddr.Core.csproj" />
+    <ProjectReference Include="..\VnAddr.Infrastructure\VnAddr.Infrastructure.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

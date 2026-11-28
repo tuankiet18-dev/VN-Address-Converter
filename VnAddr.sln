@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VnAddr.Cli", "src\VnAddr.Cl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VnAddr.Core.Tests", "tests\VnAddr.Core.Tests\VnAddr.Core.Tests.csproj", "{00C671DB-05DF-4232-98D8-EA1281ABAA64}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VnAddr.Infrastructure", "src\VnAddr.Infrastructure\VnAddr.Infrastructure.csproj", "{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -71,6 +73,18 @@ Global
 		{00C671DB-05DF-4232-98D8-EA1281ABAA64}.Release|x64.Build.0 = Release|Any CPU
 		{00C671DB-05DF-4232-98D8-EA1281ABAA64}.Release|x86.ActiveCfg = Release|Any CPU
 		{00C671DB-05DF-4232-98D8-EA1281ABAA64}.Release|x86.Build.0 = Release|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Debug|x64.Build.0 = Debug|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Debug|x86.Build.0 = Debug|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Release|x64.ActiveCfg = Release|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Release|x64.Build.0 = Release|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Release|x86.ActiveCfg = Release|Any CPU
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -80,5 +94,6 @@ Global
 		{A3BB7CD3-1554-4B97-A0F0-452CF80A4EF6} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{81EC3CF1-B5AA-4DF6-82DD-8AF496E93028} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{00C671DB-05DF-4232-98D8-EA1281ABAA64} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{33D5E472-2972-4BEB-8F7F-13F90FC27B6B} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 	EndGlobalSection
 EndGlobal

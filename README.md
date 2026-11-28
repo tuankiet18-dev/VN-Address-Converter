@@ -24,11 +24,27 @@ Bộ **test** giữ riêng (300 phường không trùng bộ dev dùng để tin
 - Độ trễ: p50 3,0 ms, p95 7,0 ms (1 luồng, máy local). Baseline: p50 0,4 ms.
 - Báo cáo đầy đủ: [eval/reports/](eval/reports/). Hạn chế: nhiễu là **nhân tạo**; chưa có bộ địa chỉ thật và bộ phường bị chia.
 
+## Phường bị chia (471 phường cũ, 4,7%)
+
+Phường cũ bị chia ra nhiều phường mới thì tên phường thôi không đủ. Hệ thống geocode địa chỉ (số nhà + đường) bằng **Amazon Location**, kiểm tra kết quả (đúng loại điểm, đúng quận/huyện và phường cũ), rồi tra **ranh giới phường mới** (NetTopologySuite, polygon giản lược ~33 m) để chọn phường.
+
+Bộ test: **70 địa chỉ có số nhà thật** trong 60 phường bị chia × 2 kiểu viết (chuẩn và `12 duong thanh liet x thanh liet h thanh tri hn`). Đáp án là phường mới chứa vị trí địa chỉ.
+
+| | Đúng | Đánh dấu chắc chắn | Đúng trong nhóm chắc chắn |
+|---|---|---|---|
+| Baseline (chọn phường mặc định theo tâm gần nhất) | 60,7% | – | – |
+| VnAddr không geocode | 62,9% | 0% (đều `needsReview`) | – |
+| **VnAddr + geocode** | **97,1%** | 81% | **100%** |
+
+- Các ca sai đều có `needsReview`: geocoder trả địa chỉ ở phường cũ khác (bị loại), hoặc nhà nằm sát ranh giới hai phường mới (< 40 m).
+- Độ trễ khi phải geocode: p50 ~200 ms (gọi Tokyo từ máy local). Chỉ áp dụng cho phường bị chia và địa chỉ có tên đường.
+- **Hạn chế**: đáp án cũng được sinh từ dữ liệu Amazon Location (reverse geocode), nên điểm số có thể lạc quan hơn so với địa chỉ thật do người dùng nhập. Bộ dữ liệu và báo cáo chi tiết không đưa lên repo vì chứa kết quả của Amazon Location; sinh lại bằng `eval/gen_split_dataset.py`.
+
 ## Chạy thử
 
 ```powershell
 ./data/fetch-sources.ps1                                    # tải dữ liệu nguồn (MIT) vào data/raw
-dotnet run --project src/VnAddr.IndexBuilder -c Release     # sinh data/index/index.json.gz (~315 KB)
+dotnet run --project src/VnAddr.IndexBuilder -c Release     # sinh data/index/index.json.gz (~315 KB) + wards.wkb.bin (~10 MB)
 dotnet run --project src/VnAddr.Cli -c Release -- convert "123 nguyen trai p2 q5 hcm"
 dotnet test
 ```
@@ -39,14 +55,22 @@ dotnet test
 python eval/gen_dataset.py data/raw/convert_legacy_2025_with_location_and_default_ward.csv eval/datasets/dev.csv --n 300 --seed 42
 python eval/gen_dataset.py data/raw/convert_legacy_2025_with_location_and_default_ward.csv eval/datasets/test.csv --n 300 --seed 2027 --exclude eval/datasets/dev.csv
 dotnet run --project src/VnAddr.Cli -c Release -- eval eval/datasets/test.csv eval/reports/vnaddr_test.md
-python eval/baseline.py eval/datasets/test.csv eval/reports/baseline_test.md   # cần: pip install vietnamadminunits
+python eval/baseline.py eval/datasets/test.csv eval/reports/baseline_test.md   # cần: pip install -r eval/requirements.txt
+```
+
+Phường bị chia (cần AWS credentials; ~360 lần reverse geocode + ~140 lần geocode, có phí):
+
+```powershell
+python eval/gen_split_dataset.py data/raw eval/datasets/split.csv --wards 60 --seed 7
+dotnet run --project src/VnAddr.Cli -c Release -- eval eval/datasets/split.csv eval/reports/vnaddr_split.md --geocode
 ```
 
 ## Cấu trúc
 
 | Thư mục | Nội dung |
 |---|---|
-| `src/VnAddr.Core` | Chuẩn hóa tiếng Việt, tách token, so khớp theo cửa sổ (OSA), chấm điểm, chuyển đổi. Không phụ thuộc AWS. |
+| `src/VnAddr.Core` | Chuẩn hóa tiếng Việt, tách token, so khớp theo cửa sổ (OSA), chấm điểm, chuyển đổi, tra ranh giới phường. Không phụ thuộc AWS. |
+| `src/VnAddr.Infrastructure` | Geocoder Amazon Location (geo-places v2) |
 | `src/VnAddr.IndexBuilder` | Dữ liệu nguồn → index (JSON gzip) |
 | `src/VnAddr.Cli` | `convert`, `eval` |
 | `tests/VnAddr.Core.Tests` | xUnit, index dựng tay cho các ca khó |

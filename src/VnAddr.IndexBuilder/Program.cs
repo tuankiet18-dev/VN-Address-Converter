@@ -133,9 +133,23 @@ var index = new AddressIndex(
 
 IndexStore.Save(index, outPath);
 
+// ---- 5. Ranh giới phường mới (cho phường bị chia)
+var polygonsPath = Path.Combine(Path.GetDirectoryName(outPath)!, "wards.wkb.bin");
+var gisZip = RawFile($"vpd_{VpdVersion}_json.zip");
+var polygonInfo = "bỏ qua (không có " + Path.GetFileName(gisZip) + ")";
+if (File.Exists(gisZip))
+{
+    var polygons = WardPolygons.ReadFromZip(gisZip);
+    var noPolygon = newCodes.Except(polygons.Select(p => p.Code)).Count();
+    if (noPolygon > 0) throw new InvalidDataException($"{noPolygon} phường mới không có ranh giới");
+    VnAddr.Core.Geo.WardPolygonStore.Save(polygons, polygonsPath);
+    polygonInfo = $"{Path.GetFullPath(polygonsPath)} ({new FileInfo(polygonsPath).Length / 1e6:F1} MB, {polygons.Count} phường, tolerance {WardPolygons.Tolerance}°)";
+}
+
 Console.WriteLine($"""
     Index: {Path.GetFullPath(outPath)} ({new FileInfo(outPath).Length / 1024.0:F0} KB), version {index.DatasetVersion}
     Cũ:  {oldProvinces.Count} tỉnh, {oldDistricts.Count} quận/huyện, {oldWards.Count} phường/xã ({oldWards.Count(w => w.Code < 0)} huyện đảo)
     Mới: {newProvinces.Count} tỉnh, {newWards.Count} phường/xã ({renamed} tên cập nhật theo {VpdVersion})
     Phường cũ bị chia: {oldWards.Count(w => w.Targets.Count > 1)}
+    Ranh giới: {polygonInfo}
     """);

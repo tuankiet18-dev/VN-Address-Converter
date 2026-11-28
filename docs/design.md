@@ -135,6 +135,8 @@ Kết quả LLM được cache theo chuỗi đã chuẩn hóa (DynamoDB, TTL 30 
 3. `STRtree.Query(point)` → phường mới chứa điểm. Kiểm tra phường đó có nằm trong tập đích của `Transition` không.
 4. Không geocode được → trả **tất cả ứng viên** kèm `confidence` thấp, `needsReview = true`.
 
+**Đã triển khai** (`SplitWardResolver`): bỏ qua nếu không có tên đường; chỉ nhận `PointAddress`/`InterpolatedAddress`/`Street`; quận/huyện **và phường cũ** do geocoder trả về phải khớp; điểm cách phường ứng viên khác < 40 m → `NearBoundary` (needsReview); nằm ngoài ≤ 150 m → `Snapped`. Lưu/cache kết quả geocode phải gọi với `IntendedUse=Storage`. Kết quả: 97,1% trên 70 địa chỉ thật (baseline 60,7%), xem README.
+
 ### 6.5 Độ tin cậy
 `confidence ∈ [0,1]`, kết hợp: tầng khớp (exact > fuzzy > LLM), điểm fuzzy, độ chênh với ứng viên thứ 2, loại transition (Whole > Partial-có-tọa-độ > Partial-không-tọa-độ). Ngưỡng `needsReview` cấu hình được. **Hiệu chỉnh ngưỡng bằng bộ test** (mục 10).
 

@@ -17,4 +17,10 @@ $vpdVersion = 'v5.2.0'
 Invoke-WebRequest "https://raw.githubusercontent.com/thanglequoc/vietnamese-provinces-database/$vpdVersion/json/full_json_generated_data_vn_units.json" `
     -OutFile (Join-Path $raw "vpd_$vpdVersion.json")
 
+# 3) Ranh giới phường mới (GeoJSON, ~100 MB zip); IndexBuilder đọc thẳng từ zip
+$gisZip = Join-Path $raw "vpd_${vpdVersion}_json.zip"
+if (-not (Test-Path $gisZip)) {
+    Invoke-WebRequest "https://vn-provinces-ds.thanglequoc.xyz/$vpdVersion/json/vn_provinces_json_dataset_$vpdVersion.zip" -OutFile $gisZip
+}
+
 Get-ChildItem $raw | Format-Table Name, Length
